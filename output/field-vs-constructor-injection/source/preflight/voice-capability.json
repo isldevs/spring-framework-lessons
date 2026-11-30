@@ -1,0 +1,70 @@
+{
+  "stage": "0: preflight only",
+  "scope": "Read-only cached assets, installed versions, enabled-tool metadata and prior WAV examined. No new narration, trimming, alignment, design, export or publication performed.",
+  "cached_local_kokoro": "PASS",
+  "model_cache_checks": [
+    {
+      "file": "/workspace/output/week-01/day-01/source/voice/models/kokoro-v1.0.onnx",
+      "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+      "matches_retained_sha256": true
+    },
+    {
+      "file": "/workspace/output/week-01/day-01/source/voice/models/voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "matches_retained_sha256": true
+    }
+  ],
+  "male_english_styles": [
+    {
+      "name": "am_puck",
+      "available": true,
+      "voice_table_trait": "American English male",
+      "style_sha256": "fcf73c989033e9233e0b98713eca600c8c74dcc1614b37009d5450ff4a2274a0"
+    },
+    {
+      "name": "am_fenrir",
+      "available": true,
+      "voice_table_trait": "American English male",
+      "style_sha256": "c27989f741f7ee34d273a39d8a595cc0837d35f5ced9a29b7cc162614616df43"
+    }
+  ],
+  "installed_voice_environment": "/workspace/output/week-01/day-01/source/voice/.venv",
+  "installed_versions": {
+    "kokoro-onnx": "0.6.1",
+    "onnxruntime": "1.31.1",
+    "faster-whisper": "1.2.1",
+    "soundfile": "0.14.0",
+    "numpy": "2.5.4"
+  },
+  "licenses": {
+    "model_and_style_bank": "Apache-2.0 per retained Kokoro model card/distribution evidence",
+    "inference": "MIT",
+    "evidence_directory": "/workspace/spring-framework-lessons/output/week-02/day-05/source/voice/licenses",
+    "quality_limit": "License and male-style labels do not certify naturalness, perceived age or pronunciation."
+  },
+  "auditory_naturalness_capability": {
+    "status": "FAIL: essential capability unavailable",
+    "finding": "No enabled tool provides supported auditory perception/listening review of local speech. A playback binary or user-facing audio display does not establish that this agent heard the waveform.",
+    "available_open_source_analysis": [
+      "faster-whisper transcription/alignment",
+      "soundfile/NumPy waveform inspection",
+      "librosa pitch analysis",
+      "FFmpeg loudness/silence/decode"
+    ],
+    "limitation": "These support timing, intelligibility and signal checks but cannot certify natural rhythm, joins, pronunciation quality or humanlike naturalness. No legitimate perceptual review capability was found in the current interface.",
+    "gate_instruction": "Under strict v2, do not advance into later production stages while this essential naturalness-verification capability remains unmet."
+  },
+  "prior_candidate_sample0_observation": {
+    "file": "/workspace/spring-framework-lessons/output/week-02/day-05/narration.wav",
+    "sha256": "c0fdcd3e51dd50986e4710aa82dcab68a0ad43c2bada31e852abeaefdf7e1118",
+    "sample_rate": 48000,
+    "first_sample": 0.0,
+    "first_exact_nonzero_sample": 1,
+    "first_exact_nonzero_s": 2.0833333333333333e-05,
+    "above_minus60db_sample": 726,
+    "above_minus60db_onset_s": 0.015125,
+    "interpretation": "The waveform has one initial zero sample; first exact nonzero is sample1. The15.125ms threshold onset is not proof of15.125ms digital silence. Literal sample0 nonzero is not met by this prior file, but a single zero sample alone does not establish audible leading silence.",
+    "repair_limit": "No repair performed. Any future trim/generation change would require fresh alignment and QA and would not resolve the naturalness-review blocker."
+  },
+  "overall_preflight_voice_status": "INCOMPLETE: local compliant male model is available, but essential naturalness-verification capability is unavailable."
+}

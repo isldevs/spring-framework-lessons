@@ -2,6 +2,16 @@
 
 Generated educational videos, reproducible Java examples, animation sources and platform upload packages for iSLDevs.
 
+## Field vs constructor injection — v2 preflight
+
+**INCOMPLETE: stopped at Stage0 under the new gate rules.** Cached licensed voice/model/font checks and tool inventory are recorded, but naturalness cannot receive a supported auditory review. Java21 runtime exists without javac; Maven/Gradle are absent and were not installed after the essential review gate failed. No new Boot tests, narration, Hidden Dependency cover or v2 export are claimed.
+
+- [Actual v2 report](output/field-vs-constructor-injection/verification-report.md) · [Stage status](output/field-vs-constructor-injection/production-status.json)
+- [Preflight inventory](output/field-vs-constructor-injection/source/preflight/inventory.json) · [Voice capability](output/field-vs-constructor-injection/source/preflight/voice-capability.json)
+- [Preflight evidence ZIP](output/field-vs-constructor-injection-preflight.zip) · [Checksums](output/field-vs-constructor-injection/checksums.sha256)
+
+The earlier candidate below is preserved separately and does not meet the new v2 specification.
+
 ## Field vs constructor
 
 Approved exact topic **Field vs constructor**, publication **2026-11-27**, proposed **19:00 Asia/Phnom_Penh**. Actual narrated candidate **36.416667s**, native1080×1920,60FPS,H.264/AAC48kHz,Rec.709SDR,2185frames. Four actual JUnit tests pass: two in the Spring-capable runtime verify both managed implementations and the direct-new field control; two isolated tests run with no Spring JARs and verify the recording fake and explicit null guard. Constructor arguments expose dependencies; Objects.requireNonNull supplies this example's null rejection.

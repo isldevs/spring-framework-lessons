@@ -1,0 +1,7 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "--version"
+  ],
+  "exit_code": 0
+}

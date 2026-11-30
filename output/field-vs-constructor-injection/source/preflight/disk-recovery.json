@@ -1,0 +1,10 @@
+{
+  "action": "Removed only stale partial Whisper download after verifying complete cached model hash",
+  "partial_path": "/workspace/output/week-01/day-01/source/voice/models/asr/models--Systran--faster-whisper-small.en/blobs/62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a.d58f75b8.incomplete",
+  "removed_bytes": 304087040,
+  "complete_model_retained": "/workspace/output/week-01/day-01/source/voice/models/asr/models--Systran--faster-whisper-small.en/blobs/62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a",
+  "complete_model_sha256_verified": "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a",
+  "available_before_bytes": 0,
+  "available_after_bytes": 237993984,
+  "prior_lesson_deliverables_or_complete_models_removed": false
+}

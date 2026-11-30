@@ -1,0 +1,20 @@
+{
+  "prompt_version": 2,
+  "topic": "Field vs constructor injection",
+  "theme": "Dependency Injection",
+  "publication_datetime": "2026-11-27 19:00 Asia/Phnom_Penh (proposed; approved curriculum preserved)",
+  "platforms": [
+    "YouTube Shorts",
+    "Facebook Reels"
+  ],
+  "output_dir": "output/field-vs-constructor-injection/",
+  "spoken_hook": "This service hides a required dependency.",
+  "thumbnail_headline": [
+    "Field vs Constructor",
+    "Injection",
+    "Hidden Dependency"
+  ],
+  "blue_highlight": "Hidden Dependency",
+  "stage_rule": "Stop at a failed essential gate. No design before technical-core gate passes. No naturalness or playback approval may be invented.",
+  "legacy_candidate": "Previous-brief files under output/week-02/day-05 are preserved and do not establish v2 compliance."
+}

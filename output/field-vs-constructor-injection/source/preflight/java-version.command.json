@@ -1,0 +1,7 @@
+{
+  "command": [
+    "java",
+    "-version"
+  ],
+  "exit_code": 0
+}

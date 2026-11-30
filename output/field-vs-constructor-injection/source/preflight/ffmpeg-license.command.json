@@ -1,0 +1,7 @@
+{
+  "command": [
+    "ffmpeg",
+    "-L"
+  ],
+  "exit_code": 0
+}

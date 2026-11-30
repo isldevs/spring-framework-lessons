@@ -1,0 +1,8 @@
+{
+  "command": [
+    "bash",
+    "-lc",
+    "command -v mvn"
+  ],
+  "exit_code": 1
+}

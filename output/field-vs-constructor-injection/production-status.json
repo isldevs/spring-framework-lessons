@@ -1,0 +1,21 @@
+{
+  "prompt_version": 2,
+  "status": "INCOMPLETE",
+  "failed_stage": "0: preflight",
+  "reason": "Essential naturalness review cannot be verified using available capabilities. Full JDK21 compiler and Maven/Gradle also absent; installation not attempted after the essential stop gate.",
+  "stages": {
+    "0": "FAIL: inventory completed, essential gate unmet",
+    "1": "NOT RUN: blocked by preflight",
+    "2": "NOT RUN: blocked by preflight",
+    "3": "NOT RUN: blocked by preflight",
+    "4": "NOT RUN: blocked by preflight",
+    "5": "NOT RUN: blocked by preflight",
+    "6": "NOT RUN: blocked by preflight"
+  },
+  "new_v2_media_exported": false,
+  "new_v2_tests_run": false,
+  "new_v2_publishing_metadata_created": false,
+  "publication": "No social upload, scheduling or live-preview deployment. Repository evidence delivery remains separately authorized.",
+  "legacy_media_commit": "20bd7df66562bd6b5e2bd8f9585039c9ae337815",
+  "legacy_status": "Previous-spec candidate preserved, not v2-compliant."
+}

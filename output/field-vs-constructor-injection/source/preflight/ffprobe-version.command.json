@@ -1,0 +1,7 @@
+{
+  "command": [
+    "ffprobe",
+    "-version"
+  ],
+  "exit_code": 0
+}

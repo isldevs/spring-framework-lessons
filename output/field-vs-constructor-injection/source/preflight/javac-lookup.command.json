@@ -1,0 +1,8 @@
+{
+  "command": [
+    "bash",
+    "-lc",
+    "command -v javac"
+  ],
+  "exit_code": 1
+}
