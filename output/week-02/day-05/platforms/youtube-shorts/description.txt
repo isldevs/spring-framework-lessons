@@ -1,0 +1,15 @@
+Field injection can work. So why prefer constructor injection for required dependencies?
+
+Both PaymentService implementations work when Spring manages them. Spring constructs the field-injected service and then sets its gateway. Direct Java construction with new does not run that Spring injection step: the field stays null, and pay fails with NullPointerException.
+
+ConstructorPaymentService takes PaymentGateway explicitly and stores it in a final field. Our code uses Objects.requireNonNull to reject null. The constructor parameter alone does not guarantee a non-null value.
+
+Four real JUnit tests verify both managed services, the direct-new field case, an isolated constructor test and the explicit null guard. The isolated run has no Spring JARs on its runtime classpath. It supplies a fake gateway, checks fake-paid:2500, and verifies exactly one charge with the expected amount.
+
+Verified with Spring Framework 6.2.11 and JUnit 5.12.2. No real payment is processed. Narration is AI-generated.
+
+Official Spring references:
+https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/annotation/Autowired.html
+https://docs.spring.io/spring-framework/reference/6.2/core/beans/dependencies/factory-collaborators.html
+
+#DependencyInjection #SpringFramework #ConstructorInjection #Java #UnitTesting #Shorts #iSLDevs

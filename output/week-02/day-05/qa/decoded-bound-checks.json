@@ -1,0 +1,182 @@
+[
+  {
+    "file": "encoded-scene-0.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1429
+    ]
+  },
+  {
+    "file": "encoded-scene-1.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1404
+    ]
+  },
+  {
+    "file": "encoded-scene-2.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1404
+    ]
+  },
+  {
+    "file": "encoded-scene-3.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1399
+    ]
+  },
+  {
+    "file": "encoded-scene-4.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1434
+    ]
+  },
+  {
+    "file": "encoded-scene-5.png",
+    "bright_content_bounds": [
+      111,
+      289,
+      940,
+      1257
+    ]
+  },
+  {
+    "file": "encoded-scene-6.png",
+    "bright_content_bounds": [
+      111,
+      289,
+      765,
+      1012
+    ]
+  },
+  {
+    "file": "cut-0-after.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1404
+    ]
+  },
+  {
+    "file": "cut-0-before.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      860
+    ]
+  },
+  {
+    "file": "cut-1-after.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1404
+    ]
+  },
+  {
+    "file": "cut-1-before.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1251
+    ]
+  },
+  {
+    "file": "cut-2-after.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1434
+    ]
+  },
+  {
+    "file": "cut-2-before.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1238
+    ]
+  },
+  {
+    "file": "cut-3-after.png",
+    "bright_content_bounds": [
+      111,
+      289,
+      702,
+      1402
+    ]
+  },
+  {
+    "file": "cut-3-before.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1248
+    ]
+  },
+  {
+    "file": "cut-4-after.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1404
+    ]
+  },
+  {
+    "file": "cut-4-before.png",
+    "bright_content_bounds": [
+      110,
+      289,
+      970,
+      1195
+    ]
+  },
+  {
+    "file": "cut-5-after.png",
+    "bright_content_bounds": [
+      111,
+      289,
+      790,
+      1404
+    ]
+  },
+  {
+    "file": "cut-5-before.png",
+    "bright_content_bounds": [
+      111,
+      289,
+      941,
+      1257
+    ]
+  },
+  {
+    "file": "last-frame.png",
+    "bright_content_bounds": [
+      111,
+      289,
+      765,
+      1012
+    ]
+  }
+]

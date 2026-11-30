@@ -1,0 +1,67 @@
+{
+  "source_script_sha256": "bb88cc30b20295fabbccfa0abeca1ace65da63e86acb237344f8984f81204ad7",
+  "narration_sha256": "c0fdcd3e51dd50986e4710aa82dcab68a0ad43c2bada31e852abeaefdf7e1118",
+  "model_files": {
+    "models/kokoro-v1.0.onnx": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "models/voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "style_hashes": {
+    "am_puck_sha256": "fcf73c989033e9233e0b98713eca600c8c74dcc1614b37009d5450ff4a2274a0",
+    "am_fenrir_sha256": "c27989f741f7ee34d273a39d8a595cc0837d35f5ced9a29b7cc162614616df43",
+    "blend_style_sha256": "97047472a8b5f59178cef0f8980da547b87222c1375c3ddbca7a31d3d93d8931",
+    "weights": {
+      "am_puck": 0.8,
+      "am_fenrir": 0.2
+    }
+  },
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "speed": 1.02,
+  "provider": "CPUExecutionProvider",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "versions": {
+    "kokoro-onnx": "0.6.1",
+    "onnxruntime": "1.31.1",
+    "faster-whisper": "1.2.1",
+    "numpy": "2.5.4",
+    "soundfile": "0.14.0",
+    "scipy": "1.18.1"
+  },
+  "scene_source_segment_sha256": {
+    "02.wav": "40b6b2885679b672dccbce1a5a63ee0b6d13462aa4342f1f38e17444e41f44fa",
+    "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014",
+    "06.wav": "f9aa2574782245aad9c98f21d38b0ab57d0b3ab6b30b58dead27e2968a25c0f3",
+    "04.wav": "bf52ea5abe8c14cafe6588de8800b695ba9023dfc06edb031e6dd844ae936260",
+    "05.wav": "938e65be1cdc5aac848c9bde1e93849d9b48ac6969aad123bdb9f401308bdf8b",
+    "01.wav": "398c2da35cc0ca17f19d2a7deedbb3c12d1446e29b753f289cda1c2605d69e43",
+    "03.wav": "92973a1b8fa59fa0c528756254fba809c79dfe1106c688d654584b2a2c4f1ed5"
+  },
+  "actual_generation_history": {
+    "initial_utterances_fresh": 7,
+    "initial_duration_s": 33.40983333333333,
+    "initial_script_words": 76,
+    "approved_addition": "The fake records exactly one payment call.",
+    "regenerated_whole_scene": 5,
+    "retained_fresh_scene_segments": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "final_script_words": 83,
+    "final_duration_s": 36.40091666666667
+  },
+  "actual_commands": [
+    "generate.py --speed 1.02 --hook-speed 1.02 --voice am_puck80_fenrir20",
+    "generate.py --regenerate-scene 5",
+    "qa.py --asr-model small.en",
+    "align.py"
+  ],
+  "model_distribution_license": "Apache2.0 (retained model card/license); kokoro-onnxMIT",
+  "perceptual_voice_acceptance": "UNVERIFIED: no auditory listening capability available"
+}

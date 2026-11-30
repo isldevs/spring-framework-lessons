@@ -1,0 +1,33 @@
+{
+  "master_sha256": "8b0acff49821f9db0f8f701f4df6d1cf9fa42d09383866d87d39eaeab8ce4442",
+  "validated_metadata_sha256": {
+    "youtube-metadata.md": "8a361318332bcd027d9fce9dbef07b8e8877f68a225cfd63297c534ff95dfd9d",
+    "facebook-metadata.md": "78fb13e507500ba79b9adb9914bf1ef07e68f51120b662db45e7d596cd83bc14",
+    "source/publishing-fields.json": "8e0b896f3278ff667992f2aa4c9d923d43c863326f1565de85860e02bee696ad",
+    "platform-policy-review.md": "41f130cadbcb4fc2b3c666520e2b6cb000bede1d9e9690579e11fed619ce46aa"
+  },
+  "platform_copies": [
+    {
+      "platform": "youtube-shorts",
+      "probe_pass": true,
+      "full_decode_pass": true,
+      "master_hash_equal": true,
+      "manifest_files_verified": 18,
+      "zip_crc_members_and_hashes_pass": true,
+      "archive": "day-05-youtube-shorts-upload.zip",
+      "archive_sha256": "5cf02306c970c40a722641e4dc2fb91b98e7fcda04c752701ab8ba0a5952f901"
+    },
+    {
+      "platform": "facebook-reels",
+      "probe_pass": true,
+      "full_decode_pass": true,
+      "master_hash_equal": true,
+      "manifest_files_verified": 15,
+      "zip_crc_members_and_hashes_pass": true,
+      "archive": "day-05-facebook-reels-upload.zip",
+      "archive_sha256": "06a5d6db783dd3c0bc8e908e63d04356722d7373db58b3e3ef2ef77f631b8f28"
+    }
+  ],
+  "strict_status": "INCOMPLETE: perceptual listening acceptance remains unverified",
+  "publication": "No social upload, scheduling or live player deployment."
+}

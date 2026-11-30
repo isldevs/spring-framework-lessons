@@ -1,0 +1,37 @@
+[aist#0:0/pcm_s24le @ 0x55b97f78ae40] Guessed Channel Layout: mono
+Input #0, wav, from 'output/week-02/day-05/narration.wav':
+  Duration: 00:00:36.40, bitrate: 1152 kb/s
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, mono, s32 (24 bit), 1152 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s24le (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Stream #0:0: Audio: pcm_s16le, 48000 Hz, mono, s16, 768 kb/s
+      Metadata:
+        encoder         : Lavc61.19.101 pcm_s16le
+[silencedetect @ 0x7ff20c002000] silence_start: 2.061937
+[silencedetect @ 0x7ff20c002000] silence_end: 2.373229 | silence_duration: 0.311292
+[silencedetect @ 0x7ff20c002000] silence_start: 7.189
+[silencedetect @ 0x7ff20c002000] silence_end: 7.621208 | silence_duration: 0.432208
+[silencedetect @ 0x7ff20c002000] silence_start: 10.191521
+[silencedetect @ 0x7ff20c002000] silence_end: 10.396688 | silence_duration: 0.205167
+[silencedetect @ 0x7ff20c002000] silence_start: 11.734917
+[silencedetect @ 0x7ff20c002000] silence_end: 12.115333 | silence_duration: 0.380417
+[silencedetect @ 0x7ff20c002000] silence_start: 14.879125
+[silencedetect @ 0x7ff20c002000] silence_end: 15.098625 | silence_duration: 0.2195
+[silencedetect @ 0x7ff20c002000] silence_start: 18.29525
+[silencedetect @ 0x7ff20c002000] silence_end: 18.7735 | silence_duration: 0.47825
+[silencedetect @ 0x7ff20c002000] silence_start: 23.474708
+[silencedetect @ 0x7ff20c002000] silence_end: 23.683854 | silence_duration: 0.209146
+[silencedetect @ 0x7ff20c002000] silence_start: 26.056667
+[silencedetect @ 0x7ff20c002000] silence_end: 26.627667 | silence_duration: 0.571
+[silencedetect @ 0x7ff20c002000] silence_start: 28.462104
+[silencedetect @ 0x7ff20c002000] silence_end: 28.624562 | silence_duration: 0.162458
+[silencedetect @ 0x7ff20c002000] silence_start: 32.677792
+[silencedetect @ 0x7ff20c002000] silence_end: 35.08225 | silence_duration: 2.404458
+[silencedetect @ 0x7ff20c002000] silence_start: 36.017667
+[silencedetect @ 0x7ff20c002000] silence_end: 36.400917 | silence_duration: 0.38325
+[out#0/null @ 0x55b97f78b000] video:0KiB audio:3413KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:36.40 bitrate=N/A speed=4.85e+03x    

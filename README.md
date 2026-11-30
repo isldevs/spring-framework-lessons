@@ -2,6 +2,20 @@
 
 Generated educational videos, reproducible Java examples, animation sources and platform upload packages for iSLDevs.
 
+## Field vs constructor
+
+Approved exact topic **Field vs constructor**, publication **2026-11-27**, proposed **19:00 Asia/Phnom_Penh**. Actual narrated candidate **36.416667s**, native1080×1920,60FPS,H.264/AAC48kHz,Rec.709SDR,2185frames. Four actual JUnit tests pass: two in the Spring-capable runtime verify both managed implementations and the direct-new field control; two isolated tests run with no Spring JARs and verify the recording fake and explicit null guard. Constructor arguments expose dependencies; Objects.requireNonNull supplies this example's null rejection.
+
+- [MP4](output/week-02/day-05/video.mp4) · [Complete ZIP](output/week-02/day-05-production.zip)
+- [Cover](output/week-02/day-05/cover.png) · [Actual first frame](output/week-02/day-05/first-frame.png) · [SRT](output/week-02/day-05/subtitles.srt)
+- [Narration](output/week-02/day-05/narration.wav) · [Script](output/week-02/day-05/narration-script.md) · [Storyboard](output/week-02/day-05/storyboard.md)
+- [YouTube metadata](output/week-02/day-05/youtube-metadata.md) · [Facebook metadata](output/week-02/day-05/facebook-metadata.md)
+- [YouTube package](output/week-02/day-05-youtube-shorts-upload.zip) · [Facebook package](output/week-02/day-05-facebook-reels-upload.zip)
+- [Rights](output/week-02/day-05/asset-rights.md) · [Originality](output/week-02/day-05/originality-review.md) · [Policy review](output/week-02/day-05/platform-policy-review.md)
+- [QA report](output/week-02/day-05/verification-report.md) · [SHA256](output/week-02/day-05/checksums.sha256) · [Sources](output/week-02/day-05/source/README.md)
+
+Full decode and encoded/style checks passed. The exact initial source composition equals cover.png; actual encoded frame0/source SSIM0.998956. The complete recap holds two seconds before Thanks. **Strict production remains incomplete for perceptual listening acceptance.** Browser/physical-phone playback is untested; the player is prepared locally and unpublished pending manual approval. No social upload, scheduling or live-player deployment occurred.
+
 ## Circular dependencies
 
 Approved topic **Circular dependencies**, publication **2026-11-26**, proposed **19:00 Asia/Phnom_Penh**. Actual narrated candidate **37.700000s**,native1080×1920,60FPS,H.264/AAC48kHz,Rec.709SDR,2262frames. Two real Spring6.2.11/JUnit tests pass: mutual constructor dependencies fail with nested BeanCurrentlyInCreationException even when circular references are enabled; independent A/B plus Orchestrator start and return A then B with exact managed references. Other circular references differ. **Production remains incomplete for actual listening acceptance**; no browser/phone playback approval. No social publication or new live-player deployment.

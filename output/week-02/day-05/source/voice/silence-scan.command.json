@@ -1,0 +1,14 @@
+{
+  "command": [
+    "ffmpeg",
+    "-hide_banner",
+    "-i",
+    "narration.wav",
+    "-af",
+    "silencedetect=noise=-45dB:d=0.12",
+    "-f",
+    "null",
+    "-"
+  ],
+  "exit_code": 0
+}

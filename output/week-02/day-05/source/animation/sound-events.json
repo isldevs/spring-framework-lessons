@@ -1,0 +1,22 @@
+[
+  {
+    "time": 6.14,
+    "purpose": "Spring sets the already constructed field"
+  },
+  {
+    "time": 11.12,
+    "purpose": "outside Spring plain-new field access fails"
+  },
+  {
+    "time": 15.8,
+    "purpose": "explicit Objects.requireNonNull guard"
+  },
+  {
+    "time": 24.04,
+    "purpose": "fake records pay2500 interaction"
+  },
+  {
+    "time": 32.63,
+    "purpose": "complete isolated-test overview"
+  }
+]

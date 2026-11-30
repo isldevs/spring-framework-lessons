@@ -1,0 +1,37 @@
+{
+  "curriculum": {
+    "week": 2,
+    "total_weeks": 78,
+    "day": 5,
+    "weekday": "Friday",
+    "theme": "Dependency Injection",
+    "exact_topic": "Field vs constructor",
+    "publication_date": "2026-11-27",
+    "proposed_publish_time": "19:00 Asia/Phnom_Penh",
+    "equivalent_UTC": "2026-11-27T12:00:00Z"
+  },
+  "public_numbering": false,
+  "format": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 60,
+    "video": "H264",
+    "audio": "AAC48kHz",
+    "color": "Rec709SDR",
+    "fast_start": true
+  },
+  "voice": {
+    "model": "localKokoro",
+    "male_blend": {
+      "am_puck": 0.8,
+      "am_fenrir": 0.2
+    },
+    "speed": 1.02,
+    "ordinary_joins_s": 0.08,
+    "perceptual_acceptance": "UNVERIFIED: no supported auditory listening capability"
+  },
+  "technical_scope": "Both Spring-managed implementations work. Plain new field instance remains uninjected. Pure Java constructor test has no Spring runtime classes. Objects.requireNonNull supplies explicit null rejection, not constructor syntax itself. No real payment or comprehensive application behavior claim.",
+  "publication": "Manual approval required; no social upload or new live-player deployment."
+}

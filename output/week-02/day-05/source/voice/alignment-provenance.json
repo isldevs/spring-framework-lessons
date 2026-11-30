@@ -1,0 +1,13 @@
+{
+  "changes": [],
+  "raw_asr_score_unchanged": true,
+  "narration_sha256": "c0fdcd3e51dd50986e4710aa82dcab68a0ad43c2bada31e852abeaefdf7e1118",
+  "caption_count": 18,
+  "caption_word_range": [
+    3,
+    7
+  ],
+  "sample_edge_clamping": "All words/caption edges are clamped inside exact source utterances. Early recognized Thanks onset remains untouched in raw ASR; the closing cue starts at the actual source segment.",
+  "anchor_semantics": "Observed final ASR word onsets; guard=null onset, new=directly onset, pay=records onset are illustrative narrative edit cues. Complete=visible word end+.05s, capped before the sample-derived full2sreadinghold. Not runtime performance.",
+  "perceptual_acceptance": "UNVERIFIED"
+}

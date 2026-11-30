@@ -1,0 +1,370 @@
+{
+  "duration": 36.416667,
+  "frames": 2185,
+  "fps": "60/1",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_sample_rate": "48000",
+  "audio_channels": 2,
+  "color": "Rec.709 SDR",
+  "pixel_format": "yuv420p",
+  "decode_pass": true,
+  "black_intervals": 0,
+  "fast_start": true,
+  "mp4_atoms": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "bytes": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "bytes": 59483
+    },
+    {
+      "type": "free",
+      "offset": 59515,
+      "bytes": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 59523,
+      "bytes": 1999427
+    }
+  ],
+  "opening": [
+    {
+      "time_s": 0.0,
+      "frame": 0,
+      "ssim": 0.998956,
+      "mean_rgb_error": 1.4679034850823045,
+      "decoded": "qa/opening-0.00s.png"
+    },
+    {
+      "time_s": 0.25,
+      "frame": 15,
+      "ssim": 0.998996,
+      "mean_rgb_error": 1.4585813721707819,
+      "decoded": "qa/opening-0.25s.png"
+    },
+    {
+      "time_s": 0.5,
+      "frame": 30,
+      "ssim": 0.998996,
+      "mean_rgb_error": 1.4586324909979425,
+      "decoded": "qa/opening-0.50s.png"
+    },
+    {
+      "time_s": 1.0,
+      "frame": 60,
+      "ssim": 0.998959,
+      "mean_rgb_error": 1.5041872427983538,
+      "decoded": "qa/opening-1.00s.png"
+    },
+    {
+      "time_s": 1.25,
+      "frame": 75,
+      "ssim": 0.99816,
+      "mean_rgb_error": 1.4765059156378602,
+      "decoded": "qa/opening-1.25s.png"
+    },
+    {
+      "time_s": 1.5,
+      "frame": 90,
+      "ssim": 0.998984,
+      "mean_rgb_error": 1.3745648469650207,
+      "decoded": "qa/opening-1.50s.png"
+    },
+    {
+      "time_s": 1.75,
+      "frame": 105,
+      "ssim": 0.998979,
+      "mean_rgb_error": 1.3768492798353908,
+      "decoded": "qa/opening-1.75s.png"
+    },
+    {
+      "time_s": 2.0,
+      "frame": 120,
+      "ssim": 0.99883,
+      "mean_rgb_error": 1.3511225244341565,
+      "decoded": "qa/opening-2.00s.png"
+    },
+    {
+      "time_s": 2.05,
+      "frame": 123,
+      "ssim": 0.998869,
+      "mean_rgb_error": 1.3453113747427983,
+      "decoded": "qa/opening-2.05s.png"
+    },
+    {
+      "time_s": 2.2,
+      "frame": 132,
+      "ssim": 0.998889,
+      "mean_rgb_error": 1.3417349858539094,
+      "decoded": "qa/opening-2.20s.png"
+    },
+    {
+      "time_s": 2.3,
+      "frame": 138,
+      "ssim": 0.998992,
+      "mean_rgb_error": 1.3241213348765433,
+      "decoded": "qa/opening-2.30s.png"
+    }
+  ],
+  "source_cover_frame0_exact": true,
+  "headline_stable_61_samples": true,
+  "opening_unique_technical_frames": 51,
+  "motion_begins": 0.016666666666666666,
+  "transition_max_mean_delta": 3.242292952674897,
+  "captions": 18,
+  "source_bound_samples": 268,
+  "decoded_bound_images": 20,
+  "recap_source_frames_checked": 120,
+  "recap_encoded_downsampled_frames_checked": 120,
+  "recap_hold_max_mean_rgb_variation": 0.33606060606060606,
+  "recap_hold_start": 33.060167,
+  "recap_hold_end": 35.060167,
+  "timestamps_checked": 2185,
+  "last_frame": {
+    "time_s": 36.4,
+    "frame": 2184,
+    "ssim": 0.999589,
+    "mean_rgb_error": 1.171356256430041,
+    "decoded": "qa/last-frame.png"
+  },
+  "mechanism_anchors": {
+    "managed_constructs": 4.74,
+    "managed_sets": 6.14,
+    "direct_new": 7.76,
+    "direct_null": 9.7,
+    "direct_fails": 11.12,
+    "constructor_explicit": 14.08,
+    "constructor_guard": 15.22,
+    "constructor_rejects": 15.8,
+    "unit_fake": 20.04,
+    "unit_direct": 20.7,
+    "unit_records": 24.04,
+    "unit_nospring": 21.6,
+    "proof_managed": 26.608125,
+    "proof_isolated": 28.7,
+    "proof_recap": 30.74,
+    "recap_complete": 32.63
+  },
+  "java_tests": 4,
+  "java_verification": {
+    "tests_found": 4,
+    "tests_succeeded": 4,
+    "tests_failed": 0,
+    "tests_skipped": 0,
+    "test_groups": {
+      "spring": {
+        "tests_found": 2,
+        "tests_succeeded": 2,
+        "tests_failed": 0,
+        "tests_skipped": 0,
+        "reports": [
+          {
+            "file": "build/results-spring/TEST-junit-jupiter.xml",
+            "name": "JUnit Jupiter",
+            "tests": "2",
+            "skipped": "0",
+            "failures": "0",
+            "errors": "0",
+            "time": "0.163",
+            "hostname": "7101b656c219",
+            "timestamp": "2026-11-29T03:57:49"
+          },
+          {
+            "file": "build/results-spring/TEST-junit-platform-suite.xml",
+            "name": "JUnit Platform Suite",
+            "tests": "0",
+            "skipped": "0",
+            "failures": "0",
+            "errors": "0",
+            "time": "0.001",
+            "hostname": "7101b656c219",
+            "timestamp": "2026-11-29T03:57:49"
+          },
+          {
+            "file": "build/results-spring/TEST-junit-vintage.xml",
+            "name": "JUnit Vintage",
+            "tests": "0",
+            "skipped": "0",
+            "failures": "0",
+            "errors": "0",
+            "time": "0",
+            "hostname": "7101b656c219",
+            "timestamp": "2026-11-29T03:57:49"
+          }
+        ],
+        "runtime_classpath": "build/core:build/main:build/test-spring:lib/ecj-3.40.0.jar:lib/junit-platform-console-standalone-1.12.2.jar:lib/micrometer-commons-1.15.4.jar:lib/micrometer-observation-1.15.4.jar:lib/spring-aop-6.2.11.jar:lib/spring-beans-6.2.11.jar:lib/spring-context-6.2.11.jar:lib/spring-core-6.2.11.jar:lib/spring-expression-6.2.11.jar:lib/spring-jcl-6.2.11.jar:lib/spring-test-6.2.11.jar",
+        "junit_exit": 0
+      },
+      "isolated": {
+        "tests_found": 2,
+        "tests_succeeded": 2,
+        "tests_failed": 0,
+        "tests_skipped": 0,
+        "reports": [
+          {
+            "file": "build/results-isolated/TEST-junit-jupiter.xml",
+            "name": "JUnit Jupiter",
+            "tests": "2",
+            "skipped": "0",
+            "failures": "0",
+            "errors": "0",
+            "time": "0.033",
+            "hostname": "7101b656c219",
+            "timestamp": "2026-11-29T03:57:49"
+          },
+          {
+            "file": "build/results-isolated/TEST-junit-platform-suite.xml",
+            "name": "JUnit Platform Suite",
+            "tests": "0",
+            "skipped": "0",
+            "failures": "0",
+            "errors": "0",
+            "time": "0.001",
+            "hostname": "7101b656c219",
+            "timestamp": "2026-11-29T03:57:49"
+          },
+          {
+            "file": "build/results-isolated/TEST-junit-vintage.xml",
+            "name": "JUnit Vintage",
+            "tests": "0",
+            "skipped": "0",
+            "failures": "0",
+            "errors": "0",
+            "time": "0",
+            "hostname": "7101b656c219",
+            "timestamp": "2026-11-29T03:57:49"
+          }
+        ],
+        "runtime_classpath": "build/core:build/test-isolated:lib/junit-platform-console-standalone-1.12.2.jar",
+        "junit_exit": 0
+      }
+    },
+    "spring_tests_found": 2,
+    "isolated_tests_found": 2,
+    "spring": "6.2.11",
+    "junit": "5.12.2",
+    "junit_platform": "1.12.2",
+    "ecj": "3.40.0",
+    "class_target": "Java17",
+    "runtime": "openjdk version \"21.0.13\" 2026-10-20\nOpenJDK Runtime Environment (build 21.0.13+9-1-deb13u2-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13+9-1-deb13u2-Debian, mixed mode, sharing)",
+    "compiler_version": "Eclipse Compiler for Java(TM) v20241112-0530, 3.40.0, Copyright IBM Corp 2000, 2020. All rights reserved.",
+    "source_sha256": {
+      "src/isolated-test/java/lesson/injection/ConstructorPaymentTest.java": "3c86563c492d9e2524944fb5a4e92e238f75ce3e82ed9ac0ff73331d08581d95",
+      "src/main/java/lesson/injection/ConstructorPaymentService.java": "382c9e2d2baa7059b90d51efb4b0f2d81efc01cc9e407ac5c663316a4dadecd4",
+      "src/main/java/lesson/injection/FieldPaymentService.java": "7c1611238ace62d51bf778a39f8ddb3748eee6e891cde53bcbc5530a63aa9a29",
+      "src/main/java/lesson/injection/PaymentConfig.java": "8d5054888e28508b6c287af0b4d8348a854cde97c83514c862b705f0b50e9c5e",
+      "src/main/java/lesson/injection/PaymentGateway.java": "1033c348a8b7893607c2de4c1f046182866ea3993a146b7c218466e73529e4e8",
+      "src/test/java/lesson/injection/SpringPaymentTest.java": "d69ab0898df71bc91e39358f3d37d2fc478518999c1839a1b0e6dbfbf3f676d5"
+    },
+    "proof_lines": [
+      "managed field: demo-paid:2500",
+      "managed constructor: demo-paid:2500",
+      "managed gateways same: true",
+      "manual field null: true",
+      "manual field pay: NullPointerException",
+      "isolated result: fake-paid:2500",
+      "isolated gateway calls: 1",
+      "isolated charged cents: 2500",
+      "isolated Spring class absent: true",
+      "explicit null guard: rejected"
+    ],
+    "compile_exit": 0,
+    "junit_exit": 0,
+    "spring_junit_exit": 0,
+    "isolated_junit_exit": 0,
+    "compile_stderr_empty": true,
+    "spring_junit_stderr_empty": true,
+    "isolated_junit_stderr_empty": true,
+    "managed_runtime_classpath": "build/core:build/main:build/test-spring:lib/ecj-3.40.0.jar:lib/junit-platform-console-standalone-1.12.2.jar:lib/micrometer-commons-1.15.4.jar:lib/micrometer-observation-1.15.4.jar:lib/spring-aop-6.2.11.jar:lib/spring-beans-6.2.11.jar:lib/spring-context-6.2.11.jar:lib/spring-core-6.2.11.jar:lib/spring-expression-6.2.11.jar:lib/spring-jcl-6.2.11.jar:lib/spring-test-6.2.11.jar",
+    "isolated_runtime_classpath": "build/core:build/test-isolated:lib/junit-platform-console-standalone-1.12.2.jar",
+    "isolated_runtime_no_spring_jars": true,
+    "isolated_spring_class_absent": true,
+    "isolated_test_scope": "Actual runtime contains only pure Java constructor service/interface, isolated test and standalone JUnit. Class.forName(ApplicationContext) throws ClassNotFoundException as asserted.",
+    "null_safety_scope": "Objects.requireNonNull in the constructor explicitly rejects null; constructor injection alone does not guarantee non-null.",
+    "business_scope": "In-memory demo/fake gateway; no real payment or comprehensive application behavior claim.",
+    "qa_official_pages_hash_checked": 3,
+    "qa_official_claims_checked": 8,
+    "qa_pinned_jars_hash_checked": 11
+  },
+  "loudness": {
+    "input_i": "-15.89",
+    "input_tp": "-1.49",
+    "input_lra": "2.80",
+    "input_thresh": "-26.67",
+    "output_i": "-15.92",
+    "output_tp": "-1.50",
+    "output_lra": "3.20",
+    "output_thresh": "-26.50",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.08"
+  },
+  "silence_intervals": [],
+  "sha256": "8b0acff49821f9db0f8f701f4df6d1cf9fa42d09383866d87d39eaeab8ce4442",
+  "asr": {
+    "model": "faster-whisper small.en int8",
+    "narration_sha256": "c0fdcd3e51dd50986e4710aa82dcab68a0ad43c2bada31e852abeaefdf7e1118",
+    "reference_words": 83,
+    "asr_words": 83,
+    "edit_distance": 0,
+    "normalized_word_error_rate": 0.0,
+    "transcript": "This service hides a required dependency. Field injection works in spring. Spring constructs the service, then sets its gateway. Use new outside spring and that field stays null, calling pay then fails. Constructor injection makes the gateway explicit. Our null check rejects null, constructors alone don't. In a unit test, pass a fake gateway directly. No spring context is needed. The fake records exactly one payment call. Both managed versions pass. The isolated test passes too, make required dependencies visible. Thanks for watching!",
+    "normalization": "lowercase, strip apostrophes, punctuation to word boundaries; no ASR prompt"
+  },
+  "narration_metrics": {
+    "duration_s": 36.40091666666667,
+    "sample_rate": 48000,
+    "channels": 1,
+    "peak_dbfs": -1.5144139336161295,
+    "rms_dbfs": -20.28607566424767,
+    "clipped_samples": 0,
+    "speech_above_minus60db_onset_s": 0.015125,
+    "speech_above_minus60db_end_s": 36.1355625,
+    "endpoint_first_sample": 0.0,
+    "endpoint_last_sample": 0.0,
+    "f0_voiced_frames": 2109,
+    "f0_10pct_hz": 88.86585313719385,
+    "f0_50pct_hz": 114.58099246924999,
+    "f0_90pct_hz": 171.677511892231,
+    "f0_std_semitones": 4.480777015067608
+  },
+  "listening_acceptance": "INCOMPLETE: no actual auditory review performed",
+  "browser_phone_playback": "UNTESTED",
+  "validated_file_sha256": {
+    "video.mp4": "8b0acff49821f9db0f8f701f4df6d1cf9fa42d09383866d87d39eaeab8ce4442",
+    "cover.png": "f095bdedd9d68460549152fd2c18e2e42a471036dbaf74e4c22c46f7053a8c16",
+    "first-frame.png": "a179a0c4740f8f94066e0254d47b4a78e77c364c507771c92cc590251f047860",
+    "thumbnail-style.json": "20fa8919ece02f5cdbdda2694607aca0558a4c9698a8dfac0c8ed87fda678f13",
+    "subtitle-style.json": "f87300b026b08f28b24e17d5bdfc0f4bfb4de8e7ae8d5fd948af1e8117df7083",
+    "subtitles.srt": "b0e0f0d74a6bf48ffc7141fb424d7d3a1e88ebc75ed12b67ce89d9753ead254d",
+    "narration.wav": "c0fdcd3e51dd50986e4710aa82dcab68a0ad43c2bada31e852abeaefdf7e1118",
+    "source/timing.json": "566a9cd186229c672be992cde5cc7ee9197e40dcaff5ac0cf02d871cb3109c0e",
+    "source/script-input.json": "bb88cc30b20295fabbccfa0abeca1ace65da63e86acb237344f8984f81204ad7",
+    "source/animation/render.py": "a473de4c16fa04c4b661c0e8dd3eec9224e3930a315fbcb7be3a094471bb861f",
+    "source/animation/validate.py": "e306f19351ee9c71cc87fd40b0eee525071ea1d97b7cb42f57e75426be5eb2f6",
+    "source/animation/report.py": "999d0fd436f3c80cc71a91d4097aea37339aa280d878aa26bb829fbeadcd1c79",
+    "source/animation/deliver.py": "c2999cdef93b22d471d011000d6475bb36d53e583c8e49215a74ccee99b88008",
+    "source/animation/audio_mix.py": "04fcacb76ace9785a3e307d182791c07f389af80c147721a9425b5abd69ce781",
+    "source/animation/mix.wav": "433da4876c8489af588bef6b178986408a2d0593715e2c04fa7749fa0d94fc97",
+    "source/voice/asr-summary.json": "c7b62733614940fd72d7ab2c557079dfdc97f8b3df079c01af6fc3a5b7dea69d",
+    "source/voice/asr.json": "9d9ea3ed0c48d407a75f8e70bffa39b0bd8847868622a62547259fb62d77a6a4",
+    "source/evidence/java-verification-result.json": "3d7473ca39c1eb8b72a20aa36647fd19ab66ad13fe4f471f52b75d8f0c31f500",
+    "source/evidence/java-junit-spring.stdout.txt": "551020407dafc182b6d438c1654526e733a57a160d810148a845f4996db63c8b",
+    "source/evidence/java-junit-isolated.stdout.txt": "bb7a4e6172a856b895c20584de0402646f8c6314980f4ad5ffc1f8ff1bf845c4",
+    "source/evidence/java-junit-spring.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/evidence/java-junit-isolated.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/evidence/java-junit-spring.command.json": "87bbbc434cc53cdaec91924e78bfa92f567412cf028da3c6021e897513b5cd09",
+    "source/evidence/java-junit-isolated.command.json": "0e29388f1975c6bd746d8b40afb13fe6d9cb61b2c25c7f8ddfa0a9b443a36535",
+    "source/evidence/java-doc-official-documentation.json": "b11be401820f656f773ff9119dd872be36a970e9c7fa4face03f7e08f74a2d06",
+    "source/evidence/java-published-checksums.json": "111a22ee1d848fd44a3b725ce1abe7ea04db8537c1f1610340cbd09f82e28f3b"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-i",
+    "/workspace/spring-framework-lessons/output/week-02/day-05/video.mp4",
+    "-vf",
+    "select=between(n\\,1984\\,2103),crop=880:960:100:330,scale=110:120",
+    "-vsync",
+    "0",
+    "-f",
+    "rawvideo",
+    "-pix_fmt",
+    "rgb24",
+    "-"
+  ],
+  "exit_code": 0
+}

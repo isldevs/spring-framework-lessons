@@ -1,0 +1,1 @@
+Approved topic Field vs constructor; publication2026-11-27, proposed19:00Asia/Phnom_Penh(12:00UTC). Files only, no publication. Manual approval and actual voice listening acceptance required. Choose opening thumbnail frame where supported; confirm current AI disclosure, crop and account controls. No automatic thumbnail selection or monetization approval.

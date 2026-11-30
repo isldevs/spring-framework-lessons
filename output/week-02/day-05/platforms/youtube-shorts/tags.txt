@@ -1,0 +1,1 @@
+field injection, constructor injection, Spring Framework, dependency injection, PaymentService, PaymentGateway, Autowired, Java unit testing, test double, Objects.requireNonNull, JUnit 5, Java, iSLDevs

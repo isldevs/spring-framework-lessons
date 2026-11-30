@@ -1,0 +1,186 @@
+synth 0 This service hides a required dependency. speed 1.02
+single scene batch; phonemes 43
+duration 2.2555833333333335 total 2.3355833333333336 phoneme timings 0
+synth 1 Field injection works in Spring. Spring constructs the service, then sets its gateway. speed 1.02
+single scene batch; phonemes 92
+duration 5.1866666666666665 total 7.60225 phoneme timings 0
+synth 2 Use new outside Spring, and that field stays null. Calling pay then fails. speed 1.02
+single scene batch; phonemes 81
+duration 4.41625 total 12.0985 phoneme timings 0
+synth 3 Constructor injection makes the gateway explicit. Our null check rejects null; constructors alone don't. speed 1.02
+single scene batch; phonemes 114
+duration 6.5705 total 18.749 phoneme timings 0
+synth 4 In a unit test, pass a fake gateway directly. No Spring context is needed. The fake records exactly one payment call. speed 1.02
+single scene batch; phonemes 135
+duration 7.779125 total 26.608124999999998 phoneme timings 0
+synth 5 Both managed versions pass. The isolated test passes too. Make required dependencies visible. speed 1.02
+single scene batch; phonemes 103
+duration 6.452041666666666 total 35.06016666666666 phoneme timings 0
+synth 6 Thanks for watching. speed 1.02
+single scene batch; phonemes 21
+duration 1.09075 total 36.40091666666666 phoneme timings 0
+{
+  "sample_rate": 48000,
+  "voice": "am_puck80_fenrir20",
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "delivery_target": "Younger to middle adult male; smooth, connected explanation. No pitch shifting. Perceived age and naturalness require listening acceptance.",
+  "speed": 1.02,
+  "hook_speed": 1.02,
+  "inference_speed_per_scene": {
+    "1": 1.02,
+    "2": 1.02,
+    "3": 1.02,
+    "4": 1.02,
+    "5": 1.02,
+    "6": 1.02,
+    "7": 1.02
+  },
+  "one_inference_batch_per_scene": true,
+  "regenerated_scene_only": 5,
+  "regenerated_scenes": [
+    5
+  ],
+  "reused_scene_segments": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+  ],
+  "recap_hold_seconds": 2.0,
+  "recap_hold_start": 33.060167,
+  "recap_hold_end": 35.060167,
+  "thanks_start": 35.060167,
+  "thanks_end": 36.400917,
+  "duration": 36.40091666666667,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.335583
+    },
+    {
+      "scene": 2,
+      "start": 2.335583,
+      "end": 7.60225
+    },
+    {
+      "scene": 3,
+      "start": 7.60225,
+      "end": 12.0985
+    },
+    {
+      "scene": 4,
+      "start": 12.0985,
+      "end": 18.749
+    },
+    {
+      "scene": 5,
+      "start": 18.749,
+      "end": 26.608125
+    },
+    {
+      "scene": 6,
+      "start": 26.608125,
+      "end": 35.060167
+    },
+    {
+      "scene": 7,
+      "start": 35.060167,
+      "end": 36.400917
+    }
+  ],
+  "phrases": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.255583,
+      "text": "This service hides a required dependency."
+    },
+    {
+      "scene": 2,
+      "start": 2.335583,
+      "end": 7.52225,
+      "text": "Field injection works in Spring. Spring constructs the service, then sets its gateway."
+    },
+    {
+      "scene": 3,
+      "start": 7.60225,
+      "end": 12.0185,
+      "text": "Use new outside Spring, and that field stays null. Calling pay then fails."
+    },
+    {
+      "scene": 4,
+      "start": 12.0985,
+      "end": 18.669,
+      "text": "Constructor injection makes the gateway explicit. Our null check rejects null; constructors alone don't."
+    },
+    {
+      "scene": 5,
+      "start": 18.749,
+      "end": 26.528125,
+      "text": "In a unit test, pass a fake gateway directly. No Spring context is needed. The fake records exactly one payment call."
+    },
+    {
+      "scene": 6,
+      "start": 26.608125,
+      "end": 33.060167,
+      "text": "Both managed versions pass. The isolated test passes too. Make required dependencies visible."
+    },
+    {
+      "scene": 7,
+      "start": 35.060167,
+      "end": 36.150917,
+      "text": "Thanks for watching."
+    }
+  ],
+  "captions": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.255583,
+      "text": "This service hides a required dependency."
+    },
+    {
+      "scene": 2,
+      "start": 2.335583,
+      "end": 7.52225,
+      "text": "Field injection works in Spring. Spring constructs the service, then sets its gateway."
+    },
+    {
+      "scene": 3,
+      "start": 7.60225,
+      "end": 12.0185,
+      "text": "Use new outside Spring, and that field stays null. Calling pay then fails."
+    },
+    {
+      "scene": 4,
+      "start": 12.0985,
+      "end": 18.669,
+      "text": "Constructor injection makes the gateway explicit. Our null check rejects null; constructors alone don't."
+    },
+    {
+      "scene": 5,
+      "start": 18.749,
+      "end": 26.528125,
+      "text": "In a unit test, pass a fake gateway directly. No Spring context is needed. The fake records exactly one payment call."
+    },
+    {
+      "scene": 6,
+      "start": 26.608125,
+      "end": 33.060167,
+      "text": "Both managed versions pass. The isolated test passes too. Make required dependencies visible."
+    },
+    {
+      "scene": 7,
+      "start": 35.060167,
+      "end": 36.150917,
+      "text": "Thanks for watching."
+    }
+  ],
+  "caption_method": "Scene utterance boundaries are exact synthesis edit points. Shorter display captions will use independent ASR word timing."
+}

@@ -1,0 +1,137 @@
+{
+  "tests_found": 4,
+  "tests_succeeded": 4,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "test_groups": {
+    "spring": {
+      "tests_found": 2,
+      "tests_succeeded": 2,
+      "tests_failed": 0,
+      "tests_skipped": 0,
+      "reports": [
+        {
+          "file": "build/results-spring/TEST-junit-jupiter.xml",
+          "name": "JUnit Jupiter",
+          "tests": "2",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0.163",
+          "hostname": "7101b656c219",
+          "timestamp": "2026-11-29T03:57:49"
+        },
+        {
+          "file": "build/results-spring/TEST-junit-platform-suite.xml",
+          "name": "JUnit Platform Suite",
+          "tests": "0",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0.001",
+          "hostname": "7101b656c219",
+          "timestamp": "2026-11-29T03:57:49"
+        },
+        {
+          "file": "build/results-spring/TEST-junit-vintage.xml",
+          "name": "JUnit Vintage",
+          "tests": "0",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0",
+          "hostname": "7101b656c219",
+          "timestamp": "2026-11-29T03:57:49"
+        }
+      ],
+      "runtime_classpath": "build/core:build/main:build/test-spring:lib/ecj-3.40.0.jar:lib/junit-platform-console-standalone-1.12.2.jar:lib/micrometer-commons-1.15.4.jar:lib/micrometer-observation-1.15.4.jar:lib/spring-aop-6.2.11.jar:lib/spring-beans-6.2.11.jar:lib/spring-context-6.2.11.jar:lib/spring-core-6.2.11.jar:lib/spring-expression-6.2.11.jar:lib/spring-jcl-6.2.11.jar:lib/spring-test-6.2.11.jar",
+      "junit_exit": 0
+    },
+    "isolated": {
+      "tests_found": 2,
+      "tests_succeeded": 2,
+      "tests_failed": 0,
+      "tests_skipped": 0,
+      "reports": [
+        {
+          "file": "build/results-isolated/TEST-junit-jupiter.xml",
+          "name": "JUnit Jupiter",
+          "tests": "2",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0.033",
+          "hostname": "7101b656c219",
+          "timestamp": "2026-11-29T03:57:49"
+        },
+        {
+          "file": "build/results-isolated/TEST-junit-platform-suite.xml",
+          "name": "JUnit Platform Suite",
+          "tests": "0",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0.001",
+          "hostname": "7101b656c219",
+          "timestamp": "2026-11-29T03:57:49"
+        },
+        {
+          "file": "build/results-isolated/TEST-junit-vintage.xml",
+          "name": "JUnit Vintage",
+          "tests": "0",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0",
+          "hostname": "7101b656c219",
+          "timestamp": "2026-11-29T03:57:49"
+        }
+      ],
+      "runtime_classpath": "build/core:build/test-isolated:lib/junit-platform-console-standalone-1.12.2.jar",
+      "junit_exit": 0
+    }
+  },
+  "spring_tests_found": 2,
+  "isolated_tests_found": 2,
+  "spring": "6.2.11",
+  "junit": "5.12.2",
+  "junit_platform": "1.12.2",
+  "ecj": "3.40.0",
+  "class_target": "Java17",
+  "runtime": "openjdk version \"21.0.13\" 2026-10-20\nOpenJDK Runtime Environment (build 21.0.13+9-1-deb13u2-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13+9-1-deb13u2-Debian, mixed mode, sharing)",
+  "compiler_version": "Eclipse Compiler for Java(TM) v20241112-0530, 3.40.0, Copyright IBM Corp 2000, 2020. All rights reserved.",
+  "source_sha256": {
+    "src/isolated-test/java/lesson/injection/ConstructorPaymentTest.java": "3c86563c492d9e2524944fb5a4e92e238f75ce3e82ed9ac0ff73331d08581d95",
+    "src/main/java/lesson/injection/ConstructorPaymentService.java": "382c9e2d2baa7059b90d51efb4b0f2d81efc01cc9e407ac5c663316a4dadecd4",
+    "src/main/java/lesson/injection/FieldPaymentService.java": "7c1611238ace62d51bf778a39f8ddb3748eee6e891cde53bcbc5530a63aa9a29",
+    "src/main/java/lesson/injection/PaymentConfig.java": "8d5054888e28508b6c287af0b4d8348a854cde97c83514c862b705f0b50e9c5e",
+    "src/main/java/lesson/injection/PaymentGateway.java": "1033c348a8b7893607c2de4c1f046182866ea3993a146b7c218466e73529e4e8",
+    "src/test/java/lesson/injection/SpringPaymentTest.java": "d69ab0898df71bc91e39358f3d37d2fc478518999c1839a1b0e6dbfbf3f676d5"
+  },
+  "proof_lines": [
+    "managed field: demo-paid:2500",
+    "managed constructor: demo-paid:2500",
+    "managed gateways same: true",
+    "manual field null: true",
+    "manual field pay: NullPointerException",
+    "isolated result: fake-paid:2500",
+    "isolated gateway calls: 1",
+    "isolated charged cents: 2500",
+    "isolated Spring class absent: true",
+    "explicit null guard: rejected"
+  ],
+  "compile_exit": 0,
+  "junit_exit": 0,
+  "spring_junit_exit": 0,
+  "isolated_junit_exit": 0,
+  "compile_stderr_empty": true,
+  "spring_junit_stderr_empty": true,
+  "isolated_junit_stderr_empty": true,
+  "managed_runtime_classpath": "build/core:build/main:build/test-spring:lib/ecj-3.40.0.jar:lib/junit-platform-console-standalone-1.12.2.jar:lib/micrometer-commons-1.15.4.jar:lib/micrometer-observation-1.15.4.jar:lib/spring-aop-6.2.11.jar:lib/spring-beans-6.2.11.jar:lib/spring-context-6.2.11.jar:lib/spring-core-6.2.11.jar:lib/spring-expression-6.2.11.jar:lib/spring-jcl-6.2.11.jar:lib/spring-test-6.2.11.jar",
+  "isolated_runtime_classpath": "build/core:build/test-isolated:lib/junit-platform-console-standalone-1.12.2.jar",
+  "isolated_runtime_no_spring_jars": true,
+  "isolated_spring_class_absent": true,
+  "isolated_test_scope": "Actual runtime contains only pure Java constructor service/interface, isolated test and standalone JUnit. Class.forName(ApplicationContext) throws ClassNotFoundException as asserted.",
+  "null_safety_scope": "Objects.requireNonNull in the constructor explicitly rejects null; constructor injection alone does not guarantee non-null.",
+  "business_scope": "In-memory demo/fake gateway; no real payment or comprehensive application behavior claim."
+}

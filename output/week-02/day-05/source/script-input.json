@@ -1,0 +1,14 @@
+{
+  "topic": "Field vs constructor",
+  "publication_date": "2026-11-27",
+  "time": "19:00 Asia/Phnom_Penh (proposed)",
+  "phrases": [
+    "This service hides a required dependency.",
+    "Field injection works in Spring. Spring constructs the service, then sets its gateway.",
+    "Use new outside Spring, and that field stays null. Calling pay then fails.",
+    "Constructor injection makes the gateway explicit. Our null check rejects null; constructors alone don't.",
+    "In a unit test, pass a fake gateway directly. No Spring context is needed. The fake records exactly one payment call.",
+    "Both managed versions pass. The isolated test passes too. Make required dependencies visible.",
+    "Thanks for watching."
+  ]
+}

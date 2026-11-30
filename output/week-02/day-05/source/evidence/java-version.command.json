@@ -1,0 +1,8 @@
+{
+  "command": [
+    "java",
+    "-version"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-02/day-05/source/java",
+  "exit_code": 0
+}

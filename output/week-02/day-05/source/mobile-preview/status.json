@@ -1,0 +1,15 @@
+{
+  "state": "prepared-unpublished",
+  "site_registered": false,
+  "site_deployed": false,
+  "live_url": null,
+  "master_sha256": "8b0acff49821f9db0f8f701f4df6d1cf9fa42d09383866d87d39eaeab8ce4442",
+  "copied_media_hash_equal": true,
+  "html_controls_inline_source_poster_downloads_checked": true,
+  "actual_duration_display_checked": true,
+  "javascript_syntax_exit": 0,
+  "browser_playback_tested": false,
+  "physical_phone_tested": false,
+  "manual_deployment_approval_required": true,
+  "scope": "Source parser, syntax and hash checks only. No browser/phone playback or auditory approval; no deployment authorized under current manual-publication brief."
+}

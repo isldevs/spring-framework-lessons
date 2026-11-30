@@ -1,0 +1,54 @@
+{
+  "word_distinctions": {
+    "field injection": "fˈiːld ɪndʒˈɛkʃən",
+    "constructor": "kənstɹˈʌktɚ",
+    "gateway": "ɡˈeɪtweɪ",
+    "null check": "nˈʌl tʃˈɛk",
+    "isolated test": "ˈaɪsəlˌeɪɾᵻd tˈɛst",
+    "Thanks for watching.": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "text": "This service hides a required dependency.",
+      "phonemes": "ðɪs sˈɜːvɪs hˈaɪdz ɐ ɹᵻkwˈaɪɚd dᵻpˈɛndənsi.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 2,
+      "text": "Field injection works in Spring. Spring constructs the service, then sets its gateway.",
+      "phonemes": "fˈiːld ɪndʒˈɛkʃən wˈɜːks ɪn spɹˈɪŋ. spɹˈɪŋ kˈɑːnstɹʌkts ðə sˈɜːvɪs, ðˈɛn sˈɛts ɪts ɡˈeɪtweɪ.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 3,
+      "text": "Use new outside Spring, and that field stays null. Calling pay then fails.",
+      "phonemes": "jˈuːs nˈuː aʊtsˈaɪd spɹˈɪŋ, ænd ðæt fˈiːld stˈeɪz nˈʌl. kˈɔːlɪŋ pˈeɪ ðˈɛn fˈeɪlz.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 4,
+      "text": "Constructor injection makes the gateway explicit. Our null check rejects null; constructors alone don't.",
+      "phonemes": "kənstɹˈʌktɚɹ ɪndʒˈɛkʃən mˌeɪks ðə ɡˈeɪtweɪ ɛksplˈɪsɪt. ˌaʊɚ nˈʌl tʃˈɛk ɹᵻdʒˈɛkts nˈʌl; kənstɹˈʌktɚz ɐlˈoʊn dˈoʊnt.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 5,
+      "text": "In a unit test, pass a fake gateway directly. No Spring context is needed. The fake records exactly one payment call.",
+      "phonemes": "ɪn ɐ jˈuːnɪt tˈɛst, pˈæs ɐ fˈeɪk ɡˈeɪtweɪ dᵻɹˈɛktli. nˈoʊ spɹˈɪŋ kˈɑːntɛkst ɪz nˈiːdᵻd. ðə fˈeɪk ɹˈɛkɚdz ɛɡzˈæktli wˈʌn pˈeɪmənt kˈɔːl.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 6,
+      "text": "Both managed versions pass. The isolated test passes too. Make required dependencies visible.",
+      "phonemes": "bˈoʊθ mˈænɪdʒd vˈɜːʒənz pˈæs. ðɪ ˈaɪsəlˌeɪɾᵻd tˈɛst pˈæsᵻz tˈuː. mˌeɪk ɹᵻkwˈaɪɚd dᵻpˈɛndənsiz vˈɪzᵻbəl.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 7,
+      "text": "Thanks for watching.",
+      "phonemes": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ.",
+      "inference_batches": 1
+    }
+  ]
+}

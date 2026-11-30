@@ -1,0 +1,121 @@
+{
+  "font_family": "Inter",
+  "font_weight": 900,
+  "font_sizes": [
+    104,
+    104,
+    104
+  ],
+  "font_size": 104,
+  "font_axes": {
+    "opsz": 32,
+    "wght": 900
+  },
+  "font_file": "source/assets/Inter-Variable.ttf",
+  "font_sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+  "text_color": "#FFFFFF",
+  "headline_lines": [
+    "Field Injection",
+    "vs Constructor",
+    "Which Is Better?"
+  ],
+  "headline_line_bounds": [
+    {
+      "text": "Field Injection",
+      "size": 104,
+      "origin": [
+        110,
+        475
+      ],
+      "bbox": [
+        110,
+        499,
+        820,
+        597
+      ]
+    },
+    {
+      "text": "vs Constructor",
+      "size": 104,
+      "origin": [
+        128,
+        626
+      ],
+      "bbox": [
+        127,
+        650,
+        889,
+        728
+      ]
+    },
+    {
+      "text": "Which Is Better?",
+      "size": 104,
+      "origin": [
+        110,
+        777
+      ],
+      "bbox": [
+        110,
+        801,
+        938,
+        879
+      ]
+    }
+  ],
+  "headline_bounds": [
+    110,
+    499,
+    938,
+    879
+  ],
+  "headline_roi": [
+    100,
+    450,
+    990,
+    915
+  ],
+  "technical_roi": [
+    100,
+    930,
+    980,
+    1275
+  ],
+  "highlight": {
+    "background": "#0866FF",
+    "corner_radius": 20,
+    "padding": [
+      18,
+      8
+    ],
+    "bounds": [
+      109,
+      642,
+      907,
+      736
+    ]
+  },
+  "highlighted_phrase": "vs Constructor",
+  "safe_area": [
+    90,
+    250,
+    990,
+    1520
+  ],
+  "source_frame0_pixel_identical_to_cover": true,
+  "opening_caption": "This service hides a required dependency.",
+  "caption_region": [
+    90,
+    1295,
+    990,
+    1505
+  ],
+  "stable_headline_seconds": [
+    0,
+    1
+  ],
+  "technical_transition_seconds": [
+    1,
+    2
+  ]
+}

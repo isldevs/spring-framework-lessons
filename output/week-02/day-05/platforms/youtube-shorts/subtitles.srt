@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:02,256
+This service hides a required dependency.
+
+2
+00:00:02,336 --> 00:00:04,600
+Field injection works in Spring.
+
+3
+00:00:04,600 --> 00:00:05,960
+Spring constructs the service,
+
+4
+00:00:05,960 --> 00:00:07,522
+then sets its gateway.
+
+5
+00:00:07,602 --> 00:00:08,720
+Use new outside Spring,
+
+6
+00:00:08,720 --> 00:00:10,380
+and that field stays null.
+
+7
+00:00:10,380 --> 00:00:12,018
+Calling pay then fails.
+
+8
+00:00:12,098 --> 00:00:15,120
+Constructor injection makes the gateway explicit.
+
+9
+00:00:15,120 --> 00:00:17,220
+Our null check rejects null;
+
+10
+00:00:17,220 --> 00:00:18,669
+constructors alone don't.
+
+11
+00:00:18,749 --> 00:00:19,700
+In a unit test,
+
+12
+00:00:19,700 --> 00:00:21,600
+pass a fake gateway directly.
+
+13
+00:00:21,600 --> 00:00:23,640
+No Spring context is needed.
+
+14
+00:00:23,640 --> 00:00:26,528
+The fake records exactly one payment call.
+
+15
+00:00:26,608 --> 00:00:28,200
+Both managed versions pass.
+
+16
+00:00:28,200 --> 00:00:30,740
+The isolated test passes too.
+
+17
+00:00:30,740 --> 00:00:33,060
+Make required dependencies visible.
+
+18
+00:00:35,060 --> 00:00:36,151
+Thanks for watching.
+

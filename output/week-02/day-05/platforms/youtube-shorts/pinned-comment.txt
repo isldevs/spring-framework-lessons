@@ -1,0 +1,3 @@
+Field injection works when Spring manages the instance. A plain new call does not run Spring's field-injection step.
+
+Constructor injection exposes the required argument and makes a fake easy to supply in a unit test. Our Objects.requireNonNull check rejects null; constructor injection by itself does not guarantee non-null.

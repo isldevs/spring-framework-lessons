@@ -1,0 +1,9 @@
+A service can look easy to construct while hiding a required dependency. ☕
+
+Both versions work when Spring manages them. But a plain new call leaves the @Autowired field unset. Constructor injection makes the gateway an explicit argument, so an isolated unit test can pass a fake directly.
+
+Four real tests check the managed services, the unset field, isolated behavior and our explicit null guard. The isolated run uses no Spring JARs. Constructors alone do not guarantee non-null values; this example checks explicitly.
+
+No real payment is processed. Narration is AI-generated.
+
+#DependencyInjection #SpringFramework #ConstructorInjection #Java #UnitTesting #JavaDevelopers #iSLDevs

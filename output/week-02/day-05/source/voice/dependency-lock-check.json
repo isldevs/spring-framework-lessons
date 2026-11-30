@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "-m",
+    "pip",
+    "freeze"
+  ],
+  "exit_code": 0,
+  "matches_retained_lock": true
+}

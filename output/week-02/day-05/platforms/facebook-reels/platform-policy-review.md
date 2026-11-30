@@ -1,0 +1,16 @@
+# Platform policy review — Field vs constructor
+
+Six official sources were actually retrieved on 2026-11-29. source/evidence/policy-official-snapshots.json retains HTTP status, final URL, title, response SHA-256 and one bounded excerpt per source. Follow-up text inspection recorded the relevant upload/disclosure/cover terms and their limited applicability. Full copyrighted policy responses are not redistributed. These are evidence of the review, not platform approval.
+
+| Official source | Applicable finding and limit |
+| --- | --- |
+| [YouTube GenAI disclosure](https://support.google.com/youtube/answer/14328491?hl=en) | Assess realistic-sounding generated narration separately from schematic animation. Current documentation includes AI use under Attributes. Do not infer a blanket TTS exemption; confirm the current upload control. A description statement does not replace required native disclosure. |
+| [YouTube monetization policies](https://support.google.com/youtube/answer/1311392?hl=en) | Inauthentic/mass-produced and reused-content rules require meaningful original value. A reusable visual style and compatible input licenses do not guarantee eligibility. This lesson contributes original explanation and actual tests; no monetization outcome is promised. |
+| [YouTube Shorts creation](https://support.google.com/youtube/answer/10343433?hl=en) | The app documents manual frame selection. Select the recognizable opening frame where supported and inspect its crop. An encoded cover cannot force automatic thumbnail selection. |
+| [Meta generated-audio disclosure](https://about.fb.com/news/2026/02/meta-prepares-for-2026-us-midterms/) | The article includes an organic-content rule for digitally created realistic-sounding audio. Its election context does not make this lesson political advertising. Confirm the actual AI info/self-disclosure control for the narration. |
+| [Meta originality guidance](https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/) | Directly produced, substantive educational work supports provenance. It does not guarantee account eligibility, distribution or monetization approval. |
+| [Meta Reels tutorial](https://business-auth.facebook.com/business/learn/lessons/what-are-fb-ig-reels) | The tutorial covers Instagram alongside Facebook guidance and mentions cover editing. Confirm the current Facebook/account/device control; do not assume every illustrated Instagram control exists in the Facebook flow. |
+
+Before manual publication, confirm actual voice listening acceptance, publication approval and the proposed date/time. Review current account notices and native AI disclosure controls, and select the opening frame/cover manually where supported. Check feed/profile crops in the actual app. Both platform texts state that narration is AI-generated. Avoid engagement bait and misleading claims; no automatic thumbnail selection or monetization guarantee is made.
+
+The phone-preview player is prepared locally only. It has not been deployed or published for this lesson. No social upload, scheduling or cover selection has occurred. Browser/physical-phone playback and auditory acceptance remain unverified unless separately documented by actual review. Repository file/source delivery has separate standing authorization.

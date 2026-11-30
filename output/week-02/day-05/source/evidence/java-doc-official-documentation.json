@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "autowired-api",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/annotation/Autowired.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/annotation/Autowired.html",
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T03:58:49.591604+00:00",
+    "response_sha256": "4674d532b219ae67ffd7e3d00580037e34b1b39b6034272405bfe5d61908f75e",
+    "text_sha256": "4201f4ca2f3d58f59841c76562894166703dd26f67fe639fa8522e1e2bf7aa3c",
+    "claims": [
+      {
+        "claim": "field-timing",
+        "needle": "Fields are injected right after construction of a bean",
+        "offset": 1710,
+        "exact_excerpt": "n if not annotated. An annotated constructor does not have to be public. Autowired Fields Fields are injected right after construction of a bean, before any config methods are invoked. Such a config field does not have to be public. Autowired Methods Config methods may have an arbitrary name and any number of arguments; each of those arguments will be autowired with a matching bean in the Spring container. Bean property setter methods are effectively just a special case of such a general config method. Such config meth"
+      },
+      {
+        "claim": "field-visibility",
+        "needle": "Such a config field does not have to be public",
+        "offset": 1805,
+        "exact_excerpt": "s are injected right after construction of a bean, before any config methods are invoked. Such a config field does not have to be public. Autowired Methods Config methods may have an arbitrary name and any number of arguments; each of those arguments will be autowired with a matching bean in the Spring container. Bean property setter methods are effectively just a special case of such a general config method. Such config methods do not have to be public. Autowired Parameters Although @Autowired can technically "
+      },
+      {
+        "claim": "single-constructor",
+        "needle": "If a class only declares a single constructor to begin with",
+        "offset": 1532,
+        "exact_excerpt": "annotated with @Autowired , then a primary/default constructor (if present) will be used. If a class only declares a single constructor to begin with, it will always be used, even if not annotated. An annotated constructor does not have to be public. Autowired Fields Fields are injected right after construction of a bean, before any config methods are invoked. Such a config field does not have to be public. Autowired Methods Config methods may have an arbitrary name and any number of arguments; each of those arguments will "
+      }
+    ]
+  },
+  {
+    "slug": "dependency-reference",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/6.2/core/beans/dependencies/factory-collaborators.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/6.2/core/beans/dependencies/factory-collaborators.html",
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T03:58:49.621826+00:00",
+    "response_sha256": "d4fd1a1317cd4f2a56f1afe6f611079faaee20f2913dc083f5e1b035027c75e8",
+    "text_sha256": "7f3ce3b1e99847ac1bd9ba93729bcc329c80f7d2a2c0a97b6d4f81fdceeaadf8",
+    "claims": [
+      {
+        "claim": "constructor-arguments",
+        "needle": "constructor arguments",
+        "offset": 11080,
+        "exact_excerpt": " define their dependencies (that is, the other objects with which they work) only through constructor arguments, arguments to a factory method, or properties that are set on the object instance after it is constructed or returned from a factory method. The container then injects those dependencies when it creates the bean. This process is fundamentally the inverse (hence the name, Inversion of Control) of the bean itself controlling the instantiation or location of its dependencies on i"
+      },
+      {
+        "claim": "recommended-constructor",
+        "needle": "The Spring team generally advocates constructor injection",
+        "offset": 19564,
+        "exact_excerpt": "; however, constructor injection with programmatic validation of arguments is preferable. The Spring team generally advocates constructor injection, as it lets you implement application components as immutable objects and ensures that required dependencies are not null . Furthermore, constructor-injected components are always returned to the client (calling) code in a fully initialized state. As a side note, a large number of constructor arguments is a bad code smell, implying that the class likely has too many responsibi"
+      },
+      {
+        "claim": "required-dependencies",
+        "needle": "required dependencies",
+        "offset": 19709,
+        "exact_excerpt": "on, as it lets you implement application components as immutable objects and ensures that required dependencies are not null . Furthermore, constructor-injected components are always returned to the client (calling) code in a fully initialized state. As a side note, a large number of constructor arguments is a bad code smell, implying that the class likely has too many responsibilities and should be refactored to better address proper separation of concerns. Setter injection should prim"
+      }
+    ]
+  },
+  {
+    "slug": "autowired-reference",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/6.2/core/beans/annotation-config/autowired.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/6.2/core/beans/annotation-config/autowired.html",
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T03:58:49.621371+00:00",
+    "response_sha256": "cc48d00ce559e94e3d83a4dccac12c6466a270c4ea6c52e232b04909ccfa1372",
+    "text_sha256": "ab9549800266aa9cd6f95ea41fa57d628151a6696d14a4e1cbaddf1cd421b32a",
+    "claims": [
+      {
+        "claim": "fields",
+        "needle": "fields",
+        "offset": 13177,
+        "exact_excerpt": "this.customerPreferenceDao = customerPreferenceDao } // ... } You can apply @Autowired to fields as well and even mix it with constructors, as the following example shows: Java Kotlin public class MovieRecommender { private final CustomerPreferenceDao customerPreferenceDao; @Autowired private MovieCatalog movieCatalog; @Autowired public MovieRecommender(CustomerPreferenceDao customerPreferenceDao) { this.customerPreferenceDao = customerPreferenceDao; } // ... } class Movi"
+      },
+      {
+        "claim": "single-constructor",
+        "needle": "only declares a single constructor",
+        "offset": 21797,
+        "exact_excerpt": "ith @Autowired , then a primary/default constructor (if present) will be used. If a class only declares a single constructor to begin with, it will always be used, even if not annotated. Note that an annotated constructor does not have to be public. Alternatively, you can express the non-required nature of a particular dependency through Java 8\u2019s java.util.Optional , as the following example shows: public class SimpleMovieLister { @Autowired public void setMovieFinder(Optional<MovieFinder> movieFind"
+      }
+    ]
+  }
+]
