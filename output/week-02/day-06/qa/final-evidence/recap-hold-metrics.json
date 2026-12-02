@@ -1,0 +1,14 @@
+{
+  "start": 33.622458,
+  "end": 35.622458,
+  "duration": 2.0,
+  "encoded_frame_start": 2018,
+  "encoded_frame_end_exclusive": 2138,
+  "frames_checked": 120,
+  "max_mean_absolute_rgb_difference_from_first": 0.13637909293174744,
+  "downsampled_size": [
+    110,
+    196
+  ],
+  "scope": "Decoded overview reading hold stability; not pixel-identical lossy encoding."
+}

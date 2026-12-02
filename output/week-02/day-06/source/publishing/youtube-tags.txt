@@ -1,0 +1,1 @@
+Spring Framework, multiple implementations, dependency injection, Primary, Qualifier, PaymentGateway, CardPaymentGateway, BankPaymentGateway, NoUniqueBeanDefinitionException, Spring beans, constructor injection, Java, JUnit, iSLDevs

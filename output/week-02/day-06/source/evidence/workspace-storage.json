@@ -1,0 +1,61 @@
+{
+  "method": "Replace byte-identical immutable mirrored production ZIPs with same-filesystem hardlinks. Both paths and bytes preserved; no lesson source/model removed.",
+  "bytes_duplicate_storage_released": 655527277,
+  "archives": [
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-07-production.zip",
+      "mirror": "/workspace/output/week-01/day-07-production.zip",
+      "bytes": 60767400
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02-production.zip",
+      "mirror": "/workspace/output/week-01/day-02-production.zip",
+      "bytes": 55707164
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06-production.zip",
+      "mirror": "/workspace/output/week-01/day-06-production.zip",
+      "bytes": 58472150
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03-production.zip",
+      "mirror": "/workspace/output/week-01/day-03-production.zip",
+      "bytes": 59934727
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05-production.zip",
+      "mirror": "/workspace/output/week-01/day-05-production.zip",
+      "bytes": 59559087
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01-production.zip",
+      "mirror": "/workspace/output/week-01/day-01-production.zip",
+      "bytes": 55190236
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-02/day-04-production.zip",
+      "mirror": "/workspace/output/week-02/day-04-production.zip",
+      "bytes": 53041488
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-02/day-02-production.zip",
+      "mirror": "/workspace/output/week-02/day-02-production.zip",
+      "bytes": 67960508
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-02/day-03-production.zip",
+      "mirror": "/workspace/output/week-02/day-03-production.zip",
+      "bytes": 51779543
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-02/day-05-production.zip",
+      "mirror": "/workspace/output/week-02/day-05-production.zip",
+      "bytes": 63601803
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-02/day-01-production.zip",
+      "mirror": "/workspace/output/week-02/day-01-production.zip",
+      "bytes": 69513171
+    }
+  ]
+}

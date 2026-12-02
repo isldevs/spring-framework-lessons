@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:01,885
+Two matching beans. Which one wins?
+
+2
+00:00:01,965 --> 00:00:03,280
+Card and bank gateways
+
+3
+00:00:03,280 --> 00:00:04,700
+share one interface.
+
+4
+00:00:04,700 --> 00:00:06,700
+Our service requests just one.
+
+5
+00:00:06,700 --> 00:00:09,551
+The parameter name matches neither bean name.
+
+6
+00:00:09,631 --> 00:00:10,920
+With no deciding rule,
+
+7
+00:00:10,920 --> 00:00:12,400
+this constructor is ambiguous,
+
+8
+00:00:12,400 --> 00:00:14,698
+and context startup fails.
+
+9
+00:00:14,778 --> 00:00:16,600
+Primary prefers the card gateway
+
+10
+00:00:16,600 --> 00:00:18,160
+among eligible candidates
+
+11
+00:00:18,160 --> 00:00:20,192
+for this single dependency.
+
+12
+00:00:20,272 --> 00:00:23,000
+A bank qualifier narrows the candidates.
+
+13
+00:00:23,000 --> 00:00:24,560
+Even a primary card gateway
+
+14
+00:00:24,560 --> 00:00:26,885
+cannot override that constraint.
+
+15
+00:00:26,965 --> 00:00:28,820
+Three real context tests verify
+
+16
+00:00:28,820 --> 00:00:31,260
+the failure and both selections.
+
+17
+00:00:31,260 --> 00:00:33,622
+Filter first, then apply preference.
+
+18
+00:00:35,622 --> 00:00:36,713
+Thanks for watching.
+

@@ -1,0 +1,75 @@
+{
+  "source_narration_sha256": "974f35f836809d85eae9b47b51481596304fab3f68bdf67b0ff61a35a84dc86f",
+  "source_narration_unchanged": true,
+  "sample_rate": 48000,
+  "channels": 2,
+  "duration_seconds": 36.96666666666667,
+  "sample_count": 1774400,
+  "mix_format": "PCM16 WAV",
+  "mix_sha256": "5fea19fd0abbf9ef9d73f78c5bcded5113d063052087b0e02ada38f63a74e92a",
+  "generation": "Python/NumPy original deterministic sine partials, no samples or stock audio",
+  "music_frequencies_hz": [
+    146.832384,
+    220.0,
+    293.664768,
+    369.994423
+  ],
+  "ducking": "55% attenuation at local speech envelope >= 0.10; Gaussian-smoothed envelope",
+  "premix_narration_peak_dbfs": -1.5144139295714463,
+  "premix_music_peak_dbfs": -45.16576726183703,
+  "music_peak_below_narration_peak_db": 43.651353332265586,
+  "active_100ms_narration_vs_music_rms_min_db": 30.39984686276411,
+  "effects_peak_dbfs": -45.40155169639679,
+  "final_pcm_peak_dbfs": -1.2960119552516638,
+  "clipped_samples": 0,
+  "largest_adjacent_sample_step": 0.564178466796875,
+  "music_largest_adjacent_sample_step": 0.00020212454329234956,
+  "scene_boundary_sample_steps": [
+    {
+      "time_seconds": 1.964792,
+      "max_absolute_step": 0.0001220703125
+    },
+    {
+      "time_seconds": 9.631292,
+      "max_absolute_step": 6.103515625e-05
+    },
+    {
+      "time_seconds": 14.77775,
+      "max_absolute_step": 3.0517578125e-05
+    },
+    {
+      "time_seconds": 20.271875,
+      "max_absolute_step": 6.103515625e-05
+    },
+    {
+      "time_seconds": 26.965083,
+      "max_absolute_step": 6.103515625e-05
+    },
+    {
+      "time_seconds": 35.622458,
+      "max_absolute_step": 0.0001220703125
+    }
+  ],
+  "continuity_scope": "One continuous generated bed; smooth per-effect attack/decay; measured signal steps at edit boundaries. No listening review is inferred.",
+  "final_integrated_lufs": -14.07,
+  "final_true_peak_dbtp": -1.3,
+  "final_loudness_range_lu": 3.2,
+  "target_integrated_lufs": -14,
+  "target_true_peak_dbtp_max": -1,
+  "loudness_within_half_lu": true,
+  "true_peak_pass": true,
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "software_licenses": {
+    "Python": "PSF-2.0",
+    "NumPy": "BSD-3-Clause",
+    "SciPy": "BSD-3-Clause",
+    "FFmpeg_installed_build": "GPL-2.0-or-later build with libx264; inspect ffmpeg -L"
+  },
+  "listening_review": "NOT PERFORMED. Signal, loudness and waveform continuity checks do not establish naturalness, pronunciation or subjective mix quality.",
+  "encoded_AAC_measurement": "Pending final MP4 mux; repeat measurement on the actual encoded audio stream."
+}

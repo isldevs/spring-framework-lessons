@@ -1,0 +1,16 @@
+CardPaymentGateway and BankPaymentGateway both implement PaymentGateway. A single constructor needs one implementation. Which bean is selected?
+
+Three real Spring context tests verify separate cases: ambiguity without a deciding preference, CardPaymentGateway selected with @Primary, and BankPaymentGateway selected with @Qualifier("bank") even while the card bean remains primary.
+
+@Primary expresses preference among eligible candidates for a single-valued dependency. @Qualifier narrows the candidate set. A primary bean cannot override an explicit qualifier constraint.
+
+The constructor parameter is deliberately named dependency, while the bean IDs are cardGateway and bankGateway. Accidental injection-point name matching does not decide these examples. The tests assert the selected implementation and exact managed reference.
+
+Verified with Spring Framework 6.2.11 and JUnit 5.12.2. No real payment is processed. Narration is AI-generated.
+
+Official Spring references:
+https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/Primary.html
+https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/annotation/Qualifier.html
+https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-qualifiers.html
+
+#SpringFramework #DependencyInjection #Primary #Qualifier #Java #Shorts #iSLDevs

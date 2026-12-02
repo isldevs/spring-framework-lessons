@@ -1,0 +1,8 @@
+{
+  "video_sha256": "26b80eb04bf4ab70c8208edea99434a9c01ac34936d1c5372a87404e3f809ae1",
+  "measured_input_i_lufs": -14.11,
+  "measured_input_tp_dbtp": -0.97,
+  "gate": "FAIL: actualAACtruepeak exceeds-1dBTPtarget by0.03dB",
+  "action": "Rootnotified;awaitingremuxwithadditionalheadroom",
+  "not_final_artifact": true
+}

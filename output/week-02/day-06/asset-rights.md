@@ -1,15 +1,20 @@
 # Asset rights — Multiple implementations
 
-Rights, technical verification and perceptual voice acceptance are separate. This checkpoint contains original technical source, draft publishing text and a local synthetic narration candidate. It does not claim a completed visual/video export.
+This record identifies source rights and provenance. Actual rendering/export checks belong in verification-report.md. Perceptual voice acceptance remains UNVERIFIED and is separate from commercial-use permissions.
 
-| Input | Origin and evidence |
+| Input | Origin and retained evidence |
 | --- | --- |
-| English explanation and draft platform copy | Original lesson-specific explanation of two compatible implementations, ambiguity, primary preference and qualifier narrowing. Literal script-input.json and publishing-fields.json are retained. No creator transcript was copied. |
-| Java example and actual tests | Original minimal Configs/OrderService cases run against pinned Spring6.2.11/JUnit5.12.2 dependencies; raw outputs/source hashes retained. No real payment is processed. |
-| Narration candidate | Local Kokorov1.0 male am_puck/am_fenrir styles. Apache2.0 distribution/model-card/style-bank evidence and MIT kokoro-onnx license are under source/voice/licenses, with actual model/style hashes and setup locks. Male labels and licenses do not establish naturalness or perceived age. |
-| Alignment | Local Whisper/faster-whisper, MIT evidence and pinned model revision/hashes retained in source/voice. Raw recognition/timing is distinct from listening acceptance. |
-| Reserved Inter visual asset | Planned unmodified Inter Variable under SILOFL1.1; existing permitted font/provenance is retained with prior production sources. Any actual new use must retain its copied license/hash. No new thumbnail/caption render is claimed yet. |
-| Java dependencies and compiler | Spring/Micrometer Apache2.0, ECJ EPL2.0 and bundled JUnit/dependency notices/checksums retained under source/java/licenses. Java21 is the actual runtime; ECJ targetsJava17. No full JDK/Maven/Boot build is claimed. |
-| Planned visual/music production | User-requested original Pillow diagrams/typography and NumPy waveform synthesis. No stock portrait, copied creator image, proprietary stock footage, sampled commercial song or paid API has been acquired or used. These planned assets are not claimed as rendered. |
+| English script and publishing text | Original lesson-specific explanation of two compatible implementations, ambiguity, primary preference and qualifier narrowing. Literal source/script-input.json and source/publishing-fields.json are retained. No creator transcript was copied. |
+| Java example and tests | Original Configs/OrderService cases run against pinned Spring6.2.11/JUnit5.12.2. Actual outputs and tested-source hashes are retained. No real payment is processed. |
+| Technical graphics and cover design | Lesson-specific Pillow diagrams, annotated Java snippets and typography. Existing project drawing helpers may be reused transparently. The requested white/blue design direction does not imply Meta endorsement. No creator thumbnail, stock portrait or stock footage is imported. |
+| Captions | Original segmentation of the final spoken script. Local ASR word windows and sample-derived utterance edges are retained separately from Pillow's measured glyph layout. |
+| Background music and effects | Original deterministic NumPy waveform synthesis in source/audio/mix.py, synchronized to the narration's actual edit anchors. No sampled commercial song, stock recording or paid audio API. |
+| Male English AI narration | Local Kokorov1.0 male am_puck/am_fenrir styles. Apache2.0 model/style distribution evidence, model card and voice table are under source/voice/licenses. Actual model/style hashes and inference locks are retained. These permissions do not establish smoothness, perceived age or pronunciation. |
+| Inference and alignment | Open-source kokoro-onnx and Whisper/faster-whisper, with MIT license evidence, pinned revisions and dependency locks under source/voice. Raw recognition/timing is distinct from listening acceptance. |
+| Inter Variable | Unmodified SIL Open Font License1.1 font, retained under source/animation/assets with Inter-OFL.txt and inter-provenance.json. The actual font and license SHA256 values were checked against the retained pinned Google Fonts provenance. Runtime weight/optical-size selection does not alter the distributed font. |
+| DejaVu Sans Mono | Code font retained with Bitstream Vera/DejaVu permission terms in source/animation/assets/DejaVu-LICENSE.txt. |
+| Java dependencies and compiler | Spring/Micrometer Apache2.0, ECJ EPL2.0 and bundled JUnit/dependency notices/checksums under source/java/licenses. The actual Java21 runtime and ECJ Java17 target are recorded; no full JDK/Maven/Boot build is claimed. |
 
-Python/Pillow/NumPy/SciPy/FFmpeg/FFprobe and local Java/Kokoro/Whisper are free/open-source tools. Retained input licenses permit commercial use subject to their terms; no platform monetization approval follows automatically. The requested white/blue creative direction does not imply Meta endorsement. The synthetic voice is not a human recording or a named person's imitation. Actual listening acceptance is required before publication.
+Python, Pillow, NumPy, SciPy, Java/Spring, local Kokoro/Whisper and FFmpeg/FFprobe are free/open-source production tools. Applicable software/model/font licenses permit commercial use subject to their terms. No paid API or proprietary stock asset is used. Licensing and this bounded provenance review do not guarantee platform monetization approval.
+
+The voice is synthetic, not a human recording or an imitation of a named person. Actual young-to-middle adult perceived age, naturalness and pronunciation require listening acceptance; ASR/G2P/signal metrics cannot establish them. No auditory approval is claimed. See platform-policy-review.md for native disclosure/account checks before manual publication.

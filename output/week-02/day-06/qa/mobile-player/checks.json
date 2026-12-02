@@ -1,0 +1,9 @@
+{
+  "local_source_and_media_checks": "PASS",
+  "duration_display": "36.97 seconds",
+  "same_master_video_sha256": "f80f15fbce304891695d409d0b81134385dc428dc7eb9a96d4fdbb7a57212032",
+  "html_has_native_controls_playsinline_and_download": true,
+  "inline_javascript_syntax_exit": 0,
+  "deployment": "Not deployed; no liveURL claimed.",
+  "browser_test": "Separate headless Chromium evidence: qa/browser-player-check.json; no physical phone or auditory acceptance implied."
+}

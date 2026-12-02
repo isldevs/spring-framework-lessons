@@ -5,7 +5,7 @@
 - Approved lesson topic: Multiple implementations
 - Publication date: 2026-11-28 (Saturday)
 - Proposed publication time: 19:00 Asia/Phnom_Penh (UTC+07:00; 12:00 UTC)
-- Status: Draft publishing copy based on actual technical tests. Production remains INCOMPLETE pending actual narration listening acceptance. No finished MP4, thumbnail or upload package is claimed at this checkpoint. No upload or scheduling occurred.
+- Status: Publishing copy is based on three actual passing Spring context tests. Perceptual narration acceptance remains UNVERIFIED; this record does not claim a listening review or publication approval. See verification-report.md for the actual rendered-file status and measured media checks. No upload or scheduling occurred.
 
 ## Title
 
@@ -44,6 +44,6 @@ The parameter name matches neither bean ID, and all three context tests assert t
 
 ## Manual thumbnail and upload confirmation
 
-After a final approved video exists, use the YouTube app's thumbnail/frame selector where offered and choose the recognizable opening composition from the first second. Check that “Two Beans. / One Dependency. / Which Wins?” remains readable, with only “Which Wins?” highlighted blue. Use a separate cover only if that current flow permits it. Controls vary; neither availability nor automatic selection is guaranteed.
+When manually uploading the approved video, use the YouTube app's thumbnail/frame selector where offered and choose the recognizable opening composition from the first second. Check that “Two Beans. / One Dependency. / Which Wins?” remains readable, with only “Which Wins?” highlighted blue. Use a separate cover only if that current flow permits it. Controls vary; neither availability nor automatic selection is guaranteed.
 
 Before publication, confirm actual voice listening acceptance, final media QA, publication approval and the proposed date/time. Review the current AI use control under Attributes (or its current equivalent). The description statement does not replace required native disclosure. Check account eligibility and current originality/inauthentic/reused-content notices; licensing or technical tests do not guarantee monetization. See platform-policy-review.md.

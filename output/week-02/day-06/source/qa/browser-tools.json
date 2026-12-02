@@ -1,0 +1,16 @@
+{
+  "software": "Playwright1.62.1Apache2.0/Chromium156BSD-stylewiththirdpartynotices;Node24MIT",
+  "purpose": "Localheadlessplayback/seek/downloadverificationonly",
+  "license_files": [
+    {
+      "path": "source/qa/licenses/Playwright-APACHE-2.0.txt",
+      "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+    },
+    {
+      "path": "source/qa/licenses/Chromium-copyright.txt",
+      "sha256": "4d3870eb06ebaf12b49dee272ae4eea8e796a5352fb0c9fdaf37c0adcdc13ff2"
+    }
+  ],
+  "actual_versions": "qa/browser-player-check.json",
+  "installation": "Usedexistinglocalpackages;noAPIorpaidasset."
+}

@@ -1,0 +1,5 @@
+A primary bean does not bypass qualifier constraints.
+
+Our @Qualifier("bank") dependency receives BankPaymentGateway even though CardPaymentGateway remains @Primary. The qualifier narrows eligibility first; the primary preference applies among eligible candidates for a single-valued dependency.
+
+The parameter name matches neither bean ID, and all three context tests assert the actual outcome.

@@ -1,0 +1,11 @@
+{
+  "frames": 2218,
+  "fps": 60,
+  "duration": 36.96666666666667,
+  "exit_code": 0,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "output": "video-silent.mp4"
+}

@@ -9,3 +9,5 @@ Actual raw unprompted small.en int8/beam5/noVAD recognition has82reference/82obs
 Recap hold33.622458–35.622458s; Thanks source35.622458–36.713208s. Model/style-bank hashes verified by actual sha256sum, style vectors hashed, current installed dependencies locked/compared, ASR revision/file hashes verified. Shared cache preserved; local symlink removed after freeze. No design, mix/export, Git or publication performed by this voice stage.
 
 **Required listening gate: INCOMPLETE.** Naturalness,rhythm,joins,terminology pronunciation and perceived age have not received actual listening acceptance. A parent-requested human review of the exact current audio must clear that gate; objective metrics do not do so.
+
+Subsequent production note2026-12-02: after the user again explicitly requested the complete MP4, the unchanged narration was used to create the actual reviewable video and all delivery artifacts. This does not clear the auditory quality requirement. The concrete audio-input probe returned unsupported audio input; strict production remains INCOMPLETE for listening acceptance. See ../../verification-report.md for actual encoded media and bounded review evidence.

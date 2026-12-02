@@ -1,0 +1,11 @@
+Two implementations match one constructor dependency. Spring needs a rule to choose. ☕
+
+Without a deciding preference, our context fails with an ambiguity error. Marking the card gateway @Primary selects it in the unqualified example. Adding @Qualifier("bank") selects the bank gateway instead—even while card remains primary.
+
+Three actual context tests check the failure, selected classes and exact managed references. The parameter name matches neither bean ID.
+
+Remember: @Qualifier narrows candidates; @Primary expresses preference among eligible candidates for a single dependency.
+
+No real payment is processed. Narration is AI-generated.
+
+#SpringFramework #DependencyInjection #Primary #Qualifier #Java #JavaDevelopers #iSLDevs

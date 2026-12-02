@@ -1,0 +1,32 @@
+[
+  {
+    "time_seconds": 13.7,
+    "purpose": "missing unique candidate: startup failure",
+    "frequency_hz": 330.0,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 15.88,
+    "purpose": "Primary example selects CardPaymentGateway",
+    "frequency_hz": 660.0,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 21.18,
+    "purpose": "Qualifier narrows eligibility to bank",
+    "frequency_hz": 740.0,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 25.84,
+    "purpose": "primary card cannot override bank qualifier",
+    "frequency_hz": 587.0,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 33.05,
+    "purpose": "recap selection overview fully revealed",
+    "frequency_hz": 880.0,
+    "duration_seconds": 0.22
+  }
+]

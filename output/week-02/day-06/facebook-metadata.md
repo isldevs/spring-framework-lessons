@@ -5,7 +5,7 @@
 - Approved lesson topic: Multiple implementations
 - Publication date: 2026-11-28 (Saturday)
 - Proposed publication time: 19:00 Asia/Phnom_Penh (UTC+07:00; 12:00 UTC)
-- Status: Draft publishing copy based on actual technical tests. Production remains INCOMPLETE pending actual narration listening acceptance. No finished MP4, thumbnail or upload package is claimed at this checkpoint. No upload or scheduling occurred.
+- Status: Publishing copy is based on three actual passing Spring context tests. Perceptual narration acceptance remains UNVERIFIED; this record does not claim a listening review or publication approval. See verification-report.md for the actual rendered-file status and measured media checks. No upload or scheduling occurred.
 
 ## Caption and hashtags
 
@@ -23,6 +23,6 @@ No real payment is processed. Narration is AI-generated.
 
 ## Manual cover and upload confirmation
 
-After a final approved video exists, choose the opening thumbnail frame or cover.png where the current Reels flow supports cover editing. Inspect actual feed/profile crops and keep the three headline lines and blue “Which Wins?” highlight readable. Do not assume every Instagram tutorial control exists in the current Facebook/account/device flow.
+When manually uploading the approved video, choose the opening thumbnail frame or cover.png where the current Reels flow supports cover editing. Inspect actual feed/profile crops and keep the three headline lines and blue “Which Wins?” highlight readable. Do not assume every Instagram tutorial control exists in the current Facebook/account/device flow.
 
 Confirm voice listening acceptance, final media QA, publication approval and the proposed date/time. Review the applicable native AI info/self-disclosure control for realistic-sounding generated narration, account eligibility and current originality rules. No automatic cover selection, platform eligibility or monetization approval is promised. See platform-policy-review.md.

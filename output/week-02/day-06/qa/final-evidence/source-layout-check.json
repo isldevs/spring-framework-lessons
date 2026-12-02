@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "source_frame0_equal_cover": true,
+  "opening_headline_stable_samples": 61,
+  "opening_technical_unique_states": 51,
+  "first_technical_motion_seconds": 0.016666666666666666,
+  "headline_roi": [
+    100,
+    450,
+    990,
+    910
+  ],
+  "technical_roi": [
+    100,
+    930,
+    980,
+    1275
+  ],
+  "sampled_source_states": 216,
+  "unique_text_bounds": 126,
+  "unique_shape_bounds": 42,
+  "caption_layout_samples": 196,
+  "violations": [],
+  "scope": "Sampled critical scene/caption boundaries plus every0.25s; not every-frame human review."
+}

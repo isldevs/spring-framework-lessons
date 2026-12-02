@@ -1,0 +1,8 @@
+{
+  "test": "Forward actual Kokoro segment01 as audio/ogg through functions.audio after local FFmpeg Opus conversion.",
+  "actual_tool_feedback": "audio content omitted because you do not support audio input",
+  "result": "No auditory perception available; speech naturalness, term pronunciation, joins and perceived age remain UNVERIFIED.",
+  "not_inferred_from": "ASR accuracy, signal quality, elapsed time, generic Continue, user request for complete media, or successful rendering.",
+  "media_delivery": "User explicitly requested complete MP4 after audio-only checkpoint; authorized reversible rendering/QA/delivery continued with this essential quality limitation disclosed.",
+  "social_publication": "Not authorized or performed."
+}

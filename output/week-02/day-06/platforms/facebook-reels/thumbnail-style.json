@@ -1,0 +1,120 @@
+{
+  "font_family": "Inter",
+  "font_weight": 900,
+  "font_sizes": [
+    104,
+    100,
+    104
+  ],
+  "font_axes": {
+    "opsz": 32,
+    "wght": 900
+  },
+  "font_file": "source/animation/assets/Inter-Variable.ttf",
+  "font_sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+  "text_color": "#FFFFFF",
+  "headline_lines": [
+    "Two Beans.",
+    "One Dependency.",
+    "Which Wins?"
+  ],
+  "headline_line_bounds": [
+    {
+      "text": "Two Beans.",
+      "size": 104,
+      "origin": [
+        110,
+        475
+      ],
+      "bbox": [
+        110,
+        500,
+        684,
+        577
+      ]
+    },
+    {
+      "text": "One Dependency.",
+      "size": 100,
+      "origin": [
+        110,
+        625
+      ],
+      "bbox": [
+        110,
+        647,
+        952,
+        743
+      ]
+    },
+    {
+      "text": "Which Wins?",
+      "size": 104,
+      "origin": [
+        128,
+        775
+      ],
+      "bbox": [
+        128,
+        799,
+        795,
+        877
+      ]
+    }
+  ],
+  "headline_bounds": [
+    110,
+    500,
+    952,
+    877
+  ],
+  "headline_roi": [
+    100,
+    450,
+    990,
+    910
+  ],
+  "technical_roi": [
+    100,
+    930,
+    980,
+    1275
+  ],
+  "highlight": {
+    "background": "#0866FF",
+    "corner_radius": 20,
+    "padding": [
+      18,
+      8
+    ],
+    "bounds": [
+      110,
+      791,
+      813,
+      885
+    ]
+  },
+  "highlighted_phrase": "Which Wins?",
+  "safe_area": [
+    90,
+    250,
+    990,
+    1520
+  ],
+  "source_frame0_pixel_identical_to_cover": true,
+  "opening_caption": "Two matching beans. Which one wins?",
+  "caption_region": [
+    90,
+    1295,
+    990,
+    1505
+  ],
+  "stable_headline_seconds": [
+    0,
+    1
+  ],
+  "technical_transition_seconds": [
+    1,
+    2
+  ]
+}
