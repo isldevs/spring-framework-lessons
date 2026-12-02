@@ -1,0 +1,12 @@
+{
+  "status": "INCOMPLETE pending actual user listening review",
+  "manifest_files_verified": 169,
+  "technical_tests": 3,
+  "technical_failures": 0,
+  "voice_sha256": "974f35f836809d85eae9b47b51481596304fab3f68bdf67b0ff61a35a84dc86f",
+  "review_archive_bytes": 21641101,
+  "archive_crc_exact_members_and_hashes": true,
+  "finished_mp4_produced": false,
+  "platform_upload_packages_produced": false,
+  "publication": "No social upload, scheduling or live-preview deployment."
+}

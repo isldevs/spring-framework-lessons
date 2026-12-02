@@ -1,0 +1,55 @@
+{
+  "topic": "Multiple implementations",
+  "model": "Kokoro82Mv1.0ONNX",
+  "model_hashes": [
+    {
+      "file": "kokoro-v1.0.onnx",
+      "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5"
+    },
+    {
+      "file": "voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    }
+  ],
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "style_vector_hashes": {
+    "am_puck_sha256": "fcf73c989033e9233e0b98713eca600c8c74dcc1614b37009d5450ff4a2274a0",
+    "am_fenrir_sha256": "c27989f741f7ee34d273a39d8a595cc0837d35f5ced9a29b7cc162614616df43",
+    "blend_style_sha256": "97047472a8b5f59178cef0f8980da547b87222c1375c3ddbca7a31d3d93d8931",
+    "weights": {
+      "am_puck": 0.8,
+      "am_fenrir": 0.2
+    }
+  },
+  "actual_versions": {
+    "kokoro-onnx": "0.6.1",
+    "onnxruntime": "1.31.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "faster-whisper": "1.2.1"
+  },
+  "inference_speed": 1.02,
+  "utterances": 7,
+  "batches_per_utterance": 1,
+  "regenerated_whole_scenes": [
+    2
+  ],
+  "other_fresh_segments_retained": true,
+  "ordinary_joins_s": 0.08,
+  "recap_hold_s": 2.0,
+  "closing_tail_s": 0.25,
+  "sample_rate": 48000,
+  "channels": 1,
+  "subtype": "PCM24",
+  "narration_sha256": "974f35f836809d85eae9b47b51481596304fab3f68bdf67b0ff61a35a84dc86f",
+  "asr": "unprompted faster-whisper small.en int8/beam5/noVAD/wordtimestamps",
+  "asr_offline_cache": true,
+  "asr_pin_file": "asr-model.json",
+  "model_cache": "Shared existing cache used without new large downloads; task symlink removed after generation/QA.",
+  "license": "Kokoro model/style Apache2.0 per retained card/distribution; kokoro-onnx MIT; Whisper/faster-whisper MIT.",
+  "perceptual_review": "UNVERIFIED: no auditory listening acceptance performed by this agent; parent will request actual user review."
+}

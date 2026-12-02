@@ -2,6 +2,18 @@
 
 Generated educational videos, reproducible Java examples, animation sources and platform upload packages for iSLDevs.
 
+## Multiple implementations — voice review pending
+
+Approved topic **Multiple implementations**, publication **2026-11-28**, proposed **19:00 Asia/Phnom_Penh**. Three actual Spring6.2.11 context tests passed: ambiguous candidates fail, Primary selects CardPaymentGateway, and an explicit bank qualifier selects BankPaymentGateway even though card remains primary. Parameter-name fallback is deliberately excluded.
+
+**Production INCOMPLETE pending actual listening acceptance.** The real36.963208s local male Kokoro candidate is ready for review; no final MP4, cover or platform upload packages have been produced. Animation/export are held until voice-quality review is cleared. No social upload or live-player deployment occurred.
+
+- [Phone-playable narration preview](output/week-02/day-06/narration-preview.m4a) · [Clean WAV](output/week-02/day-06/narration.wav)
+- [Narration script](output/week-02/day-06/narration-script.md) · [Aligned SRT](output/week-02/day-06/subtitles.srt)
+- [Actual report](output/week-02/day-06/verification-report.md) · [Java project](output/week-02/day-06/source/java/README.md)
+- [Draft YouTube text](output/week-02/day-06/youtube-metadata.md) · [Draft Facebook text](output/week-02/day-06/facebook-metadata.md)
+- [Review evidence/source bundle](output/week-02/day-06-review.zip) · [File checksums](output/week-02/day-06/checksums.sha256)
+
 ## Field vs constructor injection — v2 preflight
 
 **INCOMPLETE: stopped at Stage0 under the new gate rules.** Cached licensed voice/model/font checks and tool inventory are recorded, but naturalness cannot receive a supported auditory review. Java21 runtime exists without javac; Maven/Gradle are absent and were not installed after the essential review gate failed. No new Boot tests, narration, Hidden Dependency cover or v2 export are claimed.

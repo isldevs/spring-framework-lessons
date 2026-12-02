@@ -1,0 +1,8 @@
+Rewarding Original Creators on Facebook Dismiss locale prompt
+https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/
+HTTP 200
+ResponseSHA256 56dc8d9ffb7a16c88a603e273fb286d823c1b9efddaf0de034553962ae7a85b7
+
+Exact excerpt (<=25words):
+Here’s what this means in practice: Content filmed or produced directly by a creator or owner of a Profile or Page is considered original content
+

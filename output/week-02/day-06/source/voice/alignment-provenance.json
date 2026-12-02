@@ -1,0 +1,13 @@
+{
+  "changes": [],
+  "raw_asr_score_unchanged": true,
+  "narration_sha256": "974f35f836809d85eae9b47b51481596304fab3f68bdf67b0ff61a35a84dc86f",
+  "caption_count": 18,
+  "caption_word_range": [
+    3,
+    7
+  ],
+  "sample_edge_clamping": "All words/caption edges are clamped inside exact source utterances. Early recognized Thanks onset remains untouched in raw ASR; the closing cue starts at the actual source segment.",
+  "anchor_semantics": "Observed final ASR word onsets for the three distinct examples; complete=preference word end+.05s capped before the sample-derived full2sreadinghold. Filter/preference illustrates qualifier constraints and eligible-candidate primary preference for this controlled single-valued injection, not a universal framework call order or runtime performance.",
+  "perceptual_acceptance": "UNVERIFIED"
+}

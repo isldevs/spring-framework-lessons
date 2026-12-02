@@ -1,0 +1,191 @@
+[
+  {
+    "slug": "youtube-disclosure",
+    "requested_url": "https://support.google.com/youtube/answer/14328491?hl=en",
+    "retrieved_utc": "2026-12-02T01:18:02.903327+00:00",
+    "http_status": 200,
+    "final_url": "https://support.google.com/youtube/answer/14328491?hl=en",
+    "content_type": "text/html; charset=UTF-8",
+    "response_sha256": "c1ed020930c18c00ed3fbad22019add7bf8e3d7d9ec47f053acb4a138fbee65c",
+    "response_bytes": 1652332,
+    "title": "Disclosing use of GenAI content - Android phone & tablet - YouTube Help",
+    "terms_found": [
+      {
+        "needle": "meaningfully altered",
+        "index": 4998
+      },
+      {
+        "needle": "realistic",
+        "index": 2485
+      },
+      {
+        "needle": "own voice",
+        "index": 4590
+      }
+    ],
+    "exact_excerpt": "to disclose content that is generated or meaningfully altered with AI when it appears realistic. Examples of content, edits, or video assistance that creators need",
+    "excerpt_word_count": 25,
+    "manual_review_terms": {
+      "Attributes": true,
+      "AI use": true,
+      "realistic": true,
+      "own voice": true
+    },
+    "applicability_reviewed_utc": "2026-12-02T01:27:04.078212+00:00",
+    "bounded_applicability": "Assess synthetic narration separately from schematic graphics; confirm current native disclosure control. No blanket TTS exemption.",
+    "followup_response_sha256": "e969a92d234a23ea8080e30f67ff28ddeb1e9ea4f4d1e64d3a4e8ae4b0cb0a14"
+  },
+  {
+    "slug": "youtube-monetization",
+    "requested_url": "https://support.google.com/youtube/answer/1311392?hl=en",
+    "retrieved_utc": "2026-12-02T01:18:02.907218+00:00",
+    "http_status": 200,
+    "final_url": "https://support.google.com/youtube/answer/1311392?hl=en",
+    "content_type": "text/html; charset=UTF-8",
+    "response_sha256": "d1370c488171df393afb64ecf8f97be578b86ab1b53e635532849798efdf5412",
+    "response_bytes": 1667581,
+    "title": "YouTube channel monetization policies - YouTube Help",
+    "terms_found": [
+      {
+        "needle": "inauthentic",
+        "index": 2551
+      },
+      {
+        "needle": "mass-produced",
+        "index": 2472
+      },
+      {
+        "needle": "reused content",
+        "index": 2757
+      }
+    ],
+    "exact_excerpt": "We are also renaming this policy from “repetitious content” to “inauthentic content.” This type of content has always been ineligible for monetization under our existing",
+    "excerpt_word_count": 25
+  },
+  {
+    "slug": "youtube-shorts-thumbnail",
+    "requested_url": "https://support.google.com/youtube/answer/10343433?hl=en",
+    "retrieved_utc": "2026-12-02T01:18:02.927225+00:00",
+    "http_status": 200,
+    "final_url": "https://support.google.com/youtube/answer/10343433?hl=en",
+    "content_type": "text/html; charset=UTF-8",
+    "response_sha256": "469ae2fe1d756e0022878532118cb1ea08b7f140c5682e4d77e96f460a06fef5",
+    "response_bytes": 1661805,
+    "title": "Create YouTube Shorts - Android phone & tablet - YouTube Help",
+    "terms_found": [
+      {
+        "needle": "thumbnail",
+        "index": 6353
+      },
+      {
+        "needle": "frame",
+        "index": 6418
+      }
+    ],
+    "exact_excerpt": "Select a thumbnail How to CHOOSE your Shorts ✨Thumbnail✨ You can choose a frame from your Short to be used as the thumbnail before and",
+    "excerpt_word_count": 25,
+    "manual_review_terms": {
+      "frame from your Short": true,
+      "before and after": true
+    },
+    "applicability_reviewed_utc": "2026-12-02T01:27:04.047991+00:00",
+    "bounded_applicability": "Manual frame selection is documented where supported; no automatic thumbnail selection is promised.",
+    "followup_response_sha256": "b08ccc9ac66e1a5b481033c3f4a7efc45fc7c47983ad679d7888a4684aec13fa"
+  },
+  {
+    "slug": "meta-ai-label",
+    "requested_url": "https://about.fb.com/news/2026/02/meta-prepares-for-2026-us-midterms/",
+    "retrieved_utc": "2026-12-02T01:18:02.927847+00:00",
+    "http_status": 200,
+    "final_url": "https://about.fb.com/news/2026/02/meta-prepares-for-2026-us-midterms/",
+    "content_type": "text/html; charset=UTF-8",
+    "response_sha256": "1b37aafd6125f55795c0c44069c8c2afecab2b8bced11f298066c1e3440f87bb",
+    "response_bytes": 348988,
+    "title": "How Meta Is Preparing for the 2026 US Midterm Elections Dismiss locale prompt",
+    "terms_found": [
+      {
+        "needle": "realistic-sounding",
+        "index": 7529
+      },
+      {
+        "needle": "disclose",
+        "index": 4985
+      },
+      {
+        "needle": "AI info",
+        "index": 7234
+      }
+    ],
+    "exact_excerpt": "We require people to use this disclosure and label tool when they post organic content with a photorealistic video or realistic-sounding audio that was digitally",
+    "excerpt_word_count": 25,
+    "manual_review_terms": {
+      "realistic-sounding audio": true,
+      "require people to use this disclosure": true
+    },
+    "applicability_reviewed_utc": "2026-12-02T01:27:06.302326+00:00",
+    "bounded_applicability": "Organic digitally created realistic-audio disclosure rule appears within election article; no political-ad classification is inferred.",
+    "followup_response_sha256": "1b37aafd6125f55795c0c44069c8c2afecab2b8bced11f298066c1e3440f87bb"
+  },
+  {
+    "slug": "meta-originality",
+    "requested_url": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/",
+    "retrieved_utc": "2026-12-02T01:18:04.413136+00:00",
+    "http_status": 200,
+    "final_url": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/",
+    "content_type": "text/html; charset=UTF-8",
+    "response_sha256": "56dc8d9ffb7a16c88a603e273fb286d823c1b9efddaf0de034553962ae7a85b7",
+    "response_bytes": 598427,
+    "title": "Rewarding Original Creators on Facebook Dismiss locale prompt",
+    "terms_found": [
+      {
+        "needle": "produced directly",
+        "index": 5164
+      },
+      {
+        "needle": "unoriginal",
+        "index": 3150
+      },
+      {
+        "needle": "monetization",
+        "index": 3115
+      }
+    ],
+    "exact_excerpt": "Here’s what this means in practice: Content filmed or produced directly by a creator or owner of a Profile or Page is considered original content",
+    "excerpt_word_count": 25
+  },
+  {
+    "slug": "meta-reels-cover",
+    "requested_url": "https://business-auth.facebook.com/business/learn/lessons/what-are-fb-ig-reels",
+    "retrieved_utc": "2026-12-02T01:18:04.456536+00:00",
+    "http_status": 200,
+    "final_url": "https://business-auth.facebook.com/business/learn/lessons/what-are-fb-ig-reels",
+    "content_type": "text/html; charset=\"utf-8\"",
+    "response_sha256": "228ff499e0118a7ac3a4e5ddc69f2a5a8746d41140b8f5edd3f1a9eb17dc234b",
+    "response_bytes": 365372,
+    "title": "Creating Business Reels on Facebook and Instagram Lesson | Meta for Business",
+    "terms_found": [
+      {
+        "needle": "cover image",
+        "index": 4534
+      },
+      {
+        "needle": "Facebook",
+        "index": 27
+      },
+      {
+        "needle": "interface",
+        "index": 3823
+      }
+    ],
+    "exact_excerpt": "Here you can Preview your reel, Edit cover image, Add a caption , and include Hashtags , a Poll or a Prompt . You can",
+    "excerpt_word_count": 25,
+    "manual_review_terms": {
+      "Instagram": true,
+      "Facebook": true,
+      "Edit cover image": true
+    },
+    "applicability_reviewed_utc": "2026-12-02T01:27:04.094175+00:00",
+    "bounded_applicability": "Tutorial includes Instagram and Facebook; actual Facebook account/device cover control must be confirmed manually.",
+    "followup_response_sha256": "546eacb0c7820e9b3bcfe11018ff8c23ccf0bd084b4bc1508fed5b1ce85e344d"
+  }
+]

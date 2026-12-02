@@ -1,0 +1,2 @@
+Dec 02, 2026 1:18:01 AM org.springframework.context.support.AbstractApplicationContext refresh
+WARNING: Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'lesson.selection.OrderService': Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'lesson.selection.PaymentGateway' available: expected single matching bean but found 2: cardGateway,bankGateway

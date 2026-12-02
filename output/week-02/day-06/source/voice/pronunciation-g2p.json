@@ -1,0 +1,56 @@
+{
+  "word_distinctions": {
+    "matching beans": "mˈætʃɪŋ bˈiːnz",
+    "Primary": "pɹˈaɪmɚɹi",
+    "Qualifier": "kwˈɔlɪfˌaɪɚ",
+    "eligible": "ˈɛlɪdʒəbəl",
+    "card gateway": "kˈɑːɹd ɡˈeɪtweɪ",
+    "bank gateway": "bˈæŋk ɡˈeɪtweɪ",
+    "ambiguous": "æmbˈɪɡjuːəs",
+    "Thanks for watching.": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "text": "Two matching beans. Which one wins?",
+      "phonemes": "tˈuː mˈætʃɪŋ bˈiːnz. wˌɪtʃ wˈʌn wˈɪnz?",
+      "inference_batches": 1
+    },
+    {
+      "scene": 2,
+      "text": "Card and bank gateways share one interface. Our service requests just one. The parameter name matches neither bean name.",
+      "phonemes": "kˈɑːɹd ænd bˈæŋk ɡˈeɪtweɪz ʃˈɛɹ wˈʌn ˈɪntɚfˌeɪs. ˌaʊɚ sˈɜːvɪs ɹᵻkwˈɛsts dʒˈʌst wˌʌn. ðə pɚɹˈæmɪɾɚ nˈeɪm mˈætʃᵻz nˈiːðɚ bˈiːn nˈeɪm.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 3,
+      "text": "With no deciding rule, this constructor is ambiguous, and context startup fails.",
+      "phonemes": "wɪð nˈoʊ dᵻsˈaɪdɪŋ ɹˈuːl, ðɪs kənstɹˈʌktɚɹ ɪz æmbˈɪɡjuːəs, ænd kˈɑːntɛkst stˈɑːɹɾʌp fˈeɪlz.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 4,
+      "text": "Primary prefers the card gateway among eligible candidates for this single dependency.",
+      "phonemes": "pɹˈaɪmɚɹi pɹɪfˈɜːz ðə kˈɑːɹd ɡˈeɪtweɪ ɐmˌʌŋ ˈɛlɪdʒəbəl kˈændᵻdˌeɪts fɔːɹ ðɪs sˈɪŋɡəl dᵻpˈɛndənsi.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 5,
+      "text": "A bank qualifier narrows the candidates. Even a primary card gateway cannot override that constraint.",
+      "phonemes": "ɐ bˈæŋk kwˈɔlɪfˌaɪɚ nˈæɹoʊz ðə kˈændᵻdˌeɪts. ˈiːvən ɐ pɹˈaɪmɚɹi kˈɑːɹd ɡˈeɪtweɪ kænˈɑːt ˌoʊvɚɹˈaɪd ðæt kənstɹˈeɪnt.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 6,
+      "text": "Three real context tests verify the failure and both selections. Filter first, then apply preference.",
+      "phonemes": "θɹˈiː ɹˈiːəl kˈɑːntɛkst tˈɛsts vˈɛɹᵻfˌaɪ ðə fˈeɪlɪɹ ænd bˈoʊθ sᵻlˈɛkʃənz. fˈɪltɚ fˈɜːst, ðˈɛn ɐplˈaɪ pɹˈɛfɹəns.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 7,
+      "text": "Thanks for watching.",
+      "phonemes": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ.",
+      "inference_batches": 1
+    }
+  ]
+}

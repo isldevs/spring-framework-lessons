@@ -1,0 +1,66 @@
+{
+  "threshold_db": -45,
+  "minimum_seconds": 0.12,
+  "intervals": [
+    {
+      "start": 1.704667,
+      "end": 1.981667,
+      "duration": 0.27700000000000014
+    },
+    {
+      "start": 6.459708,
+      "end": 6.729687,
+      "duration": 0.2699790000000002
+    },
+    {
+      "start": 9.113479,
+      "end": 9.650583,
+      "duration": 0.5371039999999994
+    },
+    {
+      "start": 14.370312,
+      "end": 14.795792,
+      "duration": 0.4254800000000003
+    },
+    {
+      "start": 19.826542,
+      "end": 20.291333,
+      "duration": 0.46479100000000173
+    },
+    {
+      "start": 22.788979,
+      "end": 23.006125,
+      "duration": 0.21714599999999962
+    },
+    {
+      "start": 26.498979,
+      "end": 26.999396,
+      "duration": 0.5004170000000023
+    },
+    {
+      "start": 30.902958,
+      "end": 31.208396,
+      "duration": 0.30543799999999877
+    },
+    {
+      "start": 33.250479,
+      "end": 35.644542,
+      "duration": 2.3940630000000027
+    },
+    {
+      "start": 36.579958,
+      "end": 36.963208,
+      "duration": 0.38325000000000387
+    }
+  ],
+  "longest_prehold": {
+    "start": 9.113479,
+    "end": 9.650583,
+    "duration": 0.5371039999999994
+  },
+  "source_recap_hold": [
+    33.622458,
+    35.622458
+  ],
+  "scope": "Objective source waveform threshold scan, not listening acceptance."
+}

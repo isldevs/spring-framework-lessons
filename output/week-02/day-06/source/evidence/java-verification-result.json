@@ -1,0 +1,88 @@
+{
+  "tests_found": 3,
+  "tests_succeeded": 3,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "spring": "6.2.11",
+  "spring_test": "6.2.11",
+  "junit": "5.12.2",
+  "junit_platform": "1.12.2",
+  "ecj": "3.40.0",
+  "class_target": "Java17",
+  "runtime": "openjdk version \"21.0.13\" 2026-10-20\nOpenJDK Runtime Environment (build 21.0.13+9-1-deb13u2-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13+9-1-deb13u2-Debian, mixed mode, sharing)",
+  "compiler_version": "Eclipse Compiler for Java(TM) v20241112-0530, 3.40.0, Copyright IBM Corp 2000, 2020. All rights reserved.",
+  "compile_exit": 0,
+  "junit_exit": 0,
+  "compile_stderr_empty": true,
+  "junit_stderr_empty": false,
+  "expected_negative_refresh_warning": true,
+  "runtime_classpath": "build/main:build/test:lib/ecj-3.40.0.jar:lib/junit-platform-console-standalone-1.12.2.jar:lib/micrometer-commons-1.15.4.jar:lib/micrometer-observation-1.15.4.jar:lib/spring-aop-6.2.11.jar:lib/spring-beans-6.2.11.jar:lib/spring-context-6.2.11.jar:lib/spring-core-6.2.11.jar:lib/spring-expression-6.2.11.jar:lib/spring-jcl-6.2.11.jar:lib/spring-test-6.2.11.jar",
+  "reports": [
+    {
+      "file": "build/results/TEST-junit-jupiter.xml",
+      "name": "JUnit Jupiter",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "1.96",
+      "hostname": "85f907b946ca",
+      "timestamp": "2026-12-02T01:18:01"
+    },
+    {
+      "file": "build/results/TEST-junit-platform-suite.xml",
+      "name": "JUnit Platform Suite",
+      "tests": "0",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.013",
+      "hostname": "85f907b946ca",
+      "timestamp": "2026-12-02T01:17:59"
+    },
+    {
+      "file": "build/results/TEST-junit-vintage.xml",
+      "name": "JUnit Vintage",
+      "tests": "0",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.006",
+      "hostname": "85f907b946ca",
+      "timestamp": "2026-12-02T01:18:01"
+    }
+  ],
+  "source_sha256": {
+    "src/main/java/lesson/selection/BankPaymentGateway.java": "b00fe815c8c387e753df52c953641cc123ea17d9f0ded440e0cef9dd1ee2130d",
+    "src/main/java/lesson/selection/CardPaymentGateway.java": "86516ad4a778f94aae2759fa12dbdc1e6578d4fda7a67f84618a715906bfe4e5",
+    "src/main/java/lesson/selection/Configs.java": "6537f92c1159b06dd597f9d68c7dab61a2144712d252d3b42e23513ff8ad19d9",
+    "src/main/java/lesson/selection/OrderService.java": "90379e79ae04fbac82f57f62c12ef885aee7e93de6a4b06e4e449a0da95de068",
+    "src/main/java/lesson/selection/PaymentGateway.java": "2e9aa4ca49cbbfb1bcd0c60ec05c30c006fe74644d6aba17cb938b481ca10f3a",
+    "src/main/java/lesson/selection/QualifiedOrderService.java": "4081eaa51cbb0cdfb6267b2d4a49a5e543415b0db917114aea9db7bd58625232",
+    "src/test/java/lesson/selection/SelectionTest.java": "76436520624995d204e34c2118574d07faa19d11c4561db2ec9cea4779986166"
+  },
+  "proof_lines": [
+    "ambiguous candidates: 2",
+    "ambiguous startup: failed",
+    "ambiguous exception: UnsatisfiedDependencyException",
+    "ambiguous root: NoUniqueBeanDefinitionException",
+    "primary startup: started",
+    "primary selected: CardPaymentGateway",
+    "primary same reference: true",
+    "qualified startup: started",
+    "qualified selected: BankPaymentGateway",
+    "card remains primary: true",
+    "qualified same reference: true",
+    "injection parameter: dependency",
+    "bean ids: cardGateway, bankGateway"
+  ],
+  "verified_semantics": {
+    "single_valued_ambiguous_required_injection_fails": true,
+    "primary_prefers_card_among_eligible": true,
+    "qualifier_bank_excludes_primary_card": true,
+    "selected_implementation_and_exact_reference_asserted": true,
+    "two_compatible_candidates_per_context": true,
+    "injection_name_does_not_match_bean_ids": true
+  },
+  "scope": "Three independent context refreshes; constructor single-valued injection. Primary and qualifier examples are separate. No Boot, standalone application, payment execution or universal candidate-resolution algorithm claim."
+}

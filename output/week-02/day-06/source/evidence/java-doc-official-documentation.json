@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "primary-reference",
+    "url": "https://docs.spring.io/spring-framework/reference/6.2/core/beans/annotation-config/autowired-primary.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-primary.html",
+    "http_status": 200,
+    "attempts": [
+      {
+        "url": "https://docs.spring.io/spring-framework/reference/6.2/core/beans/annotation-config/autowired-primary.html",
+        "http_status": 404
+      },
+      {
+        "url": "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-primary.html",
+        "http_status": 200
+      }
+    ],
+    "version_scope": "Unversioned official current reference; not claimed as version-pinned6.2",
+    "html_file": "java-doc-primary-reference.html",
+    "html_sha256": "ce4499b4f7665a7d734d78d4ebba9e23b5c556795a03d9d7cc02753d0bef2026",
+    "text_file": "java-doc-primary-reference.txt",
+    "text_sha256": "0837f5a19378f210580271d2d1a134e496156652c528f9425be431079a649518",
+    "claims": [
+      {
+        "needle": "preference",
+        "start": 11350,
+        "end": 11850,
+        "exact_excerpt": "his is with Spring\u2019s @Primary annotation. @Primary indicates that a particular bean should be given preference when multiple beans are candidates to be autowired to a single-valued dependency. If exactly one primary bean exists among the candidates, it becomes the autowired value. Consider the following configuration that defines firstMovieCatalog as the primary MovieCatalog : Java Kotlin @Configuration public class MovieConfiguration { @Bean @Primary public MovieCatalog firstMovieCatalog() { .."
+      },
+      {
+        "needle": "single-valued",
+        "start": 11417,
+        "end": 11917,
+        "exact_excerpt": " particular bean should be given preference when multiple beans are candidates to be autowired to a single-valued dependency. If exactly one primary bean exists among the candidates, it becomes the autowired value. Consider the following configuration that defines firstMovieCatalog as the primary MovieCatalog : Java Kotlin @Configuration public class MovieConfiguration { @Bean @Primary public MovieCatalog firstMovieCatalog() { ... } @Bean public MovieCatalog secondMovieCatalog() { ... } // ... }"
+      }
+    ]
+  },
+  {
+    "slug": "qualifier-reference",
+    "url": "https://docs.spring.io/spring-framework/reference/6.2/core/beans/annotation-config/autowired-qualifiers.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-qualifiers.html",
+    "http_status": 200,
+    "attempts": [
+      {
+        "url": "https://docs.spring.io/spring-framework/reference/6.2/core/beans/annotation-config/autowired-qualifiers.html",
+        "http_status": 404
+      },
+      {
+        "url": "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-qualifiers.html",
+        "http_status": 200
+      }
+    ],
+    "version_scope": "Unversioned official current reference; not claimed as version-pinned6.2",
+    "html_file": "java-doc-qualifier-reference.html",
+    "html_sha256": "e620aee243fcfd262de772381a7be7c248213393357d14610c3f0e3bf0a9dd4f",
+    "text_file": "java-doc-qualifier-reference.txt",
+    "text_sha256": "474c7d807af640e99e7594a1a3cb95b58259c0b9b8061674a3d09ace23d597b2",
+    "claims": [
+      {
+        "needle": "narrow",
+        "start": 11377,
+        "end": 11877,
+        "exact_excerpt": "can use Spring\u2019s @Qualifier annotation. You can associate qualifier values with specific arguments, narrowing the set of type matches so that a specific bean is chosen for each argument. In the simplest case, this can be a plain descriptive value, as shown in the following example: Java Kotlin public class MovieRecommender { @Autowired @Qualifier(\"main\") private MovieCatalog movieCatalog; // ... } class MovieRecommender { @Autowired @Qualifier(\"main\") private lateinit var movieCatalog: MovieCata"
+      },
+      {
+        "needle": "type matches",
+        "start": 11398,
+        "end": 11898,
+        "exact_excerpt": "lifier annotation. You can associate qualifier values with specific arguments, narrowing the set of type matches so that a specific bean is chosen for each argument. In the simplest case, this can be a plain descriptive value, as shown in the following example: Java Kotlin public class MovieRecommender { @Autowired @Qualifier(\"main\") private MovieCatalog movieCatalog; // ... } class MovieRecommender { @Autowired @Qualifier(\"main\") private lateinit var movieCatalog: MovieCatalog // ... } You can "
+      }
+    ]
+  },
+  {
+    "slug": "primary-api",
+    "url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/Primary.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/Primary.html",
+    "http_status": 200,
+    "attempts": [
+      {
+        "url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/Primary.html",
+        "http_status": 200
+      }
+    ],
+    "version_scope": "Exact6.2.11 API",
+    "html_file": "java-doc-primary-api.html",
+    "html_sha256": "b302bff6fc68e597a7578c1f7ad2933ea69c4b198c2ed44852a5a349fbbc141e",
+    "text_file": "java-doc-primary-api.txt",
+    "text_sha256": "e0ffa6c728fbdeb4bd245c141e82cf4a42e3b70a29d59f5e45248c4f202a2a9c",
+    "claims": [
+      {
+        "needle": "preference",
+        "start": 343,
+        "end": 843,
+        "exact_excerpt": " @Retention ( RUNTIME ) @Documented public @interface Primary Indicates that a bean should be given preference when multiple candidates are qualified to autowire a single-valued dependency. If exactly one 'primary' bean exists among the candidates, it will be the autowired value. Primary beans only have an effect when finding multiple candidates for single injection points. All type-matching beans are included when autowiring arrays, collections, maps, or ObjectProvider streams. This annotation "
+      },
+      {
+        "needle": "single-valued",
+        "start": 407,
+        "end": 907,
+        "exact_excerpt": "dicates that a bean should be given preference when multiple candidates are qualified to autowire a single-valued dependency. If exactly one 'primary' bean exists among the candidates, it will be the autowired value. Primary beans only have an effect when finding multiple candidates for single injection points. All type-matching beans are included when autowiring arrays, collections, maps, or ObjectProvider streams. This annotation is semantically equivalent to the <bean> element's primary attri"
+      }
+    ]
+  },
+  {
+    "slug": "qualifier-api",
+    "url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/annotation/Qualifier.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/annotation/Qualifier.html",
+    "http_status": 200,
+    "attempts": [
+      {
+        "url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/annotation/Qualifier.html",
+        "http_status": 200
+      }
+    ],
+    "version_scope": "Exact6.2.11 API",
+    "html_file": "java-doc-qualifier-api.html",
+    "html_sha256": "9d4ff0d7e222abe4b0149368aeed526b192d304b53d7e17ace2d92bb0db92e57",
+    "text_file": "java-doc-qualifier-api.txt",
+    "text_sha256": "44ac9a89f0faecbe693229582c0783c7c6fabb87644a3005f0f70887f99c1d4b",
+    "claims": [
+      {
+        "needle": "candidate beans",
+        "start": 437,
+        "end": 889,
+        "exact_excerpt": " public @interface Qualifier This annotation may be used on a field or parameter as a qualifier for candidate beans when autowiring. It may also be used to annotate other custom annotations that can then in turn be used as qualifiers. Since: 2.5 Author: Mark Fisher, Juergen Hoeller See Also: Autowired Optional Element Summary Optional Elements Modifier and Type Optional Element Description String value Element Details value String value Default: \"\""
+      },
+      {
+        "needle": "parameter as a qualifier",
+        "start": 408,
+        "end": 889,
+        "exact_excerpt": "TIME ) @Inherited @Documented public @interface Qualifier This annotation may be used on a field or parameter as a qualifier for candidate beans when autowiring. It may also be used to annotate other custom annotations that can then in turn be used as qualifiers. Since: 2.5 Author: Mark Fisher, Juergen Hoeller See Also: Autowired Optional Element Summary Optional Elements Modifier and Type Optional Element Description String value Element Details value String value Default: \"\""
+      }
+    ]
+  }
+]

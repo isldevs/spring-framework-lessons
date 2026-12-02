@@ -1,0 +1,19 @@
+{
+  "topic": "Multiple implementations",
+  "theme": "Dependency Injection",
+  "publication_datetime": "2026-11-28 19:00 Asia/Phnom_Penh (proposed)",
+  "equivalent_utc": "2026-11-28T12:00:00Z",
+  "platforms": [
+    "YouTube Shorts",
+    "Facebook Reels"
+  ],
+  "output_dir": "output/week-02/day-06/",
+  "spoken_hook": "Two matching beans. Which one wins?",
+  "requested_thumbnail_headline": [
+    "Two Beans.",
+    "One Dependency.",
+    "Which Wins?"
+  ],
+  "blue_highlight": "Which Wins?",
+  "checkpoint": "Technical core passed; narration candidate awaits actual listening acceptance; no design/export/publishing performed."
+}
