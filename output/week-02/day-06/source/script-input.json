@@ -1,0 +1,15 @@
+{
+  "topic": "Multiple implementations",
+  "publication_date": "2026-11-28",
+  "proposed_time": "19:00 Asia/Phnom_Penh",
+  "phrases": [
+    "Two matching beans. Which one wins?",
+    "Card and bank gateways share one interface. Our service requests just one. The parameter name matches neither bean name.",
+    "With no deciding rule, this constructor is ambiguous, and context startup fails.",
+    "Primary prefers the card gateway among eligible candidates for this single dependency.",
+    "A bank qualifier narrows the candidates. Even a primary card gateway cannot override that constraint.",
+    "Three real context tests verify the failure and both selections. Filter first, then apply preference.",
+    "Thanks for watching."
+  ],
+  "status": "Provisional synthesis input; technical claims require actual tests; naturalness requires real listening acceptance."
+}

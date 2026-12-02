@@ -1,0 +1,610 @@
+{
+  "model": "faster-whisper small.en int8",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.62,
+      "text": " Two matching beans, which one wins?",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " Two",
+          "start": 0.0,
+          "end": 0.12,
+          "probability": 0.17009472846984863
+        },
+        {
+          "word": " matching",
+          "start": 0.12,
+          "end": 0.48,
+          "probability": 0.9450391530990601
+        },
+        {
+          "word": " beans,",
+          "start": 0.48,
+          "end": 0.78,
+          "probability": 0.6278398633003235
+        },
+        {
+          "word": " which",
+          "start": 1.0,
+          "end": 1.08,
+          "probability": 0.9977692365646362
+        },
+        {
+          "word": " one",
+          "start": 1.08,
+          "end": 1.24,
+          "probability": 0.9840542674064636
+        },
+        {
+          "word": " wins?",
+          "start": 1.24,
+          "end": 1.62,
+          "probability": 0.9996387958526611
+        }
+      ]
+    },
+    {
+      "start": 2.3,
+      "end": 4.38,
+      "text": " Card and bank gateways share one interface.",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " Card",
+          "start": 2.3,
+          "end": 2.3,
+          "probability": 0.7078031301498413
+        },
+        {
+          "word": " and",
+          "start": 2.3,
+          "end": 2.5,
+          "probability": 0.9622038006782532
+        },
+        {
+          "word": " bank",
+          "start": 2.5,
+          "end": 2.72,
+          "probability": 0.9304845929145813
+        },
+        {
+          "word": " gateways",
+          "start": 2.72,
+          "end": 3.28,
+          "probability": 0.9902611672878265
+        },
+        {
+          "word": " share",
+          "start": 3.28,
+          "end": 3.52,
+          "probability": 0.9959051609039307
+        },
+        {
+          "word": " one",
+          "start": 3.52,
+          "end": 3.82,
+          "probability": 0.9886053204536438
+        },
+        {
+          "word": " interface.",
+          "start": 3.82,
+          "end": 4.38,
+          "probability": 0.99950110912323
+        }
+      ]
+    },
+    {
+      "start": 4.7,
+      "end": 6.3,
+      "text": " Our service requests just one.",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " Our",
+          "start": 4.7,
+          "end": 4.8,
+          "probability": 0.9921453595161438
+        },
+        {
+          "word": " service",
+          "start": 4.8,
+          "end": 5.2,
+          "probability": 0.9968889355659485
+        },
+        {
+          "word": " requests",
+          "start": 5.2,
+          "end": 5.66,
+          "probability": 0.9921175837516785
+        },
+        {
+          "word": " just",
+          "start": 5.66,
+          "end": 5.96,
+          "probability": 0.99184650182724
+        },
+        {
+          "word": " one.",
+          "start": 5.96,
+          "end": 6.3,
+          "probability": 0.9857099056243896
+        }
+      ]
+    },
+    {
+      "start": 6.7,
+      "end": 9.02,
+      "text": " The parameter name matches neither bean name.",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " The",
+          "start": 6.7,
+          "end": 6.8,
+          "probability": 0.9730750918388367
+        },
+        {
+          "word": " parameter",
+          "start": 6.8,
+          "end": 7.18,
+          "probability": 0.9923112392425537
+        },
+        {
+          "word": " name",
+          "start": 7.18,
+          "end": 7.5,
+          "probability": 0.9907090663909912
+        },
+        {
+          "word": " matches",
+          "start": 7.5,
+          "end": 8.0,
+          "probability": 0.9966753721237183
+        },
+        {
+          "word": " neither",
+          "start": 8.0,
+          "end": 8.36,
+          "probability": 0.9816556572914124
+        },
+        {
+          "word": " bean",
+          "start": 8.36,
+          "end": 8.7,
+          "probability": 0.9540014266967773
+        },
+        {
+          "word": " name.",
+          "start": 8.7,
+          "end": 9.02,
+          "probability": 0.9905533194541931
+        }
+      ]
+    },
+    {
+      "start": 9.68,
+      "end": 12.4,
+      "text": " With no deciding rule, this constructor is ambiguous",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " With",
+          "start": 9.68,
+          "end": 9.74,
+          "probability": 0.9872463941574097
+        },
+        {
+          "word": " no",
+          "start": 9.74,
+          "end": 9.98,
+          "probability": 0.9979198575019836
+        },
+        {
+          "word": " deciding",
+          "start": 9.98,
+          "end": 10.42,
+          "probability": 0.9979851245880127
+        },
+        {
+          "word": " rule,",
+          "start": 10.42,
+          "end": 10.8,
+          "probability": 0.9975911378860474
+        },
+        {
+          "word": " this",
+          "start": 10.92,
+          "end": 11.08,
+          "probability": 0.9952220320701599
+        },
+        {
+          "word": " constructor",
+          "start": 11.08,
+          "end": 11.5,
+          "probability": 0.9904824495315552
+        },
+        {
+          "word": " is",
+          "start": 11.5,
+          "end": 11.86,
+          "probability": 0.9993168115615845
+        },
+        {
+          "word": " ambiguous",
+          "start": 11.86,
+          "end": 12.4,
+          "probability": 0.9982757568359375
+        }
+      ]
+    },
+    {
+      "start": 12.4,
+      "end": 14.2,
+      "text": " and context startup fails.",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " and",
+          "start": 12.4,
+          "end": 12.86,
+          "probability": 0.7068741321563721
+        },
+        {
+          "word": " context",
+          "start": 12.86,
+          "end": 13.3,
+          "probability": 0.9474872946739197
+        },
+        {
+          "word": " startup",
+          "start": 13.3,
+          "end": 13.7,
+          "probability": 0.8356004357337952
+        },
+        {
+          "word": " fails.",
+          "start": 13.7,
+          "end": 14.2,
+          "probability": 0.9992510676383972
+        }
+      ]
+    },
+    {
+      "start": 15.1,
+      "end": 16.6,
+      "text": " Primary prefers the card gateway",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " Primary",
+          "start": 15.1,
+          "end": 15.1,
+          "probability": 0.96258544921875
+        },
+        {
+          "word": " prefers",
+          "start": 15.1,
+          "end": 15.62,
+          "probability": 0.9986935257911682
+        },
+        {
+          "word": " the",
+          "start": 15.62,
+          "end": 15.88,
+          "probability": 0.9977178573608398
+        },
+        {
+          "word": " card",
+          "start": 15.88,
+          "end": 16.14,
+          "probability": 0.674030601978302
+        },
+        {
+          "word": " gateway",
+          "start": 16.14,
+          "end": 16.6,
+          "probability": 0.9982378482818604
+        }
+      ]
+    },
+    {
+      "start": 16.6,
+      "end": 19.66,
+      "text": " among eligible candidates for this single dependency.",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " among",
+          "start": 16.6,
+          "end": 16.96,
+          "probability": 0.9841628074645996
+        },
+        {
+          "word": " eligible",
+          "start": 16.96,
+          "end": 17.54,
+          "probability": 0.9976467490196228
+        },
+        {
+          "word": " candidates",
+          "start": 17.54,
+          "end": 18.16,
+          "probability": 0.9986937642097473
+        },
+        {
+          "word": " for",
+          "start": 18.16,
+          "end": 18.44,
+          "probability": 0.9971008896827698
+        },
+        {
+          "word": " this",
+          "start": 18.44,
+          "end": 18.64,
+          "probability": 0.9987877011299133
+        },
+        {
+          "word": " single",
+          "start": 18.64,
+          "end": 19.02,
+          "probability": 0.9994576573371887
+        },
+        {
+          "word": " dependency.",
+          "start": 19.02,
+          "end": 19.66,
+          "probability": 0.9976198077201843
+        }
+      ]
+    },
+    {
+      "start": 20.28,
+      "end": 22.52,
+      "text": " A bank qualifier narrows the candidates.",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " A",
+          "start": 20.28,
+          "end": 20.38,
+          "probability": 0.99552983045578
+        },
+        {
+          "word": " bank",
+          "start": 20.38,
+          "end": 20.62,
+          "probability": 0.9954434633255005
+        },
+        {
+          "word": " qualifier",
+          "start": 20.62,
+          "end": 21.18,
+          "probability": 0.9963096976280212
+        },
+        {
+          "word": " narrows",
+          "start": 21.18,
+          "end": 21.88,
+          "probability": 0.9942732751369476
+        },
+        {
+          "word": " the",
+          "start": 21.88,
+          "end": 22.0,
+          "probability": 0.9970930814743042
+        },
+        {
+          "word": " candidates.",
+          "start": 22.0,
+          "end": 22.52,
+          "probability": 0.99395352602005
+        }
+      ]
+    },
+    {
+      "start": 23.0,
+      "end": 26.32,
+      "text": " Even a primary card gateway cannot override that constraint.",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " Even",
+          "start": 23.0,
+          "end": 23.18,
+          "probability": 0.995762288570404
+        },
+        {
+          "word": " a",
+          "start": 23.18,
+          "end": 23.36,
+          "probability": 0.9988197684288025
+        },
+        {
+          "word": " primary",
+          "start": 23.36,
+          "end": 23.7,
+          "probability": 0.9803969860076904
+        },
+        {
+          "word": " card",
+          "start": 23.7,
+          "end": 24.08,
+          "probability": 0.9785440564155579
+        },
+        {
+          "word": " gateway",
+          "start": 24.08,
+          "end": 24.56,
+          "probability": 0.9981005787849426
+        },
+        {
+          "word": " cannot",
+          "start": 24.56,
+          "end": 24.94,
+          "probability": 0.9797855019569397
+        },
+        {
+          "word": " override",
+          "start": 24.94,
+          "end": 25.54,
+          "probability": 0.9987952709197998
+        },
+        {
+          "word": " that",
+          "start": 25.54,
+          "end": 25.84,
+          "probability": 0.9989845156669617
+        },
+        {
+          "word": " constraint.",
+          "start": 25.84,
+          "end": 26.32,
+          "probability": 0.9982362985610962
+        }
+      ]
+    },
+    {
+      "start": 26.94,
+      "end": 29.66,
+      "text": " Three real context tests verify the failure",
+      "avg_logprob": -0.0928878629597548,
+      "words": [
+        {
+          "word": " Three",
+          "start": 26.94,
+          "end": 27.18,
+          "probability": 0.9866589307785034
+        },
+        {
+          "word": " real",
+          "start": 27.18,
+          "end": 27.52,
+          "probability": 0.9925991296768188
+        },
+        {
+          "word": " context",
+          "start": 27.52,
+          "end": 28.0,
+          "probability": 0.9526603817939758
+        },
+        {
+          "word": " tests",
+          "start": 28.0,
+          "end": 28.48,
+          "probability": 0.9845215678215027
+        },
+        {
+          "word": " verify",
+          "start": 28.48,
+          "end": 28.82,
+          "probability": 0.9875320792198181
+        },
+        {
+          "word": " the",
+          "start": 28.82,
+          "end": 29.22,
+          "probability": 0.9979421496391296
+        },
+        {
+          "word": " failure",
+          "start": 29.22,
+          "end": 29.66,
+          "probability": 0.998898983001709
+        }
+      ]
+    },
+    {
+      "start": 29.66,
+      "end": 30.68,
+      "text": " and both selections.",
+      "avg_logprob": -0.3071672591296109,
+      "words": [
+        {
+          "word": " and",
+          "start": 29.66,
+          "end": 29.88,
+          "probability": 0.8116940259933472
+        },
+        {
+          "word": " both",
+          "start": 29.88,
+          "end": 30.1,
+          "probability": 0.9851536750793457
+        },
+        {
+          "word": " selections.",
+          "start": 30.1,
+          "end": 30.68,
+          "probability": 0.9873392581939697
+        }
+      ]
+    },
+    {
+      "start": 31.26,
+      "end": 33.0,
+      "text": " Filter first, then apply preference.",
+      "avg_logprob": -0.3071672591296109,
+      "words": [
+        {
+          "word": " Filter",
+          "start": 31.26,
+          "end": 31.4,
+          "probability": 0.979977011680603
+        },
+        {
+          "word": " first,",
+          "start": 31.4,
+          "end": 31.84,
+          "probability": 0.9898064732551575
+        },
+        {
+          "word": " then",
+          "start": 32.16,
+          "end": 32.22,
+          "probability": 0.9980243444442749
+        },
+        {
+          "word": " apply",
+          "start": 32.22,
+          "end": 32.54,
+          "probability": 0.9466307163238525
+        },
+        {
+          "word": " preference.",
+          "start": 32.54,
+          "end": 33.0,
+          "probability": 0.9362642168998718
+        }
+      ]
+    },
+    {
+      "start": 35.16,
+      "end": 36.38,
+      "text": " Thanks for watching.",
+      "avg_logprob": -0.3071672591296109,
+      "words": [
+        {
+          "word": " Thanks",
+          "start": 35.16,
+          "end": 35.78,
+          "probability": 0.9784738421440125
+        },
+        {
+          "word": " for",
+          "start": 35.78,
+          "end": 35.98,
+          "probability": 0.9993159770965576
+        },
+        {
+          "word": " watching.",
+          "start": 35.98,
+          "end": 36.38,
+          "probability": 0.9986951947212219
+        }
+      ]
+    }
+  ]
+}

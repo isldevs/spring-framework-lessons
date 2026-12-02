@@ -1,0 +1,14 @@
+{
+  "topic": "Multiple implementations",
+  "approved_publication_date": "2026-11-28",
+  "proposed_publish_time": "19:00 Asia/Phnom_Penh",
+  "technical_verification": "PASS:3actualSpringcontexttests",
+  "voice_candidate": "Generated36.963208sKokoro,objectiveASR/signalcheckscomplete",
+  "perceptual_voice_acceptance": "PENDING: actual listening review required",
+  "overall_status": "INCOMPLETE",
+  "design_and_video_export": "NOT STARTED: await voice-quality gate",
+  "social_upload_schedule_publish": "NOT PERFORMED",
+  "live_preview_page": "NOT DEPLOYED",
+  "review_audio": "narration-preview.m4a",
+  "source_wav_sha256": "974f35f836809d85eae9b47b51481596304fab3f68bdf67b0ff61a35a84dc86f"
+}
