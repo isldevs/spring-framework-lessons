@@ -1,0 +1,5 @@
+f1d9a8de43a4accc409fa9a8387d02fec94b135140fcac660fc8eb81064bc41e  src/isolated-test/java/lesson/unittest/OrderServiceUnitTest.java
+820f9a311b8d196dc9fc08a90c1950c36323ca280df14ee9d9fbbaec69609a5f  src/main/java/lesson/unittest/OrderService.java
+e870f31cbaa44b0e39c2b2e8773ee5c2bbd08cb5578c274699aef051f67924aa  src/main/java/lesson/unittest/PaymentGateway.java
+3d2f270e8d555959f5859ecb41960993d1e777bfdfa06e75e1c7e97c9c31433f  src/spring/java/lesson/unittest/OrderConfig.java
+bbfc9354f36ec24e18b6ea93efe0d0c6e83eb4e7530f480d7526813abf106776  src/test/java/lesson/unittest/ManagedOrderTest.java

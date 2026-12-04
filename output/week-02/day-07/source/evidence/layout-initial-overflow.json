@@ -1,0 +1,230 @@
+{
+  "samples": 361,
+  "unique_text_bounds": 173,
+  "violations": [
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    },
+    {
+      "text": "Services Without",
+      "bbox": [
+        110,
+        649,
+        992,
+        727
+      ],
+      "size": 104,
+      "weight": 900
+    }
+  ],
+  "shape_violations": [],
+  "caption_region_overlaps": [],
+  "source_frame0_cover_exact": true,
+  "passed": false
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-04",
+  "test": "Forward actual fresh Kokoro segment01 via local FFmpeg Opus conversion and functions.audio.",
+  "actual_tool_feedback": "audio content omitted because you do not support audio input",
+  "result": "No auditory perception available; naturalness, pronunciation, subjective rhythm and perceived age remain UNVERIFIED.",
+  "objective_checks_do_not_establish_listening": true,
+  "media_delivery": "Proceed with authorized reviewable media/QA/delivery; mark strict production INCOMPLETE for the unmet auditory requirement.",
+  "publication": "No social upload/scheduling/publication or live-player deployment.",
+  "probe_narration_revision_sha256": "fc395d4689974f07175f7c0529b69a969ec36df8c46090f5a088e501fd33fb9f",
+  "source_segment_file": "source/voice/segments/01.wav",
+  "source_segment_sha256": "ca79b8130e90319a17fdaf19d17c93362a6c3d458f37a5e71109cc39ba76cf33",
+  "final_narration_sha256": "32f7fe3466bd6dfd9a5680b654987ea8fe5d0ceb89e0a66da26fecd87f332b4d",
+  "scope": "Concrete unchanged hook segment audio-input capability probe; no listening or quality approval occurred."
+}

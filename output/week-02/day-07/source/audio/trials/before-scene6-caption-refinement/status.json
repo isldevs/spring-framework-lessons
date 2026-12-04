@@ -1,0 +1,7 @@
+{
+  "status": "SUPERSEDED: not final production mix",
+  "reason": "Whole scene6 narration regenerated with one useful word to improve coherent subtitle timing. Previous cleanWAV/mix hashes and actual measurements retained as historical evidence only.",
+  "old_narration_sha256": "fc395d4689974f07175f7c0529b69a969ec36df8c46090f5a088e501fd33fb9f",
+  "old_mix_sha256": "31949d767a74476bacebb502462949bac35093f79bc02e9b176c84bc309bd9f9",
+  "old_mix_wav_not_preserved": "Regenerate from old voice revision if needed; final root mix.wav will be replaced after new narration freeze."
+}

@@ -1,0 +1,20 @@
+{
+  "topic": "Injection unit tests",
+  "theme": "Dependency Injection",
+  "publication_date": "2026-11-29",
+  "proposed_publish_time": "19:00 Asia/Phnom_Penh",
+  "platforms": [
+    "YouTube Shorts",
+    "Facebook Reels"
+  ],
+  "output_directory": "output/week-02/day-07",
+  "hook": "Test your Spring service without starting Spring.",
+  "thumbnail_headline": [
+    "Test Spring",
+    "Services Without",
+    "Starting Spring"
+  ],
+  "highlighted_phrase": "Starting Spring",
+  "public_internal_numbering": false,
+  "social_publication": "Manual approval required; do not upload or schedule."
+}

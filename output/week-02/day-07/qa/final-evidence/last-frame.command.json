@@ -1,0 +1,19 @@
+{
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-i",
+    "/workspace/spring-framework-lessons/output/week-02/day-07/video.mp4",
+    "-vf",
+    "select=eq(n\\,2173)",
+    "-frames:v",
+    "1",
+    "-update",
+    "1",
+    "-y",
+    "/workspace/spring-framework-lessons/output/week-02/day-07/qa/final-last-frame.png"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-02/day-07",
+  "exit_code": 0
+}

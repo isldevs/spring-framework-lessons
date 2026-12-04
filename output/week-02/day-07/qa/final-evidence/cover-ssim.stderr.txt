@@ -1,0 +1,20 @@
+Input #0, png_pipe, from '/workspace/spring-framework-lessons/output/week-02/day-07/cover.png':
+  Duration: N/A, bitrate: N/A
+  Stream #0:0: Video: png, rgb24(pc, gbr/unknown/unknown), 1080x1920, 25 fps, 25 tbr, 25 tbn
+Input #1, png_pipe, from '/workspace/spring-framework-lessons/output/week-02/day-07/first-frame.png':
+  Duration: N/A, bitrate: N/A
+  Stream #1:0: Video: png, rgb24(pc, gbr/bt709/bt709), 1080x1920, 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 (png) -> format:default
+  Stream #1:0 (png) -> format:default
+  ssim:default -> Stream #0:0 (wrapped_avframe)
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Stream #0:0: Video: wrapped_avframe, yuv444p(progressive), 1080x1920, q=2-31, 200 kb/s, 25 fps, 25 tbn
+      Metadata:
+        encoder         : Lavc61.19.101 wrapped_avframe
+[Parsed_ssim_2 @ 0x7fc864002b00] SSIM Y:0.999027 (30.119129) U:0.991746 (20.833319) V:0.992797 (21.424802) All:0.994523 (22.614806)
+[out#0/null @ 0x559a2fff9e80] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=-0.0 Lsize=N/A time=00:00:00.04 bitrate=N/A speed=0.588x    

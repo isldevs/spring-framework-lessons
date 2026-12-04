@@ -1,0 +1,22 @@
+[
+  {
+    "name": "unit-testing",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/testing/unit.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/testing/unit.html",
+    "http_status": 200,
+    "html_sha256": "2d57f3bd7a8a862f9f7bb04e5c7386ea4896ca5ea810593a790d79072afa3a64",
+    "text_sha256": "d92db4020dc60505d40833319a415b0ffcc3393006cee4da0bb7e1d3132fab80",
+    "checked_utc": "2026-12-04T03:57:28.458265+00:00",
+    "version_scope": "current unversioned reference"
+  },
+  {
+    "name": "bean-api",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/Bean.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/Bean.html",
+    "http_status": 200,
+    "html_sha256": "005f85b5dffd7c175b515635bbd5bfc2d0d6c71a0a96efa5d82dcc381c0297e9",
+    "text_sha256": "0d92fe05fdfb441ea4688d10e7165504898ded787ab9bab6fcb9ca688ced1202",
+    "checked_utc": "2026-12-04T03:57:28.434238+00:00",
+    "version_scope": "version-pinned6.2.11API"
+  }
+]

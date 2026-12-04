@@ -1,0 +1,27 @@
+{
+  "actual_ffmpeg_version": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "licenses": {
+    "Python": "PSF-2.0",
+    "NumPy": "BSD-3-Clause",
+    "SciPy": "BSD-3-Clause",
+    "FFmpeg": "GPL-2.0-or-later (actual GPL-enabled distribution build)"
+  },
+  "files": [
+    {
+      "path": "licenses/ffmpeg-build-license.txt",
+      "bytes": 2553,
+      "sha256": "21373681095aaee744d5a26378e9991abd9be39e2693d21b61820d7b7c864156"
+    },
+    {
+      "path": "licenses/numpy-LICENSE.txt",
+      "bytes": 47768,
+      "sha256": "2046a3130e50b11c01659b3a0d963e6ae0b7436ff8e89cbcfd9e87bc6112d595"
+    },
+    {
+      "path": "licenses/scipy-LICENSE.txt",
+      "bytes": 46838,
+      "sha256": "4daf14e37432e7026165979ecb7a39930707a3e89bef4876cfaf9dad36ed364a"
+    }
+  ],
+  "synthesized_asset_rights": "Original deterministic waveform synthesis; no sampled recordings, stock score, paid API or third-party composition incorporated. Consult repository terms for original production source."
+}

@@ -1,0 +1,7 @@
+# Originality review — Injection unit tests
+
+The narration concept, service/fake example and publishing text are original lesson-specific work. The technical content calculates1250×2=2500cents, supplies a recording fake through an ordinary Java constructor, then checks the returned result and relevant interactions. A separate invalid-quantity path and explicit no-Spring runtime proof give the explanation concrete evidence. The supplementary managed-context test is kept distinct from the isolated unit-test claims.
+
+The graphics use this example's constructor reference, fake recording state, multiplication, invocation and real assertions. Background music/effects are original mathematical waveform synthesis. Existing rendering/caption helpers and a consistent iSLDevs visual identity may be reused transparently; no third-party creator transcript, portrait, finished thumbnail, stock footage or sampled song is copied.
+
+Font/model/software permissions and provenance are identified by asset-rights.md and retained source records. This bounded review is not an exhaustive global plagiarism search or a platform eligibility decision. Narration is AI-generated. Actual auditory naturalness, pronunciation and perceived age remain UNVERIFIED; no listening or physical-phone approval is invented. Actual rendered-file/browser checks and remaining requirements are listed in verification-report.md. Publication remains manual.

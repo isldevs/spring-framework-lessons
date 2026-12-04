@@ -1,0 +1,57 @@
+{
+  "word_distinctions": {
+    "OrderService": "ˈɔːɹdɚ sˈɜːvɪs",
+    "PaymentGateway": "pˈeɪmənt ɡˈeɪtweɪ",
+    "JUnit": "dʒˈeɪ jˈuːnɪt",
+    "constructor": "kənstɹˈʌktɚ",
+    "ordinary Java": "ˈɔːɹdɪnˌɛɹi dʒˈɑːvə",
+    "twenty-five hundred cents": "twˈɛntifˈaɪv hˈʌndɹɪd sˈɛnts",
+    "Spring wiring": "spɹˈɪŋ wˈaɪɚɹɪŋ",
+    "proxies": "pɹˈɑːksiz",
+    "Thanks for watching.": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "text": "Test your Spring service without starting Spring.",
+      "phonemes": "tˈɛst jʊɹ spɹˈɪŋ sˈɜːvɪs wɪðˌaʊt stˈɑːɹɾɪŋ spɹˈɪŋ.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 2,
+      "text": "OrderService needs a PaymentGateway. In this unit test, we supply a recording fake.",
+      "phonemes": "ˈɔːɹdɚ sˈɜːvɪs nˈiːdz ɐ pˈeɪmənt ɡˈeɪtweɪ. ɪn ðɪs jˈuːnɪt tˈɛst, wiː səplˈaɪ ɐ ɹᵻkˈɔːɹdɪŋ fˈeɪk.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 3,
+      "text": "Pass that fake through the constructor, using ordinary Java. No application context is loaded.",
+      "phonemes": "pˈæs ðæt fˈeɪk θɹuː ðə kənstɹˈʌktɚ, jˈuːzɪŋ ˈɔːɹdɪnˌɛɹi dʒˈɑːvə. nˈoʊ ˌæplɪkˈeɪʃən kˈɑːntɛkst ɪz lˈoʊdᵻd.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 4,
+      "text": "Order two items. It multiplies price by quantity, then calls our fake once with twenty-five hundred cents.",
+      "phonemes": "ˈɔːɹdɚ tˈuː ˈaɪɾəmz. ɪt mˌʌltɪplˈaɪz pɹˈaɪs baɪ kwˈɔntᵻɾi, ðˈɛn kˈɔːlz ˌaʊɚ fˈeɪk wˈʌns wɪð twˈɛntifˈaɪv hˈʌndɹɪd sˈɛnts.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 5,
+      "text": "Assert the returned result, amount, and call count. That checks logic, not Spring wiring or proxies.",
+      "phonemes": "ɐsˈɜːt ðə ɹᵻtˈɜːnd ɹɪzˈʌlt, ɐmˈaʊnt, ænd kˈɔːl kˈaʊnt. ðæt tʃˈɛks lˈɑːdʒɪk, nˌɑːt spɹˈɪŋ wˈaɪɚɹɪŋ ɔːɹ pɹˈɑːksiz.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 6,
+      "text": "The real JUnit tests pass. Supply the double, run the service, verify behavior.",
+      "phonemes": "ðə ɹˈiːəl dʒˈeɪ jˈuːnɪt tˈɛsts pˈæs. səplˈaɪ ðə dˈʌbəl, ɹˈʌn ðə sˈɜːvɪs, vˈɛɹᵻfˌaɪ bᵻhˈeɪvjɚ.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 7,
+      "text": "Thanks for watching.",
+      "phonemes": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ.",
+      "inference_batches": 1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python",
+    "source/animation/render.py",
+    "--render-silent"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-02/day-07",
+  "captured_during_encode": true,
+  "input_sha256": {
+    "source/animation/render.py": "6346e145a48532ff9d893c803bfacdcccf49ed15d03e46c11a8fe03916bdde9c",
+    "source/timing.json": "7a5d9c29e41851042522fc59730f57e0e9dda6ab03fcb7c1bcba646c5530dd62",
+    "source/script-input.json": "0e937555c13d1fa39fbfa2863b2485c4165fdc550699eab6b4c88d4a72a761f4",
+    "subtitles.srt": "ab68d2b76107daf2c4dd6ef3ae9cc0e18c8039c4776d06a26416bba505bbe9ad",
+    "narration.wav": "32f7fe3466bd6dfd9a5680b654987ea8fe5d0ceb89e0a66da26fecd87f332b4d",
+    "cover.png": "6a47eb35ec40900df000843a9ae3faa237795db62561fef9d7f80d51409cbefd",
+    "thumbnail-style.json": "a532caef69934c3f63f8535a8fe2e3e13bb4648bdc1bea71df71ddbddddff173",
+    "subtitle-style.json": "7b0ad9f69a73f0f218a6ba9e2bbe5c63ea4d5f4177cd3042fbcc04724a5d6f4c"
+  },
+  "source_policy": "Renderer and final narration/timing frozen for this encode; verify these hashes again after completion."
+}

@@ -1,0 +1,8 @@
+How Meta Is Preparing for the 2026 US Midterm Elections Dismiss locale prompt
+https://about.fb.com/news/2026/02/meta-prepares-for-2026-us-midterms/
+HTTP 200
+ResponseSHA256 b79112486dbb95323c2f3669846641197c6961cd34f232b9299fb7d09350dce3
+
+Exact excerpt (<=25words):
+We require people to use this disclosure and label tool when they post organic content with a photorealistic video or realistic-sounding audio that was digitally
+

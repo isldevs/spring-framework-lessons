@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:02,455
+Test your Spring service without starting Spring.
+
+2
+00:00:02,535 --> 00:00:04,760
+OrderService needs a PaymentGateway.
+
+3
+00:00:04,760 --> 00:00:05,780
+In this unit test,
+
+4
+00:00:05,780 --> 00:00:07,650
+we supply a recording fake.
+
+5
+00:00:07,730 --> 00:00:09,380
+Pass that fake through the constructor,
+
+6
+00:00:09,380 --> 00:00:11,460
+using ordinary Java.
+
+7
+00:00:11,460 --> 00:00:13,973
+No application context is loaded.
+
+8
+00:00:14,053 --> 00:00:15,280
+Order two items.
+
+9
+00:00:15,280 --> 00:00:17,320
+It multiplies price by quantity,
+
+10
+00:00:17,320 --> 00:00:18,540
+then calls our fake once
+
+11
+00:00:18,540 --> 00:00:20,711
+with twenty-five hundred cents.
+
+12
+00:00:20,791 --> 00:00:21,980
+Assert the returned result,
+
+13
+00:00:21,980 --> 00:00:23,340
+amount, and call count.
+
+14
+00:00:23,340 --> 00:00:24,840
+That checks logic,
+
+15
+00:00:24,840 --> 00:00:27,109
+not Spring wiring or proxies.
+
+16
+00:00:27,189 --> 00:00:29,740
+The real JUnit tests pass.
+
+17
+00:00:29,740 --> 00:00:30,300
+Supply the double,
+
+18
+00:00:30,300 --> 00:00:32,703
+run the service, verify behavior.
+
+19
+00:00:34,703 --> 00:00:35,794
+Thanks for watching.
+

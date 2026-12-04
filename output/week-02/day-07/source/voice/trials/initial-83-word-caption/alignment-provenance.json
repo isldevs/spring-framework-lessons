@@ -1,0 +1,61 @@
+{
+  "changes": [
+    {
+      "tag": "replace",
+      "expected": [
+        "orderservice"
+      ],
+      "observed": [
+        "order",
+        "service"
+      ],
+      "observed_span": [
+        2.64,
+        3.14
+      ],
+      "method": "Retain observed ASR span; no invented division inside names or number."
+    },
+    {
+      "tag": "replace",
+      "expected": [
+        "paymentgateway"
+      ],
+      "observed": [
+        "payment",
+        "gateway"
+      ],
+      "observed_span": [
+        3.66,
+        4.4
+      ],
+      "method": "Retain observed ASR span; no invented division inside names or number."
+    },
+    {
+      "tag": "replace",
+      "expected": [
+        "twenty",
+        "five",
+        "hundred"
+      ],
+      "observed": [
+        "2",
+        "500"
+      ],
+      "observed_span": [
+        18.8,
+        19.52
+      ],
+      "method": "Retain observed ASR span; no invented division inside names or number."
+    }
+  ],
+  "raw_asr_score_unchanged": true,
+  "narration_sha256": "fc395d4689974f07175f7c0529b69a969ec36df8c46090f5a088e501fd33fb9f",
+  "caption_count": 19,
+  "caption_word_range": [
+    3,
+    7
+  ],
+  "sample_edge_clamping": "All words/caption edges are clamped inside exact source utterances. Early recognized Thanks onset remains untouched in raw ASR; closing cue starts at actual source segment.",
+  "anchor_semantics": "Observed final ASR word onsets/endings for the constructor-supplied fake, calculation/call/assertions and isolated test scope. Complete=behavior word end+.05s capped before the sample-derived full2sreadinghold. These are explanatory edit anchors, not Java/Spring runtime or benchmark measurements.",
+  "perceptual_acceptance": "UNVERIFIED"
+}

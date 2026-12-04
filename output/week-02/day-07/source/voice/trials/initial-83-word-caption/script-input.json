@@ -1,0 +1,15 @@
+{
+  "topic": "Injection unit tests",
+  "publication_date": "2026-11-29",
+  "proposed_time": "19:00 Asia/Phnom_Penh",
+  "phrases": [
+    "Test your Spring service without starting Spring.",
+    "OrderService needs a PaymentGateway. In this unit test, we supply a recording fake.",
+    "Pass that fake through the constructor, using ordinary Java. No application context is loaded.",
+    "Order two items. It multiplies price by quantity, then calls our fake once with twenty-five hundred cents.",
+    "Assert the returned result, amount, and call count. That checks logic, not Spring wiring or proxies.",
+    "The real JUnit tests pass. Supply the double, run the service, verify behavior.",
+    "Thanks for watching."
+  ],
+  "status": "Script staged; actual Java proofs must pass before success claims are accepted."
+}

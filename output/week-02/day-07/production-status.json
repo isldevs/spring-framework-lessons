@@ -1,0 +1,28 @@
+{
+  "topic": "Injection unit tests",
+  "approved_publication_date": "2026-11-29",
+  "proposed_publish_time": "19:00 Asia/Phnom_Penh",
+  "overall_status": "INCOMPLETE: auditory naturalness/terminology/perceived-age acceptance remains unverified",
+  "technical_verification": "PASS:2 isolated unit tests without Spring runtime JARs +1 separate managed-context test",
+  "media_export": "PASS: actual narrated MP4 and supporting artifacts generated",
+  "objective_media_qa": "PASS; actual measurements in qa/qa-summary.json",
+  "browser_play_seek_download": "PASS: headless Chromium390x844; not physical phone or auditory review",
+  "perceptual_voice_acceptance": "UNVERIFIED: actual audio input capability unavailable",
+  "video_sha256": "ea0b08d0e7dd183d111911d258d6d47c6a98d1d43b053bca3241d24b31d3908e",
+  "duration": 36.233333,
+  "frames": 2174,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "video_codec": "h264",
+  "pixel_format": "yuv420p",
+  "color": "Rec.709 SDR; bt709 primaries/transfer/matrix, limited range",
+  "audio_codec": "aac",
+  "audio_sample_rate": 48000,
+  "audio_channels": 2,
+  "social_upload_schedule_publish": "NOT PERFORMED",
+  "live_preview_page": "Prepared locally, NOT DEPLOYED",
+  "recap_hold_seconds": 2.0
+}

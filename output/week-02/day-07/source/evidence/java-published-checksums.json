@@ -1,0 +1,101 @@
+[
+  {
+    "artifact": "ecj-3.40.0.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/eclipse/jdt/ecj/3.40.0/ecj-3.40.0.jar",
+    "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+    "published_sha1": "5c26f6a20278196f8038a284d885c3796cd7d422",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.829880+00:00"
+  },
+  {
+    "artifact": "junit-platform-console-standalone-1.12.2.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-console-standalone/1.12.2/junit-platform-console-standalone-1.12.2.jar",
+    "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+    "published_sha1": "9eaf86bbd90da8135dd5b8b9302eebb3a9798222",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.795391+00:00"
+  },
+  {
+    "artifact": "micrometer-commons-1.15.4.jar",
+    "url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.15.4/micrometer-commons-1.15.4.jar",
+    "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+    "published_sha1": "f73f10deeee5700b15c2f0f41ae79e2689b39613",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.796672+00:00"
+  },
+  {
+    "artifact": "micrometer-observation-1.15.4.jar",
+    "url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.15.4/micrometer-observation-1.15.4.jar",
+    "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+    "published_sha1": "8cd0aed0ff098a7937f2f8f81705840f2d60a432",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.798070+00:00"
+  },
+  {
+    "artifact": "spring-aop-6.2.11.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-aop/6.2.11/spring-aop-6.2.11.jar",
+    "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+    "published_sha1": "1e970383810700506d646c2fa8943725f123f000",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.798884+00:00"
+  },
+  {
+    "artifact": "spring-beans-6.2.11.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11.jar",
+    "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+    "published_sha1": "8d92eb837b70094d7316f6a07770eefd360bc53c",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.823537+00:00"
+  },
+  {
+    "artifact": "spring-context-6.2.11.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11.jar",
+    "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+    "published_sha1": "bbfb4d55385b2b65ecaf04937d209cf467eaba2f",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.916627+00:00"
+  },
+  {
+    "artifact": "spring-core-6.2.11.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.2.11/spring-core-6.2.11.jar",
+    "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+    "published_sha1": "0f4860eb6ea92abb8ae6c5e82e2e7efc395cef8d",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.988589+00:00"
+  },
+  {
+    "artifact": "spring-expression-6.2.11.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-expression/6.2.11/spring-expression-6.2.11.jar",
+    "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+    "published_sha1": "7190c1c69576516efef1a061d956dccf17cb0b86",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.933056+00:00"
+  },
+  {
+    "artifact": "spring-jcl-6.2.11.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.2.11/spring-jcl-6.2.11.jar",
+    "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+    "published_sha1": "819fc7e968ac07d4b042be7cfb8d99c267142ac7",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.988301+00:00"
+  },
+  {
+    "artifact": "spring-test-6.2.11.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-test/6.2.11/spring-test-6.2.11.jar",
+    "sha256": "a756fddb16c58475711e56245bdf3b31295b2cadec579f2deceff657377907f8",
+    "published_sha1": "00ed6016f9407fff2dd272018e5d5c32105dd929",
+    "published_sha1_verified": true,
+    "published_sha1_http_status": 200,
+    "verified_utc": "2026-12-04T03:57:28.929646+00:00"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "java",
+    "-cp",
+    "build/core:build/test-isolated:lib/junit-platform-console-standalone-1.12.2.jar",
+    "org.junit.platform.console.ConsoleLauncher",
+    "execute",
+    "--disable-banner",
+    "--disable-ansi-colors",
+    "--select-class",
+    "lesson.unittest.OrderServiceUnitTest",
+    "--reports-dir",
+    "build/results-isolated",
+    "--details",
+    "tree"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-02/day-07/source/java",
+  "exit_code": 0
+}

@@ -1,0 +1,280 @@
+{
+  "sample_rate": 48000,
+  "voice": "am_puck80_fenrir20",
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "delivery_target": "Younger to middle adult male; smooth, connected explanation. No pitch shifting. Perceived age and naturalness require listening acceptance.",
+  "speed": 1.02,
+  "hook_speed": 1.02,
+  "inference_speed_per_scene": {
+    "1": 1.02,
+    "2": 1.02,
+    "3": 1.02,
+    "4": 1.02,
+    "5": 1.02,
+    "6": 1.02,
+    "7": 1.02
+  },
+  "one_inference_batch_per_scene": true,
+  "regenerated_scene_only": null,
+  "regenerated_scenes": [],
+  "reused_scene_segments": [],
+  "recap_hold_seconds": 2.0,
+  "recap_hold_start": 32.702875,
+  "recap_hold_end": 34.702875,
+  "thanks_start": 34.702875,
+  "thanks_end": 36.043625,
+  "duration": 36.043625,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.534708
+    },
+    {
+      "scene": 2,
+      "start": 2.534708,
+      "end": 7.729958
+    },
+    {
+      "scene": 3,
+      "start": 7.729958,
+      "end": 14.053
+    },
+    {
+      "scene": 4,
+      "start": 14.053,
+      "end": 20.791375
+    },
+    {
+      "scene": 5,
+      "start": 20.791375,
+      "end": 27.18875
+    },
+    {
+      "scene": 6,
+      "start": 27.18875,
+      "end": 34.702875
+    },
+    {
+      "scene": 7,
+      "start": 34.702875,
+      "end": 36.043625
+    }
+  ],
+  "phrases": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.454708,
+      "text": "Test your Spring service without starting Spring."
+    },
+    {
+      "scene": 2,
+      "start": 2.534708,
+      "end": 7.649958,
+      "text": "OrderService needs a PaymentGateway. In this unit test, we supply a recording fake."
+    },
+    {
+      "scene": 3,
+      "start": 7.729958,
+      "end": 13.973,
+      "text": "Pass that fake through the constructor, using ordinary Java. No application context is loaded."
+    },
+    {
+      "scene": 4,
+      "start": 14.053,
+      "end": 20.711375,
+      "text": "Order two items. It multiplies price by quantity, then calls our fake once with twenty-five hundred cents."
+    },
+    {
+      "scene": 5,
+      "start": 20.791375,
+      "end": 27.10875,
+      "text": "Assert the returned result, amount, and call count. That checks logic, not Spring wiring or proxies."
+    },
+    {
+      "scene": 6,
+      "start": 27.18875,
+      "end": 32.702875,
+      "text": "The real JUnit tests pass. Supply the double, run the service, verify behavior."
+    },
+    {
+      "scene": 7,
+      "start": 34.702875,
+      "end": 35.793625,
+      "text": "Thanks for watching."
+    }
+  ],
+  "captions": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.454708,
+      "text": "Test your Spring service without starting Spring."
+    },
+    {
+      "scene": 2,
+      "start": 2.534708,
+      "end": 4.76,
+      "text": "OrderService needs a PaymentGateway."
+    },
+    {
+      "scene": 2,
+      "start": 4.76,
+      "end": 5.78,
+      "text": "In this unit test,"
+    },
+    {
+      "scene": 2,
+      "start": 5.78,
+      "end": 7.649958,
+      "text": "we supply a recording fake."
+    },
+    {
+      "scene": 3,
+      "start": 7.729958,
+      "end": 9.38,
+      "text": "Pass that fake through the constructor,"
+    },
+    {
+      "scene": 3,
+      "start": 9.38,
+      "end": 11.46,
+      "text": "using ordinary Java."
+    },
+    {
+      "scene": 3,
+      "start": 11.46,
+      "end": 13.973,
+      "text": "No application context is loaded."
+    },
+    {
+      "scene": 4,
+      "start": 14.053,
+      "end": 15.28,
+      "text": "Order two items."
+    },
+    {
+      "scene": 4,
+      "start": 15.28,
+      "end": 17.32,
+      "text": "It multiplies price by quantity,"
+    },
+    {
+      "scene": 4,
+      "start": 17.32,
+      "end": 18.54,
+      "text": "then calls our fake once"
+    },
+    {
+      "scene": 4,
+      "start": 18.54,
+      "end": 20.711375,
+      "text": "with twenty-five hundred cents."
+    },
+    {
+      "scene": 5,
+      "start": 20.791375,
+      "end": 21.98,
+      "text": "Assert the returned result,"
+    },
+    {
+      "scene": 5,
+      "start": 21.98,
+      "end": 23.34,
+      "text": "amount, and call count."
+    },
+    {
+      "scene": 5,
+      "start": 23.34,
+      "end": 24.84,
+      "text": "That checks logic,"
+    },
+    {
+      "scene": 5,
+      "start": 24.84,
+      "end": 27.10875,
+      "text": "not Spring wiring or proxies."
+    },
+    {
+      "scene": 6,
+      "start": 27.18875,
+      "end": 29.74,
+      "text": "The real JUnit tests pass."
+    },
+    {
+      "scene": 6,
+      "start": 29.74,
+      "end": 30.3,
+      "text": "Supply the double,"
+    },
+    {
+      "scene": 6,
+      "start": 30.3,
+      "end": 32.702875,
+      "text": "run the service, verify behavior."
+    },
+    {
+      "scene": 7,
+      "start": 34.702875,
+      "end": 35.793625,
+      "text": "Thanks for watching."
+    }
+  ],
+  "caption_method": "Final unprompted small.en observed word windows, exact sample-derived outer scene/cue edges, no evenly divided estimates. Raw ASR unchanged; explicit compound-name/number display mappings retained separately.",
+  "scene_cues_absolute": {
+    "dependency": {
+      "service": 2.64,
+      "gateway": 3.66,
+      "test": 5.3,
+      "fake": 6.84
+    },
+    "construction": {
+      "pass": 7.88,
+      "constructor": 8.9,
+      "ordinary": 9.96,
+      "no_context": 11.46
+    },
+    "execution": {
+      "order": 14.18,
+      "items": 14.56,
+      "multiply": 15.44,
+      "price": 16.1,
+      "quantity": 16.66,
+      "charge": 17.5,
+      "fake": 18.0,
+      "once": 18.24,
+      "amount": 18.8
+    },
+    "assertions": {
+      "result": 21.6,
+      "amount": 21.98,
+      "count": 23.0,
+      "logic": 24.1,
+      "scope": 24.84,
+      "wiring": 25.24,
+      "proxies": 26.0
+    },
+    "proof": {
+      "tests": 28.18,
+      "pass": 28.56,
+      "supply": 29.74,
+      "double": 29.94,
+      "run": 30.3,
+      "service": 30.64,
+      "verify": 31.62,
+      "behavior": 31.62,
+      "complete": 32.17
+    }
+  },
+  "recap_cues_absolute": {
+    "complete": 32.17,
+    "recap_hold_start": 32.702875,
+    "recap_hold_end": 34.702875
+  },
+  "narration_sha256": "fc395d4689974f07175f7c0529b69a969ec36df8c46090f5a088e501fd33fb9f",
+  "anchor_method": "Observed final ASR word onsets/endings for the constructor-supplied fake, calculation/call/assertions and isolated test scope. Complete=behavior word end+.05s capped before the sample-derived full2sreadinghold. These are explanatory edit anchors, not Java/Spring runtime or benchmark measurements."
+}

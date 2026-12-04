@@ -1,0 +1,186 @@
+synth 0 Test your Spring service without starting Spring. speed 1.02
+single scene batch; phonemes 50
+duration 2.4547083333333335 total 2.5347083333333336 phoneme timings 0
+synth 1 OrderService needs a PaymentGateway. In this unit test, we supply a recording fake. speed 1.02
+single scene batch; phonemes 96
+duration 5.11525 total 7.729958333333333 phoneme timings 0
+synth 2 Pass that fake through the constructor, using ordinary Java. No application context is loaded. speed 1.02
+single scene batch; phonemes 105
+duration 6.243041666666667 total 14.053 phoneme timings 0
+synth 3 Order two items. It multiplies price by quantity, then calls our fake once with twenty-five hundred cents. speed 1.02
+single scene batch; phonemes 121
+duration 6.658375 total 20.791375000000002 phoneme timings 0
+synth 4 Assert the returned result, amount, and call count. That checks logic, not Spring wiring or proxies. speed 1.02
+single scene batch; phonemes 112
+duration 6.317375 total 27.188750000000002 phoneme timings 0
+synth 5 The real JUnit tests pass. Supply the double, run the service, verify its behavior. speed 1.02
+single scene batch; phonemes 97
+duration 5.690708333333333 total 34.87945833333333 phoneme timings 0
+synth 6 Thanks for watching. speed 1.02
+single scene batch; phonemes 21
+duration 1.09075 total 36.22020833333333 phoneme timings 0
+{
+  "sample_rate": 48000,
+  "voice": "am_puck80_fenrir20",
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "delivery_target": "Younger to middle adult male; smooth, connected explanation. No pitch shifting. Perceived age and naturalness require listening acceptance.",
+  "speed": 1.02,
+  "hook_speed": 1.02,
+  "inference_speed_per_scene": {
+    "1": 1.02,
+    "2": 1.02,
+    "3": 1.02,
+    "4": 1.02,
+    "5": 1.02,
+    "6": 1.02,
+    "7": 1.02
+  },
+  "one_inference_batch_per_scene": true,
+  "regenerated_scene_only": 6,
+  "regenerated_scenes": [
+    6
+  ],
+  "reused_scene_segments": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "recap_hold_seconds": 2.0,
+  "recap_hold_start": 32.879458,
+  "recap_hold_end": 34.879458,
+  "thanks_start": 34.879458,
+  "thanks_end": 36.220208,
+  "duration": 36.22020833333333,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.534708
+    },
+    {
+      "scene": 2,
+      "start": 2.534708,
+      "end": 7.729958
+    },
+    {
+      "scene": 3,
+      "start": 7.729958,
+      "end": 14.053
+    },
+    {
+      "scene": 4,
+      "start": 14.053,
+      "end": 20.791375
+    },
+    {
+      "scene": 5,
+      "start": 20.791375,
+      "end": 27.18875
+    },
+    {
+      "scene": 6,
+      "start": 27.18875,
+      "end": 34.879458
+    },
+    {
+      "scene": 7,
+      "start": 34.879458,
+      "end": 36.220208
+    }
+  ],
+  "phrases": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.454708,
+      "text": "Test your Spring service without starting Spring."
+    },
+    {
+      "scene": 2,
+      "start": 2.534708,
+      "end": 7.649958,
+      "text": "OrderService needs a PaymentGateway. In this unit test, we supply a recording fake."
+    },
+    {
+      "scene": 3,
+      "start": 7.729958,
+      "end": 13.973,
+      "text": "Pass that fake through the constructor, using ordinary Java. No application context is loaded."
+    },
+    {
+      "scene": 4,
+      "start": 14.053,
+      "end": 20.711375,
+      "text": "Order two items. It multiplies price by quantity, then calls our fake once with twenty-five hundred cents."
+    },
+    {
+      "scene": 5,
+      "start": 20.791375,
+      "end": 27.10875,
+      "text": "Assert the returned result, amount, and call count. That checks logic, not Spring wiring or proxies."
+    },
+    {
+      "scene": 6,
+      "start": 27.18875,
+      "end": 32.879458,
+      "text": "The real JUnit tests pass. Supply the double, run the service, verify its behavior."
+    },
+    {
+      "scene": 7,
+      "start": 34.879458,
+      "end": 35.970208,
+      "text": "Thanks for watching."
+    }
+  ],
+  "captions": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.454708,
+      "text": "Test your Spring service without starting Spring."
+    },
+    {
+      "scene": 2,
+      "start": 2.534708,
+      "end": 7.649958,
+      "text": "OrderService needs a PaymentGateway. In this unit test, we supply a recording fake."
+    },
+    {
+      "scene": 3,
+      "start": 7.729958,
+      "end": 13.973,
+      "text": "Pass that fake through the constructor, using ordinary Java. No application context is loaded."
+    },
+    {
+      "scene": 4,
+      "start": 14.053,
+      "end": 20.711375,
+      "text": "Order two items. It multiplies price by quantity, then calls our fake once with twenty-five hundred cents."
+    },
+    {
+      "scene": 5,
+      "start": 20.791375,
+      "end": 27.10875,
+      "text": "Assert the returned result, amount, and call count. That checks logic, not Spring wiring or proxies."
+    },
+    {
+      "scene": 6,
+      "start": 27.18875,
+      "end": 32.879458,
+      "text": "The real JUnit tests pass. Supply the double, run the service, verify its behavior."
+    },
+    {
+      "scene": 7,
+      "start": 34.879458,
+      "end": 35.970208,
+      "text": "Thanks for watching."
+    }
+  ],
+  "caption_method": "Scene utterance boundaries are exact synthesis edit points. Shorter display captions will use independent ASR word timing."
+}

@@ -1,0 +1,68 @@
+{
+  "threshold": "-45dB",
+  "minimum_detection_seconds": 0.15,
+  "intervals": [
+    {
+      "start": 2.228792,
+      "end": 2.552125,
+      "duration": 0.3233330000000003
+    },
+    {
+      "start": 4.579896,
+      "end": 4.733729,
+      "duration": 0.15383300000000055
+    },
+    {
+      "start": 7.333312,
+      "end": 7.749583,
+      "duration": 0.41627100000000006
+    },
+    {
+      "start": 11.207583,
+      "end": 11.400542,
+      "duration": 0.1929590000000001
+    },
+    {
+      "start": 13.615625,
+      "end": 14.073521,
+      "duration": 0.45789599999999986
+    },
+    {
+      "start": 20.280375,
+      "end": 20.811208,
+      "duration": 0.5308330000000012
+    },
+    {
+      "start": 23.455687,
+      "end": 23.647292,
+      "duration": 0.19160499999999914
+    },
+    {
+      "start": 26.730667,
+      "end": 27.207812,
+      "duration": 0.47714500000000015
+    },
+    {
+      "start": 29.211292,
+      "end": 29.387333,
+      "duration": 0.17604100000000145
+    },
+    {
+      "start": 32.517146,
+      "end": 34.901542,
+      "duration": 2.3843960000000024
+    },
+    {
+      "start": 35.846854,
+      "end": 36.220208,
+      "duration": 0.3733539999999991
+    }
+  ],
+  "longest_pre_hold_interval": {
+    "start": 20.280375,
+    "end": 20.811208,
+    "duration": 0.5308330000000012
+  },
+  "interpretation": "Signal quietness only, not perceived delay or listening acceptance. Full2srecapreadinghold is intentional.",
+  "pre_hold_method": "Clip any interval crossing the exact intentional hold start to that boundary, retaining the full raw interval list separately."
+}

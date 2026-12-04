@@ -1,0 +1,5 @@
+The unit test supplies the dependency through ordinary Java: new OrderService(fake).
+
+We assert the returned result, one gateway call, and 2,500 cents. The isolated test runtime has no Spring JARs; a separate context test covers the managed example.
+
+Passing isolated tests verifies the exercised logic and interactions. It does not prove Spring wiring or proxy behavior.

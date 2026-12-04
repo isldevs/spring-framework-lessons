@@ -1,0 +1,7 @@
+{
+  "removed": "Temporary task models symlink only",
+  "shared_target_preserved": "/workspace/output/week-01/day-01/source/voice/models",
+  "shared_target_exists": true,
+  "model_binaries_retained_in_task": false,
+  "narration_sha256": "32f7fe3466bd6dfd9a5680b654987ea8fe5d0ceb89e0a66da26fecd87f332b4d"
+}

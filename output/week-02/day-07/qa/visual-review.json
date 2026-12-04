@@ -1,0 +1,53 @@
+{
+  "record_date": "2026-12-04",
+  "reviewer": "Root assistant, actual view_image inspection",
+  "master_sha256": "ea0b08d0e7dd183d111911d258d6d47c6a98d1d43b053bca3241d24b31d3908e",
+  "reviewed_images": [
+    {
+      "path": "qa/final-cover-side-by-side.png",
+      "sha256": "6723494909dd6146cb3fb2ab075ac6db649b247c2125dc0959739b948656a726"
+    },
+    {
+      "path": "qa/final-opening-contact.png",
+      "sha256": "e348bedfe7aadef6c6eea6809c36da289d1d729ec8488e5b8c6356047b5b546f"
+    },
+    {
+      "path": "qa/final-scene-contact.png",
+      "sha256": "5a386e6b012944b6d19949e24e47a58a8eadb135d97e5bdae015e88e2872c0c4"
+    },
+    {
+      "path": "qa/final-transition-contact.png",
+      "sha256": "011f40dbea2f8128cf88b41e3be49ac5f1f4a1b40f3182d979f61e05ab5192bb"
+    },
+    {
+      "path": "qa/final-last-frame.png",
+      "sha256": "8586b3e74666aac14d2e9f70954aeaa41894b1612da72acf9fe72f4355c976dd"
+    },
+    {
+      "path": "qa/final-scene-4.png",
+      "sha256": "4c8c603a8d0ceeee18e9faca73136972304ab282e875f08c9e00083348c1c57b"
+    },
+    {
+      "path": "qa/final-scene-5.png",
+      "sha256": "53a9c75ede7c8d1718da54aba20370086dc8ef6ded9de14cc523b2cc1544698c"
+    },
+    {
+      "path": "qa/browser-mobile-player.png",
+      "sha256": "3f0d1fbd101b5ac9104c9289fadf427984eb50efaf5de2042b9cb5f63ac64d83"
+    },
+    {
+      "path": "qa/cover-feed.png",
+      "sha256": "a62a444fd9daadf7225abfc9ec2a4a6c9644606f944c1d36c880f2a9aef0b133"
+    },
+    {
+      "path": "qa/cover-profile-square.png",
+      "sha256": "34200c96a31e025fc2b9e5ee737c148298df3840e5085738b427b6412c5e924d"
+    },
+    {
+      "path": "qa/cover-profile-portrait.png",
+      "sha256": "7dd88d21452afff190ec6760c82a4f8fbce23ec74a9ba713ca5ef208126f7eea"
+    }
+  ],
+  "observations": "Readable complete white/blue opening, same technical-panel transition, fake reference supplied through constructor, multiplication/charge/receipt recorded, actual assertions and logic-versus-wiring scope, complete recap before Thanks. No clipping or caption/code overlap visible in inspected images.",
+  "scope": "Bounded actual decoded still/frame and browser screenshot review, not every-frame manual playback or auditory/physical-phone acceptance."
+}

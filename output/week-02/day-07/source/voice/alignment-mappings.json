@@ -1,0 +1,49 @@
+[
+  {
+    "tag": "replace",
+    "expected": [
+      "orderservice"
+    ],
+    "observed": [
+      "order",
+      "service"
+    ],
+    "observed_span": [
+      2.64,
+      3.14
+    ],
+    "method": "Retain observed ASR span; no invented division inside names or number."
+  },
+  {
+    "tag": "replace",
+    "expected": [
+      "paymentgateway"
+    ],
+    "observed": [
+      "payment",
+      "gateway"
+    ],
+    "observed_span": [
+      3.66,
+      4.4
+    ],
+    "method": "Retain observed ASR span; no invented division inside names or number."
+  },
+  {
+    "tag": "replace",
+    "expected": [
+      "twenty",
+      "five",
+      "hundred"
+    ],
+    "observed": [
+      "2",
+      "500"
+    ],
+    "observed_span": [
+      18.8,
+      19.48
+    ],
+    "method": "Retain observed ASR span; no invented division inside names or number."
+  }
+]

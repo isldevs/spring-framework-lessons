@@ -1,0 +1,32 @@
+[
+  {
+    "time_seconds": 8.9,
+    "purpose": "Supply recording fake through the ordinary Java constructor",
+    "frequency_hz": 493.883302,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 15.44,
+    "purpose": "OrderService multiplies unit price by quantity",
+    "frequency_hz": 659.255114,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 17.5,
+    "purpose": "The service invokes the recording fake charge method",
+    "frequency_hz": 783.990872,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 23.0,
+    "purpose": "JUnit checks the fake interaction count",
+    "frequency_hz": 659.255114,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 32.33,
+    "purpose": "The complete isolated-test recap is revealed",
+    "frequency_hz": 987.766604,
+    "duration_seconds": 0.22
+  }
+]

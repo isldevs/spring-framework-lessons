@@ -1,0 +1,56 @@
+{
+  "narration_sha256": "fc395d4689974f07175f7c0529b69a969ec36df8c46090f5a088e501fd33fb9f",
+  "anchor_method": "Observed final ASR word onsets; root voice alignment retains raw recognition and sample edits. These are edit cues, not runtime performance measurements.",
+  "events": [
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "construction",
+        "constructor"
+      ],
+      "time_seconds": 8.9,
+      "purpose": "Supply recording fake through the ordinary Java constructor",
+      "frequency_hz": 493.883302
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "execution",
+        "multiply"
+      ],
+      "time_seconds": 15.44,
+      "purpose": "OrderService multiplies unit price by quantity",
+      "frequency_hz": 659.255114
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "execution",
+        "charge"
+      ],
+      "time_seconds": 17.5,
+      "purpose": "The service invokes the recording fake charge method",
+      "frequency_hz": 783.990872
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "assertions",
+        "count"
+      ],
+      "time_seconds": 23.0,
+      "purpose": "JUnit checks the fake interaction count",
+      "frequency_hz": 659.255114
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "proof",
+        "complete"
+      ],
+      "time_seconds": 32.17,
+      "purpose": "The complete isolated-test recap is revealed",
+      "frequency_hz": 987.766604
+    }
+  ]
+}

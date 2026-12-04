@@ -1,0 +1,16 @@
+{
+  "command": [
+    "ffprobe",
+    "-v",
+    "error",
+    "-select_streams",
+    "a:0",
+    "-show_entries",
+    "packet=pts_time,duration_time",
+    "-of",
+    "json",
+    "/workspace/spring-framework-lessons/output/week-02/day-07/video.mp4"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-02/day-07",
+  "exit_code": 0
+}

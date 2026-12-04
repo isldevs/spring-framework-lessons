@@ -1,0 +1,17 @@
+{
+  "command": [
+    "java",
+    "-jar",
+    "lib/ecj-3.40.0.jar",
+    "-17",
+    "-parameters",
+    "-warn:none",
+    "-cp",
+    "build/core:lib/junit-platform-console-standalone-1.12.2.jar",
+    "-d",
+    "build/test-isolated",
+    "src/isolated-test/java/lesson/unittest/OrderServiceUnitTest.java"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-02/day-07/source/java",
+  "exit_code": 0
+}

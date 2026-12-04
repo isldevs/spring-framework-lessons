@@ -1,0 +1,32 @@
+{
+  "status": "PASS publishing consistency and fresh official-policy retrieval",
+  "fields": {
+    "title": {
+      "characters": 44,
+      "phone_text_and_metadata_equal": true
+    },
+    "description": {
+      "characters": 1226,
+      "phone_text_and_metadata_equal": true
+    },
+    "tags": {
+      "characters": 221,
+      "phone_text_and_metadata_equal": true
+    },
+    "pinned-comment": {
+      "characters": 371,
+      "phone_text_and_metadata_equal": true
+    },
+    "facebook-caption": {
+      "characters": 687,
+      "phone_text_and_metadata_equal": true
+    }
+  },
+  "approved_publication_date": "2026-11-29",
+  "proposed_time": "19:00 Asia/Phnom_Penh",
+  "official_policy_sources": 6,
+  "all_http_200": true,
+  "max_excerpt_words": 25,
+  "auditory_acceptance": "UNVERIFIED",
+  "publication": "Not uploaded/scheduled/published."
+}

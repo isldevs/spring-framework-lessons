@@ -1,0 +1,6 @@
+{
+  "matches_prior_retained_lock": true,
+  "added": [],
+  "removed": [],
+  "scope": "Actual cached voice-environment pip freeze captured for this generation; this exact current task freeze is the new lock."
+}

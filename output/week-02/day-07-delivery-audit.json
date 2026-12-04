@@ -1,0 +1,38 @@
+{
+  "master_sha256": "ea0b08d0e7dd183d111911d258d6d47c6a98d1d43b053bca3241d24b31d3908e",
+  "required_nonempty_files": 23,
+  "lesson_manifest_files_verified": 444,
+  "archives": [
+    {
+      "name": "day-07-youtube-shorts-upload.zip",
+      "bytes": 2275897,
+      "sha256": "1a62a894783ceb6746d4f6998bbec027dc13995e864abfefd8e18b2730eddbbb",
+      "crc_members_and_hashes_verified": true
+    },
+    {
+      "name": "day-07-facebook-reels-upload.zip",
+      "bytes": 2274694,
+      "sha256": "6cefd70f94a15916ec227126a7da623f0d97e58f12fa530a7790e37dc1deda54",
+      "crc_members_and_hashes_verified": true
+    },
+    {
+      "name": "day-07-production.zip",
+      "bytes": 44808226,
+      "sha256": "6450b2c65c6167d8ba3092753ef995eb3f562ab9f4e31ea0711457b2c0bae91d",
+      "crc_members_and_hashes_verified": true
+    }
+  ],
+  "excluded": [
+    ".venv",
+    "__pycache__",
+    "models",
+    "node_modules",
+    "venv",
+    "*.pyc",
+    "*.pyo",
+    "symlinks"
+  ],
+  "media": "Actual narrated MP4 and both upload packages generated and verified.",
+  "strict_production_status": "INCOMPLETE: auditory naturalness/terminology acceptance remains unverified.",
+  "publication": "Not uploaded, scheduled or published."
+}

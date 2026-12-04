@@ -1,0 +1,8 @@
+{
+  "runtime_classpath": "build/core:build/test-isolated:lib/junit-platform-console-standalone-1.12.2.jar",
+  "runtime_no_spring_jars": true,
+  "application_context_class_absence_asserted_in_both_unit_methods": true,
+  "standalone_junit_sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+  "standalone_junit_org_springframework_entries": [],
+  "proof_scope": "Read-only artifact/classpath consistency check alongside actual unit test execution; no new performance or proxy test."
+}

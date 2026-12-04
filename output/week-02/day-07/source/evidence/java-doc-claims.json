@@ -1,0 +1,37 @@
+{
+  "claims": [
+    {
+      "claim": "A POJO service can be constructed directly for an isolated JUnit test without starting a Spring container.",
+      "source": "unit-testing",
+      "excerpt": "objects instantiated by using the new operator, without Spring or any other container.",
+      "source_url": "https://docs.spring.io/spring-framework/reference/testing/unit.html",
+      "source_sha256": "2d57f3bd7a8a862f9f7bb04e5c7386ea4896ca5ea810593a790d79072afa3a64",
+      "excerpt_words": 13
+    },
+    {
+      "claim": "A test double can replace an external collaborator for isolated testing.",
+      "source": "unit-testing",
+      "excerpt": "You can use mock objects (in conjunction with other valuable testing techniques) to test your code in isolation.",
+      "source_url": "https://docs.spring.io/spring-framework/reference/testing/unit.html",
+      "source_sha256": "2d57f3bd7a8a862f9f7bb04e5c7386ea4896ca5ea810593a790d79072afa3a64",
+      "excerpt_words": 18
+    },
+    {
+      "claim": "Layering and component boundaries support unit testability.",
+      "source": "unit-testing",
+      "excerpt": "clean layering and componentization of your codebase facilitate easier unit testing.",
+      "source_url": "https://docs.spring.io/spring-framework/reference/testing/unit.html",
+      "source_sha256": "2d57f3bd7a8a862f9f7bb04e5c7386ea4896ca5ea810593a790d79072afa3a64",
+      "excerpt_words": 11
+    },
+    {
+      "claim": "The separate @Bean configuration makes the same plain Java service a Spring-managed bean.",
+      "source": "bean-api",
+      "excerpt": "Indicates that a method produces a bean to be managed by the Spring container.",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/Bean.html",
+      "source_sha256": "005f85b5dffd7c175b515635bbd5bfc2d0d6c71a0a96efa5d82dcc381c0297e9",
+      "excerpt_words": 14
+    }
+  ],
+  "scope_limit": "No dependency-injection benchmark is made. The isolated test runtime has no Spring JARs/ApplicationContext; assertions cover logic and interactions, not container wiring, lifecycle, AOP/proxy behavior or comprehensive application correctness. Separate managed-context test is explicitly separate evidence."
+}

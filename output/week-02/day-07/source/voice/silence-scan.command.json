@@ -1,0 +1,15 @@
+{
+  "command": [
+    "ffmpeg",
+    "-hide_banner",
+    "-i",
+    "output/week-02/day-07/narration.wav",
+    "-af",
+    "silencedetect=noise=-45dB:d=0.15",
+    "-f",
+    "null",
+    "-"
+  ],
+  "cwd": "/workspace/spring-framework-lessons",
+  "exit_code": 0
+}

@@ -1,0 +1,146 @@
+{
+  "tests_found": 3,
+  "tests_succeeded": 3,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "isolated_tests_found": 2,
+  "spring_tests_found": 1,
+  "test_groups": {
+    "isolated": {
+      "tests_found": 2,
+      "tests_succeeded": 2,
+      "tests_failed": 0,
+      "tests_skipped": 0,
+      "reports": [
+        {
+          "file": "build/results-isolated/TEST-junit-jupiter.xml",
+          "name": "JUnit Jupiter",
+          "tests": "2",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0.048",
+          "hostname": "eae3a6e4c0d6",
+          "timestamp": "2026-12-04T03:57:14"
+        },
+        {
+          "file": "build/results-isolated/TEST-junit-platform-suite.xml",
+          "name": "JUnit Platform Suite",
+          "tests": "0",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0.002",
+          "hostname": "eae3a6e4c0d6",
+          "timestamp": "2026-12-04T03:57:13"
+        },
+        {
+          "file": "build/results-isolated/TEST-junit-vintage.xml",
+          "name": "JUnit Vintage",
+          "tests": "0",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0.001",
+          "hostname": "eae3a6e4c0d6",
+          "timestamp": "2026-12-04T03:57:14"
+        }
+      ],
+      "runtime_classpath": "build/core:build/test-isolated:lib/junit-platform-console-standalone-1.12.2.jar",
+      "junit_exit": 0
+    },
+    "spring": {
+      "tests_found": 1,
+      "tests_succeeded": 1,
+      "tests_failed": 0,
+      "tests_skipped": 0,
+      "reports": [
+        {
+          "file": "build/results-spring/TEST-junit-jupiter.xml",
+          "name": "JUnit Jupiter",
+          "tests": "1",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0.289",
+          "hostname": "eae3a6e4c0d6",
+          "timestamp": "2026-12-04T03:57:15"
+        },
+        {
+          "file": "build/results-spring/TEST-junit-platform-suite.xml",
+          "name": "JUnit Platform Suite",
+          "tests": "0",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0.002",
+          "hostname": "eae3a6e4c0d6",
+          "timestamp": "2026-12-04T03:57:14"
+        },
+        {
+          "file": "build/results-spring/TEST-junit-vintage.xml",
+          "name": "JUnit Vintage",
+          "tests": "0",
+          "skipped": "0",
+          "failures": "0",
+          "errors": "0",
+          "time": "0.001",
+          "hostname": "eae3a6e4c0d6",
+          "timestamp": "2026-12-04T03:57:15"
+        }
+      ],
+      "runtime_classpath": "build/core:build/managed:build/test-spring:lib/ecj-3.40.0.jar:lib/junit-platform-console-standalone-1.12.2.jar:lib/micrometer-commons-1.15.4.jar:lib/micrometer-observation-1.15.4.jar:lib/spring-aop-6.2.11.jar:lib/spring-beans-6.2.11.jar:lib/spring-context-6.2.11.jar:lib/spring-core-6.2.11.jar:lib/spring-expression-6.2.11.jar:lib/spring-jcl-6.2.11.jar:lib/spring-test-6.2.11.jar",
+      "junit_exit": 0
+    }
+  },
+  "spring": "6.2.11",
+  "spring_test": "6.2.11",
+  "junit": "5.12.2",
+  "junit_platform": "1.12.2",
+  "micrometer": "1.15.4",
+  "ecj": "3.40.0",
+  "class_target": "Java17",
+  "runtime": "openjdk version \"21.0.13\" 2026-10-20\nOpenJDK Runtime Environment (build 21.0.13+9-1-deb13u2-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13+9-1-deb13u2-Debian, mixed mode, sharing)",
+  "compiler_version": "Eclipse Compiler for Java(TM) v20241112-0530, 3.40.0, Copyright IBM Corp 2000, 2020. All rights reserved.",
+  "compile_exit": 0,
+  "junit_exit": 0,
+  "compile_stderr_empty": true,
+  "isolated_junit_stderr_empty": true,
+  "spring_junit_stderr_empty": true,
+  "source_sha256": {
+    "src/isolated-test/java/lesson/unittest/OrderServiceUnitTest.java": "f1d9a8de43a4accc409fa9a8387d02fec94b135140fcac660fc8eb81064bc41e",
+    "src/main/java/lesson/unittest/OrderService.java": "820f9a311b8d196dc9fc08a90c1950c36323ca280df14ee9d9fbbaec69609a5f",
+    "src/main/java/lesson/unittest/PaymentGateway.java": "e870f31cbaa44b0e39c2b2e8773ee5c2bbd08cb5578c274699aef051f67924aa",
+    "src/spring/java/lesson/unittest/OrderConfig.java": "3d2f270e8d555959f5859ecb41960993d1e777bfdfa06e75e1c7e97c9c31433f",
+    "src/test/java/lesson/unittest/ManagedOrderTest.java": "bbfc9354f36ec24e18b6ea93efe0d0c6e83eb4e7530f480d7526813abf106776"
+  },
+  "proof_lines": [
+    "isolated Spring class absent: true",
+    "isolated result: order:fake-paid:2500",
+    "isolated gateway calls: 1",
+    "isolated charged cents: 2500",
+    "isolated gateway same reference: true",
+    "invalid quantity: IllegalArgumentException",
+    "invalid quantity gateway calls: 0",
+    "managed context started: true",
+    "managed service result: order:demo-paid:2500",
+    "managed gateway same reference: true"
+  ],
+  "isolated_runtime_classpath": "build/core:build/test-isolated:lib/junit-platform-console-standalone-1.12.2.jar",
+  "managed_runtime_classpath": "build/core:build/managed:build/test-spring:lib/ecj-3.40.0.jar:lib/junit-platform-console-standalone-1.12.2.jar:lib/micrometer-commons-1.15.4.jar:lib/micrometer-observation-1.15.4.jar:lib/spring-aop-6.2.11.jar:lib/spring-beans-6.2.11.jar:lib/spring-context-6.2.11.jar:lib/spring-core-6.2.11.jar:lib/spring-expression-6.2.11.jar:lib/spring-jcl-6.2.11.jar:lib/spring-test-6.2.11.jar",
+  "isolated_runtime_no_spring_jars": true,
+  "isolated_spring_class_absent": true,
+  "business_input": {
+    "unit_cents": 1250,
+    "quantity": 2,
+    "total_cents": 2500
+  },
+  "business_result": "order:fake-paid:2500",
+  "relevant_interactions": {
+    "gateway_calls": 1,
+    "last_cents": 2500,
+    "same_constructor_reference": true,
+    "invalid_quantity_calls": 0
+  },
+  "scope": "Two genuine isolated tests run in a separate Java process with only core classes, isolated test and standalone JUnit. ApplicationContext class absence asserted in both tests. One separate Spring context test demonstrates the same plain Java service can be managed; it is not part of the isolated-runtime proof. Isolated tests verify calculation, return value, interactions and invalid-input guard, not Spring wiring/proxies. No real payment, benchmark, comprehensive business coverage or standalone application run claimed."
+}

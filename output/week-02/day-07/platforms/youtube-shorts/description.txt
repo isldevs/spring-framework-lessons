@@ -1,0 +1,14 @@
+Constructor injection lets an isolated unit test supply its own PaymentGateway. Our OrderService calculates the total, calls a recording fake, and returns a result that JUnit can assert.
+
+The example orders two items at 1,250 cents each. Assertions check order:fake-paid:2500, exactly one gateway call, the 2,500-cent amount, and the exact fake reference. A second isolated test rejects quantity zero before calling the gateway.
+
+Both isolated JUnit tests run without Spring JARs on their runtime classpath, and assert that ApplicationContext is unavailable. A separate supplementary context test confirms that the same plain Java service can be Spring-managed; it is not part of the isolated run.
+
+Unit tests verify this calculation and delegation. They do not establish Spring container wiring or proxy behavior. Use appropriate integration tests for those concerns. No performance benchmark or real payment is claimed.
+
+Verified with JUnit 5.12.2; the separate managed example uses Spring Framework 6.2.11. Narration is AI-generated.
+
+Official Spring unit-testing guidance:
+https://docs.spring.io/spring-framework/reference/testing/unit.html
+
+#SpringFramework #UnitTesting #JUnit #DependencyInjection #Java #Shorts #iSLDevs

@@ -1,0 +1,108 @@
+{
+  "duration": 36.22020833333333,
+  "caption_count": 19,
+  "hook": {
+    "scene": 1,
+    "start": 0.0,
+    "end": 2.454708,
+    "text": "Test your Spring service without starting Spring."
+  },
+  "anchors": {
+    "dependency": {
+      "service": 2.64,
+      "gateway": 3.66,
+      "test": 5.3,
+      "fake": 6.84
+    },
+    "construction": {
+      "pass": 7.88,
+      "constructor": 8.9,
+      "ordinary": 9.96,
+      "no_context": 11.46
+    },
+    "execution": {
+      "order": 14.18,
+      "items": 14.56,
+      "multiply": 15.44,
+      "price": 16.1,
+      "quantity": 16.64,
+      "charge": 17.5,
+      "fake": 18.0,
+      "once": 18.24,
+      "amount": 18.8
+    },
+    "assertions": {
+      "result": 21.6,
+      "amount": 21.98,
+      "count": 23.0,
+      "logic": 24.1,
+      "scope": 24.82,
+      "wiring": 25.24,
+      "proxies": 26.0
+    },
+    "proof": {
+      "tests": 28.16,
+      "pass": 28.56,
+      "supply": 29.76,
+      "double": 29.94,
+      "run": 30.42,
+      "service": 30.7,
+      "verify": 31.28,
+      "behavior": 31.88,
+      "complete": 32.33
+    }
+  },
+  "hold": [
+    32.879458,
+    34.879458
+  ],
+  "mappings": [
+    {
+      "tag": "replace",
+      "expected": [
+        "orderservice"
+      ],
+      "observed": [
+        "order",
+        "service"
+      ],
+      "observed_span": [
+        2.64,
+        3.14
+      ],
+      "method": "Retain observed ASR span; no invented division inside names or number."
+    },
+    {
+      "tag": "replace",
+      "expected": [
+        "paymentgateway"
+      ],
+      "observed": [
+        "payment",
+        "gateway"
+      ],
+      "observed_span": [
+        3.66,
+        4.4
+      ],
+      "method": "Retain observed ASR span; no invented division inside names or number."
+    },
+    {
+      "tag": "replace",
+      "expected": [
+        "twenty",
+        "five",
+        "hundred"
+      ],
+      "observed": [
+        "2",
+        "500"
+      ],
+      "observed_span": [
+        18.8,
+        19.48
+      ],
+      "method": "Retain observed ASR span; no invented division inside names or number."
+    }
+  ]
+}

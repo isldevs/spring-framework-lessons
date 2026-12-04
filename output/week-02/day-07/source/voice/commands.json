@@ -1,0 +1,101 @@
+{
+  "record_date": "2026-12-04",
+  "default_cwd": "/workspace/spring-framework-lessons",
+  "commands": [
+    {
+      "command": [
+        "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+        "output/week-02/day-07/source/voice/generate.py",
+        "--speed",
+        "1.02",
+        "--hook-speed",
+        "1.02",
+        "--voice",
+        "am_puck80_fenrir20"
+      ],
+      "exit_code": 0,
+      "output": "trials/initial-83-word-caption/generation.log",
+      "scope": "Fresh initial seven scene utterances; supersededcaptionreadabilitydraft."
+    },
+    {
+      "command": [
+        "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+        "output/week-02/day-07/source/voice/qa.py",
+        "--asr-model",
+        "small.en"
+      ],
+      "exit_code": 0,
+      "output": "trials/initial-83-word-caption/asr-summary.json",
+      "scope": "Initial trial independent full-narration recognition/signalchecks."
+    },
+    {
+      "command": [
+        "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+        "output/week-02/day-07/source/voice/align-scene6.py"
+      ],
+      "exit_code": 0,
+      "output": "trials/initial-83-word-caption/asr-scene6.log",
+      "scope": "Initial exact scene6clip unprompted ASR refinement exposing veryshortSupplycaption."
+    },
+    {
+      "command": [
+        "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+        "output/week-02/day-07/source/voice/generate.py",
+        "--speed",
+        "1.02",
+        "--hook-speed",
+        "1.02",
+        "--voice",
+        "am_puck80_fenrir20",
+        "--regenerate-scene",
+        "6"
+      ],
+      "exit_code": 0,
+      "output": "generation.log",
+      "scope": "Final whole scene6 regen; other fresh source segments preserved."
+    },
+    {
+      "command": [
+        "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+        "output/week-02/day-07/source/voice/qa.py",
+        "--asr-model",
+        "small.en"
+      ],
+      "exit_code": 0,
+      "output": "qa.log",
+      "scope": "Actual final full-narration unprompted recognition and signalchecks."
+    },
+    {
+      "command": [
+        "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+        "output/week-02/day-07/source/voice/align.py"
+      ],
+      "exit_code": 0,
+      "output": "alignment.log",
+      "scope": "Final observed-window caption/animationalignment."
+    },
+    {
+      "command": [
+        "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+        "-m",
+        "pip",
+        "freeze"
+      ],
+      "exit_code": 0,
+      "output": "requirements-current-freeze.txt",
+      "scope": "Actual reused voice environment lock."
+    },
+    {
+      "command": [
+        "sha256sum",
+        "-c",
+        "models.sha256"
+      ],
+      "cwd": "/workspace/spring-framework-lessons/output/week-02/day-07/source/voice",
+      "exit_code": 0,
+      "output": "model-check.log",
+      "scope": "Actual cached ONNX/model-style hash checks."
+    }
+  ],
+  "no_new_environment_or_model_download": "Shared existing environment/models; actual verified files and pins retained."
+}

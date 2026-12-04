@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "input_freeze_hashes_match_after_encode": true,
+  "video_sha256": "bbebdc02897b2f36dd1286e5d0a31f7ca674910895848fc6687e937bf513439d",
+  "bytes": 1120233,
+  "duration": 36.233333,
+  "fps": 60,
+  "frames": 2174,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "color": "bt709 limited range",
+  "audio": "Silent render only; root muxes separately.",
+  "font_assets_sha256": {
+    "Inter-OFL.txt": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+    "Inter-Variable.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+    "DejaVuSansMono.ttf": "54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8",
+    "DejaVu-LICENSE.txt": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "inter-provenance.json": "823762cd1fbd953bdf4dcaf4916ae804b1e878c472b23f58039c9826ce7bbd5b"
+  },
+  "auditory_acceptance": "Not claimed."
+}

@@ -1,0 +1,107 @@
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 691.19it/s]
+{
+  "method": "Independent unprompted small.en ASR on exact saved scene6 audio; raw full-narration ASR and WER remain unchanged.",
+  "scene": 6,
+  "sample_rate": 48000,
+  "clip_samples": 264678,
+  "clip_sha256": "8f87ebfb5aee0f684975e78dd7186fc98999f72921dbb33039448f9639e52407",
+  "narration_sha256": "fc395d4689974f07175f7c0529b69a969ec36df8c46090f5a088e501fd33fb9f",
+  "absolute_offset": 27.18875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.78,
+      "text": " The real JUnit tests pass.",
+      "avg_logprob": -0.23103421278621838,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.9359928965568542
+        },
+        {
+          "word": " real",
+          "start": 0.16,
+          "end": 0.42,
+          "probability": 0.8562455773353577
+        },
+        {
+          "word": " JUnit",
+          "start": 0.42,
+          "end": 0.98,
+          "probability": 0.9255280792713165
+        },
+        {
+          "word": " tests",
+          "start": 0.98,
+          "end": 1.36,
+          "probability": 0.8502312898635864
+        },
+        {
+          "word": " pass.",
+          "start": 1.36,
+          "end": 1.78,
+          "probability": 0.9128072261810303
+        }
+      ]
+    },
+    {
+      "start": 2.54,
+      "end": 4.84,
+      "text": " Supply the double, run the service, verify behavior.",
+      "avg_logprob": -0.23103421278621838,
+      "words": [
+        {
+          "word": " Supply",
+          "start": 2.54,
+          "end": 2.56,
+          "probability": 0.9779422879219055
+        },
+        {
+          "word": " the",
+          "start": 2.56,
+          "end": 2.74,
+          "probability": 0.9957790374755859
+        },
+        {
+          "word": " double,",
+          "start": 2.74,
+          "end": 2.98,
+          "probability": 0.9090867638587952
+        },
+        {
+          "word": " run",
+          "start": 3.1,
+          "end": 3.26,
+          "probability": 0.9669405817985535
+        },
+        {
+          "word": " the",
+          "start": 3.26,
+          "end": 3.42,
+          "probability": 0.9811448454856873
+        },
+        {
+          "word": " service,",
+          "start": 3.42,
+          "end": 3.78,
+          "probability": 0.9905804991722107
+        },
+        {
+          "word": " verify",
+          "start": 4.06,
+          "end": 4.4,
+          "probability": 0.9732071757316589
+        },
+        {
+          "word": " behavior.",
+          "start": 4.4,
+          "end": 4.84,
+          "probability": 0.9048216938972473
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

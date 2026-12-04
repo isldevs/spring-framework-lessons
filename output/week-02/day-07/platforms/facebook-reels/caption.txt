@@ -1,0 +1,9 @@
+Your service can be a plain Java object in its unit test. ☕
+
+Give OrderService a recording PaymentGateway fake through the constructor. Ordering two items at 1,250 cents should produce order:fake-paid:2500 and one charge call for 2,500 cents.
+
+Two actual isolated JUnit tests check the result, interactions and invalid-quantity path without Spring on the runtime classpath. A separate context test demonstrates Spring-managed use.
+
+The boundary matters: these unit tests check logic, not container wiring or proxies. No real payment or performance benchmark is involved. Narration is AI-generated.
+
+#SpringFramework #UnitTesting #JUnit #DependencyInjection #Java #JavaDevelopers #iSLDevs
