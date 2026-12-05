@@ -1,0 +1,22 @@
+{
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-i",
+    "/workspace/spring-framework-lessons/output/week-03/day-01/video.mp4",
+    "-vf",
+    "select=between(n\\,2094\\,2213),scale=110:196",
+    "-fps_mode",
+    "passthrough",
+    "-frames:v",
+    "120",
+    "-f",
+    "rawvideo",
+    "-pix_fmt",
+    "rgb24",
+    "-"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-03/day-01",
+  "exit_code": 0
+}

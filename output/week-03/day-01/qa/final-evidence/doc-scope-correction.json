@@ -1,0 +1,10 @@
+{
+  "master_sha256": "5784e7250d5a0d83e2e7a99e41f1078f5940a7c78b067b86e6be3ddbca34c9c2",
+  "previous_summary_sha256": "168a437d06376eb2e8ecbbbd9a58a53839f5b953e8e64a4a4557f64a57e4ddcd",
+  "current_summary_sha256": "16816c23e1156a431210ec841693413596024469858a9858d8d9082360120b2f",
+  "reason": "Clarify no display mappings are used in this lesson; generic inherited wording was ambiguous. Final narrative script also re-exported from unchanged final timing/script data.",
+  "media_changed": false,
+  "full_media_checks_repeated": false,
+  "raw_asr_or_alignment_changed": false,
+  "verification": "Actual mapping_count0 and mappings[] retained; script phrases/duration/edit windows match current source/timing and WAV hash."
+}

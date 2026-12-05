@@ -1,0 +1,68 @@
+{
+  "record_date": "2026-12-05",
+  "local_head": "5817ec2ec4f0adeb3a15a6fe68b0b658d1bad19a",
+  "searches": [
+    {
+      "command": [
+        "rg",
+        "--files",
+        "--hidden",
+        "--no-ignore",
+        "/workspace",
+        "-g",
+        "78_WEEK_OVERVIEW.md",
+        "-g",
+        "*78*WEEK*",
+        "-g",
+        "*WEEK*OVERVIEW*",
+        "-g",
+        "*curriculum*",
+        "-g",
+        "!**/source/evidence/curriculum-*.json"
+      ],
+      "exit_code": 1,
+      "matching_stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "ls-tree",
+        "-r",
+        "HEAD",
+        "--name-only"
+      ],
+      "exit_code": 0,
+      "matching_stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "log",
+        "--all",
+        "--name-only",
+        "--pretty=format:",
+        "--",
+        "78_WEEK_OVERVIEW.md",
+        "**/78_WEEK_OVERVIEW.md",
+        "*OVERVIEW*",
+        "*curriculum*"
+      ],
+      "exit_code": 0,
+      "matching_stdout": "",
+      "stderr": ""
+    }
+  ],
+  "found": false,
+  "modifications": "None; no original curriculum file found or created.",
+  "locked_prompt": {
+    "topic": "Bean initialization",
+    "theme": "Bean Lifecycle",
+    "publication_date": "2026-11-30",
+    "proposed_publish_time": "19:00 Asia/Phnom_Penh"
+  },
+  "limitation": "Could not compare against an unavailable78_WEEK_OVERVIEW.md; current supplied topic/date/sequence are preserved.",
+  "self_evidence_exclusion": "Only this search's own curriculum-*.json evidence files are excluded; the requested Markdown curriculum is not excluded.",
+  "workspace_scope": "Includes hidden and ignored paths; excludes only this task\u2019s own curriculum-check JSON evidence records."
+}

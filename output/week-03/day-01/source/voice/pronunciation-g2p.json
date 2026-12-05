@@ -1,0 +1,58 @@
+{
+  "word_distinctions": {
+    "Spring": "spɹˈɪŋ",
+    "bean": "bˈiːn",
+    "repository": "ɹᵻpˈɑːzɪtˌɔːɹi",
+    "setter injection": "sˈɛɾɚɹ ɪndʒˈɛkʃən",
+    "initialization": "ɪnˌɪʃəlᵻzˈeɪʃən",
+    "initialized": "ɪnˈɪʃəlˌaɪzd",
+    "constructor injection": "kənstɹˈʌktɚɹ ɪndʒˈɛkʃən",
+    "lazy beans": "lˈeɪzi bˈiːnz",
+    "lifecycle": "lˈaɪfsaɪkəl",
+    "Thanks for watching.": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "text": "Creating a bean is only the beginning.",
+      "phonemes": "kɹiːˈeɪɾɪŋ ɐ bˈiːn ɪz ˈoʊnli ðə bɪɡˈɪnɪŋ.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 2,
+      "text": "This new object exists, but its repository is still missing. In our setter-injection example, Spring supplies it next.",
+      "phonemes": "ðɪs nˈuː ˈɑːbdʒɛkt ɛɡzˈɪsts, bˌʌt ɪts ɹᵻpˈɑːzɪtˌɔːɹi ɪz stˈɪl mˈɪsɪŋ. ɪn ˌaʊɚ sˈɛɾɚɹɪndʒˈɛkʃən ɛɡzˈæmpəl, spɹˈɪŋ səplˈaɪz ɪt nˈɛkst.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 3,
+      "text": "Before initialization, processors inspect it. Then our initialization callback checks its dependencies and sets the initialized flag.",
+      "phonemes": "bᵻfˌɔːɹ ɪnˌɪʃəlᵻzˈeɪʃən, pɹˈɑːsɛsɚz ɪnspˈɛkt ɪt. ðˈɛn ˌaʊɚɹ ɪnˌɪʃəlᵻzˈeɪʃən kˈɔːlbæk tʃˈɛks ɪts dᵻpˈɛndənsiz ænd sˈɛts ðɪ ɪnˈɪʃəlˌaɪzd flˈæɡ.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 4,
+      "text": "After-initialization processors run before the application uses the bean.",
+      "phonemes": "ˈæftɚɹɪnˌɪʃəlᵻzˈeɪʃən pɹˈɑːsɛsɚz ɹˈʌn bᵻfˌɔːɹ ðɪ ˌæplɪkˈeɪʃən jˈuːsᵻz ðə bˈiːn.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 5,
+      "text": "Constructor injection happens during construction. Lazy beans can wait until they're requested.",
+      "phonemes": "kənstɹˈʌktɚɹ ɪndʒˈɛkʃən hˈæpənz dˈʊɹɹɪŋ kənstɹˈʌkʃən. lˈeɪzi bˈiːnz kæn wˈeɪt ʌntˈɪl ðeɪɚ ɹᵻkwˈɛstᵻd.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 6,
+      "text": "Our real context tests confirm the sequence and the ready state. Follow the initialization path.",
+      "phonemes": "ˌaʊɚ ɹˈiːəl kˈɑːntɛkst tˈɛsts kənfˈɜːm ðə sˈiːkwəns ænd ðə ɹˈɛdi stˈeɪt. fˈɑːloʊ ðɪ ɪnˌɪʃəlᵻzˈeɪʃən pˈæθ.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 7,
+      "text": "Thanks for watching.",
+      "phonemes": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ.",
+      "inference_batches": 1
+    }
+  ]
+}

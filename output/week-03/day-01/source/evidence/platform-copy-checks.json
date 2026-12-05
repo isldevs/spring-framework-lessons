@@ -1,0 +1,37 @@
+{
+  "master_sha256": "5784e7250d5a0d83e2e7a99e41f1078f5940a7c78b067b86e6be3ddbca34c9c2",
+  "metadata_sha256": {
+    "youtube-metadata.md": "67ecf1cb3c97ad99556a9b9aa56a187ba748deb517c92d83dd0782e7f8d96bb7",
+    "facebook-metadata.md": "4e0c8c4980d06d3cffc8ed686081c2fe66f6816aefddfe4869489cc03449becf",
+    "source/publishing-fields.json": "f8f8eec6fd638729f372a3fa52fde2006b5c1d1d96112b736591f169390d0e0c",
+    "platform-policy-review.md": "4cdc1cf1b4f59eaaabcd5b5b23c720b2533ab801f7a0bb83bb7dea83bacd8e9b"
+  },
+  "platforms": [
+    {
+      "platform": "youtube-shorts",
+      "manifest_files_verified": 18,
+      "probe_and_full_decode_pass": true,
+      "master_hash_equal": true,
+      "archive": {
+        "name": "day-01-youtube-shorts-upload.zip",
+        "bytes": 2205134,
+        "sha256": "5cf21896b53424934e60fd22a8b71c2a05570d4615f58b41ad9133213b260b1b",
+        "crc_members_and_hashes_verified": true
+      }
+    },
+    {
+      "platform": "facebook-reels",
+      "manifest_files_verified": 15,
+      "probe_and_full_decode_pass": true,
+      "master_hash_equal": true,
+      "archive": {
+        "name": "day-01-facebook-reels-upload.zip",
+        "bytes": 2203852,
+        "sha256": "9884f202ff49b3b3077f734c0e452c3f5b872730d07f2b0c840dca9bf146668c",
+        "crc_members_and_hashes_verified": true
+      }
+    }
+  ],
+  "publication": "No upload, scheduling, or publication.",
+  "auditory_acceptance": "UNVERIFIED"
+}

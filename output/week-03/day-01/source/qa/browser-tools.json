@@ -1,0 +1,16 @@
+{
+  "software": "Playwright1.62.1Apache2.0/Chromium156BSDplusnotices/Node24MIT",
+  "actual_versions": "qa/browser-player-check.json",
+  "license_files": [
+    {
+      "path": "source/qa/licenses/Chromium-copyright.txt",
+      "sha256": "4d3870eb06ebaf12b49dee272ae4eea8e796a5352fb0c9fdaf37c0adcdc13ff2"
+    },
+    {
+      "path": "source/qa/licenses/Playwright-APACHE-2.0.txt",
+      "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+    }
+  ],
+  "purpose": "Localfunctionalplay/seek/downloadQA;notauditoryacceptance",
+  "installation": "Used existing local packages; no paid API. Port8767 was checked free and server closed after QA."
+}

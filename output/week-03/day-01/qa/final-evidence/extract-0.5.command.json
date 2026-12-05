@@ -1,0 +1,19 @@
+{
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-ss",
+    "0.5",
+    "-i",
+    "/workspace/spring-framework-lessons/output/week-03/day-01/video.mp4",
+    "-frames:v",
+    "1",
+    "-update",
+    "1",
+    "-y",
+    "/workspace/spring-framework-lessons/output/week-03/day-01/qa/opening-0.5.png"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-03/day-01",
+  "exit_code": 0
+}

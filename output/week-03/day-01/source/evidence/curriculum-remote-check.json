@@ -1,0 +1,20 @@
+{
+  "record_date": "2026-12-05",
+  "requested_filename": "78_WEEK_OVERVIEW.md",
+  "remote_repository": "isldevs/spring-framework-lessons",
+  "remote_ref": "master",
+  "remote_tree_sha": "5817ec2ec4f0adeb3a15a6fe68b0b658d1bad19a",
+  "remote_tree_entries": 6018,
+  "remote_tree_truncated": false,
+  "remote_curriculum_matches": [],
+  "fetch_file_result": {
+    "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+    "error_code": "NOT_FOUND",
+    "error_data": {
+      "message": "Not Found",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "404"
+    }
+  },
+  "preservation": "No curriculum file was created, edited, renamed or replaced. The explicit locked prompt is the production authority for Bean initialization, 2026-11-30, proposed19:00Asia/Phnom_Penh. Absence is reported as a limitation of curriculum-document verification, not permission to alter the sequence."
+}

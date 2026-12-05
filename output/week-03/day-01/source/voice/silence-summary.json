@@ -1,0 +1,78 @@
+{
+  "narration_sha256": "f988ee2eb478ed78e8eed6186edb9ce9f4ba18186f2900a53750d25612d40f3c",
+  "duration_s": 38.24075,
+  "threshold": "-45dB",
+  "minimum_detection_seconds": 0.15,
+  "intervals": [
+    {
+      "start": 1.780271,
+      "end": 2.088229,
+      "duration": 0.307958
+    },
+    {
+      "start": 5.735396,
+      "end": 6.012771,
+      "duration": 0.277375
+    },
+    {
+      "start": 9.177021,
+      "end": 9.706521,
+      "duration": 0.5295
+    },
+    {
+      "start": 12.395458,
+      "end": 12.698729,
+      "duration": 0.303271
+    },
+    {
+      "start": 17.394417,
+      "end": 18.018375,
+      "duration": 0.623958
+    },
+    {
+      "start": 22.180708,
+      "end": 22.601437,
+      "duration": 0.420729
+    },
+    {
+      "start": 25.426167,
+      "end": 25.73375,
+      "duration": 0.307583
+    },
+    {
+      "start": 28.445875,
+      "end": 28.874021,
+      "duration": 0.428146
+    },
+    {
+      "start": 32.469729,
+      "end": 32.699229,
+      "duration": 0.2295
+    },
+    {
+      "start": 34.544729,
+      "end": 36.922083,
+      "duration": 2.377354
+    },
+    {
+      "start": 37.8575,
+      "end": 38.24075,
+      "duration": 0.38325
+    }
+  ],
+  "longest_pre_hold_interval": {
+    "start": 17.394417,
+    "end": 18.018375,
+    "duration": 0.6239579999999982
+  },
+  "intentional_reading_hold_s": [
+    34.9,
+    36.9
+  ],
+  "interpretation": "Signal quietness only; no perceived delay or listening acceptance claim. The full two-second recap reading hold is intentional.",
+  "pre_hold_method": "Clip any quiet interval crossing the exact reading-hold start to that boundary; raw detected intervals remain intact.",
+  "source_log": "silence-scan.txt",
+  "source_log_sha256": "5a0428fed0b16040c06e4e63061773e47c3765769f42697b0746177e58d33b20",
+  "source_command_record": "silence-scan.command.json",
+  "source_command_record_sha256": "03bb5d3dc63f8029cfb4c045e47746f8ffc49974af44f2655b61ea9ecbf72b2b"
+}

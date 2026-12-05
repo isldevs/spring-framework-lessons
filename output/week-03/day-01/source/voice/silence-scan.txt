@@ -1,0 +1,37 @@
+[aist#0:0/pcm_s24le @ 0x5580cb0a1e40] Guessed Channel Layout: mono
+Input #0, wav, from '/workspace/spring-framework-lessons/output/week-03/day-01/narration.wav':
+  Duration: 00:00:38.24, bitrate: 1152 kb/s
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, mono, s32 (24 bit), 1152 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s24le (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Stream #0:0: Audio: pcm_s16le, 48000 Hz, mono, s16, 768 kb/s
+      Metadata:
+        encoder         : Lavc61.19.101 pcm_s16le
+[silencedetect @ 0x7f9770002000] silence_start: 1.780271
+[silencedetect @ 0x7f9770002000] silence_end: 2.088229 | silence_duration: 0.307958
+[silencedetect @ 0x7f9770002000] silence_start: 5.735396
+[silencedetect @ 0x7f9770002000] silence_end: 6.012771 | silence_duration: 0.277375
+[silencedetect @ 0x7f9770002000] silence_start: 9.177021
+[silencedetect @ 0x7f9770002000] silence_end: 9.706521 | silence_duration: 0.5295
+[silencedetect @ 0x7f9770002000] silence_start: 12.395458
+[silencedetect @ 0x7f9770002000] silence_end: 12.698729 | silence_duration: 0.303271
+[silencedetect @ 0x7f9770002000] silence_start: 17.394417
+[silencedetect @ 0x7f9770002000] silence_end: 18.018375 | silence_duration: 0.623958
+[silencedetect @ 0x7f9770002000] silence_start: 22.180708
+[silencedetect @ 0x7f9770002000] silence_end: 22.601437 | silence_duration: 0.420729
+[silencedetect @ 0x7f9770002000] silence_start: 25.426167
+[silencedetect @ 0x7f9770002000] silence_end: 25.73375 | silence_duration: 0.307583
+[silencedetect @ 0x7f9770002000] silence_start: 28.445875
+[silencedetect @ 0x7f9770002000] silence_end: 28.874021 | silence_duration: 0.428146
+[silencedetect @ 0x7f9770002000] silence_start: 32.469729
+[silencedetect @ 0x7f9770002000] silence_end: 32.699229 | silence_duration: 0.2295
+[silencedetect @ 0x7f9770002000] silence_start: 34.544729
+[silencedetect @ 0x7f9770002000] silence_end: 36.922083 | silence_duration: 2.377354
+[silencedetect @ 0x7f9770002000] silence_start: 37.8575
+[silencedetect @ 0x7f9770002000] silence_end: 38.24075 | silence_duration: 0.38325
+[out#0/null @ 0x5580cb0a2000] video:0KiB audio:3585KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:38.24 bitrate=N/A speed= 608x    

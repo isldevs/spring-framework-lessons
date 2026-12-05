@@ -1,0 +1,5 @@
+The constructor running does not finish this example’s Spring initialization.
+
+Setter injection supplies Repository, then the observed before-init hook runs. InitializingBean.afterPropertiesSet marks the bean initialized before the after-init hook and normal use.
+
+Constructor injection happens during construction. Lazy beans need not be created at refresh. Our observer returns the same object; this example does not claim every post-processor creates a proxy.

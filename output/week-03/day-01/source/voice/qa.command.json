@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "qa.py",
+    "--asr-model",
+    "small.en"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-03/day-01/source/voice",
+  "exit_code": 0
+}

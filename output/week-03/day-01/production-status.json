@@ -1,0 +1,27 @@
+{
+  "topic": "Bean initialization",
+  "theme": "Bean Lifecycle",
+  "approved_publication_date": "2026-11-30",
+  "proposed_publish_time": "19:00 Asia/Phnom_Penh",
+  "overall_status": "MEDIA GENERATED AND VERIFIED; MANUAL VOICE APPROVAL PENDING",
+  "technical_verification": "PASS:3JUnitcontexttests+standaloneLifecycleDemo",
+  "objective_media_qa": "PASS:actualencodedmeasurementsandhash-boundvisualreview",
+  "perceptual_voice_acceptance": "Manual approval required; actual listening unavailable as permitted by section5. No naturalness/pronunciation/perceived-age approval claimed.",
+  "video_sha256": "5784e7250d5a0d83e2e7a99e41f1078f5940a7c78b067b86e6be3ddbca34c9c2",
+  "duration": 38.25,
+  "frames": 2295,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "video_codec": "h264",
+  "pixel_format": "yuv420p",
+  "color": "Rec.709 SDR;bt709 primaries/transfer/matrix,limited range",
+  "audio_codec": "aac",
+  "audio_sample_rate": 48000,
+  "audio_channels": 2,
+  "social_upload_schedule_publish": "NOT PERFORMED",
+  "live_preview_page": "Prepared locally,NOT DEPLOYED",
+  "curriculum_document": "78_WEEK_OVERVIEW.md absent in searched workspace/history/remote; no curriculum document created or modified; supplied locked topic/date preserved."
+}

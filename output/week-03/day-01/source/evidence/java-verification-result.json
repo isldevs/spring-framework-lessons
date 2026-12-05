@@ -1,0 +1,143 @@
+{
+  "tests_found": 3,
+  "tests_succeeded": 3,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "spring": "6.2.11",
+  "spring_test": "6.2.11",
+  "junit": "5.12.2",
+  "junit_platform": "1.12.2",
+  "micrometer": "1.15.4",
+  "ecj": "3.40.0",
+  "class_target": "Java17",
+  "runtime": "openjdk version \"21.0.13\" 2026-10-20\nOpenJDK Runtime Environment (build 21.0.13+9-1-deb13u2-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13+9-1-deb13u2-Debian, mixed mode, sharing)",
+  "compiler_version": "Eclipse Compiler for Java(TM) v20241112-0530, 3.40.0, Copyright IBM Corp 2000, 2020. All rights reserved.",
+  "compile_exit": 0,
+  "junit_exit": 0,
+  "application_exit": 0,
+  "compile_stderr_empty": true,
+  "junit_stderr_empty": true,
+  "application_stderr_empty": true,
+  "runtime_classpath": "build/main:build/test:lib/ecj-3.40.0.jar:lib/junit-platform-console-standalone-1.12.2.jar:lib/micrometer-commons-1.15.4.jar:lib/micrometer-observation-1.15.4.jar:lib/spring-aop-6.2.11.jar:lib/spring-beans-6.2.11.jar:lib/spring-context-6.2.11.jar:lib/spring-core-6.2.11.jar:lib/spring-expression-6.2.11.jar:lib/spring-jcl-6.2.11.jar:lib/spring-test-6.2.11.jar",
+  "reports": [
+    {
+      "file": "build/results/TEST-junit-jupiter.xml",
+      "name": "JUnit Jupiter",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.343",
+      "hostname": "99ffcc6838d7",
+      "timestamp": "2026-12-05T04:30:21"
+    },
+    {
+      "file": "build/results/TEST-junit-platform-suite.xml",
+      "name": "JUnit Platform Suite",
+      "tests": "0",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.002",
+      "hostname": "99ffcc6838d7",
+      "timestamp": "2026-12-05T04:30:20"
+    },
+    {
+      "file": "build/results/TEST-junit-vintage.xml",
+      "name": "JUnit Vintage",
+      "tests": "0",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.001",
+      "hostname": "99ffcc6838d7",
+      "timestamp": "2026-12-05T04:30:21"
+    }
+  ],
+  "source_sha256": {
+    "src/main/java/lesson/initialization/ConstructorConfig.java": "e78d8bbd0da97e93d91036d8faa95c3a409bd54bdf08ff5e327a0618d6415512",
+    "src/main/java/lesson/initialization/ConstructorInjectedBean.java": "1006f108238c9ffb5767d7fc3e5880d2b88717b1a06e2a4bfe4967f54e6f788b",
+    "src/main/java/lesson/initialization/LazyConfig.java": "ddf2970b1b630fb64efeed97036acb56cdca4bb3224cba1df10a7da630766782",
+    "src/main/java/lesson/initialization/LifecycleBean.java": "c02303cf15f67059f896c946b0652bd804a33f9054ab7747d99656bf4d2f4f50",
+    "src/main/java/lesson/initialization/LifecycleConfig.java": "216f32db54a0239fae60ce943f6e5fbfb9e4b73936b0c39b5566ccaf5c1152fe",
+    "src/main/java/lesson/initialization/LifecycleDemo.java": "3ef46fa962cb71e5415b6aa653f92eb3770afc48599c6499cde4c7c34bcb2582",
+    "src/main/java/lesson/initialization/LifecycleObserver.java": "a661a3651ad4e55f71739d486c49172bebfa48b4c93011f6f592a623acb36b87",
+    "src/main/java/lesson/initialization/Repository.java": "0a0def2aebb56fb20f2c8e089d5fc1e60b79f5525d2ad8ff19d1415eb999e08d",
+    "src/main/java/lesson/initialization/Trace.java": "8502ffe3cc795989cacac2173bdbbaf678b5727422a6f8f392491e5637787f8c",
+    "src/test/java/lesson/initialization/LifecycleTest.java": "1f3fb81b8bd19ba308c32e9918f0d143b80843af6e2fb57050ea894c40d7a178"
+  },
+  "proof_lines": [
+    "lifecycle order: instantiated > populated > before-init > initialized > after-init > used",
+    "constructor repository absent: true",
+    "before init repository present: true",
+    "before init initialized: false",
+    "after init initialized: true",
+    "lookup returns original: true",
+    "normal use result: ready:repository",
+    "lazy lifecycle events after refresh: 0",
+    "lazy lifecycle events after lookup: 5",
+    "constructor dependency available inside constructor: true"
+  ],
+  "application_output_lines": [
+    "events before lookup: 5",
+    "lookup returns original: true",
+    "use result: ready:repository",
+    "instantiated | dependency=false | initialized=false",
+    "populated | dependency=true | initialized=false",
+    "before-init | dependency=true | initialized=false",
+    "initialized | dependency=true | initialized=true",
+    "after-init | dependency=true | initialized=true",
+    "used | dependency=true | initialized=true"
+  ],
+  "target_lifecycle_order": [
+    "instantiated",
+    "populated",
+    "before-init",
+    "initialized",
+    "after-init",
+    "used"
+  ],
+  "states": [
+    {
+      "stage": "instantiated",
+      "dependency_present": false,
+      "initialized": false
+    },
+    {
+      "stage": "populated",
+      "dependency_present": true,
+      "initialized": false
+    },
+    {
+      "stage": "before-init",
+      "dependency_present": true,
+      "initialized": false
+    },
+    {
+      "stage": "initialized",
+      "dependency_present": true,
+      "initialized": true
+    },
+    {
+      "stage": "after-init",
+      "dependency_present": true,
+      "initialized": true
+    },
+    {
+      "stage": "used",
+      "dependency_present": true,
+      "initialized": true
+    }
+  ],
+  "verified_semantics": {
+    "setter_dependency_population_after_target_construction": true,
+    "before_hook_before_InitializingBean_callback": true,
+    "after_hook_after_InitializingBean_callback": true,
+    "normal_use_after_initialization": true,
+    "original_target_returned_by_demo_processor": true,
+    "getBean_does_not_repeat_eager_target_initialization": true,
+    "lazy_target_not_created_at_refresh": true,
+    "constructor_injected_dependency_present_inside_constructor": true
+  },
+  "scope": "Instrumented target only; setter injection is the illustrated path. Constructor DI occurs during construction. InitializingBean.afterPropertiesSet is the illustrated callback, not @PostConstruct. The observer returns the same target; not all post-processors wrap it. Default eager singleton and separate lazy lookup are tested; no claim that every bean initializes at refresh. No performance benchmark, complete framework trace or business/payment behavior claim."
+}

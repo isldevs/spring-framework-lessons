@@ -1,0 +1,6 @@
+{
+  "matches_prior_retained_lock": true,
+  "added": [],
+  "removed": [],
+  "scope": "Actual cached voice environment pip freeze captured this run; exact current freeze becomes the reproduction lock."
+}

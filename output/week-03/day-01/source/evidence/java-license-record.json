@@ -1,0 +1,153 @@
+{
+  "checked_utc": "2026-12-05T04:34:00.478031+00:00",
+  "licenses": [
+    {
+      "file": "licenses/GPL-2.txt",
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+      "bytes": 17984
+    },
+    {
+      "file": "licenses/OpenJDK21-ASSEMBLY_EXCEPTION.txt",
+      "sha256": "75292f03bf23d3db7c985aecc191029b93883200721ed23ed34a2e601463df33",
+      "bytes": 1514
+    },
+    {
+      "file": "licenses/OpenJDK21-Debian-copyright.txt",
+      "sha256": "7a1aff82dba5eecc7402e247411010d166486ce0950737b8d53ccbe53d655bab",
+      "bytes": 245947
+    },
+    {
+      "file": "licenses/ecj-EPL-2.0.html",
+      "sha256": "a23d82492ea90ecc90bd003247ac11306da2a24c8a2aecad19776435669a2bc1",
+      "bytes": 33687
+    },
+    {
+      "file": "licenses/junit-platform-console-standalone-1.12.2-LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "bytes": 11357
+    },
+    {
+      "file": "licenses/junit-platform-console-standalone-1.12.2-LICENSE-notice.md",
+      "sha256": "c7d843e0faf8a251278c9220f6b5326a42a01f08b855c1ec871bcef6211a7e2a",
+      "bytes": 316
+    },
+    {
+      "file": "licenses/junit-platform-console-standalone-1.12.2-LICENSE-picocli.md",
+      "sha256": "a54304564eda345ce83d806b6fd5b9b137ed653e50e459ed0f1ac2547537cad0",
+      "bytes": 10482
+    },
+    {
+      "file": "licenses/junit-platform-console-standalone-1.12.2-LICENSE-univocity-parsers.md",
+      "sha256": "d25d17d20162cce14cdbb467a0f6d75a35ba488a4144637b17392eaa8042c122",
+      "bytes": 9303
+    },
+    {
+      "file": "licenses/junit-platform-console-standalone-1.12.2-LICENSE.md",
+      "sha256": "5aa4cd44c111add178d1c2e2fe36d58a484012c80167df925f826cd64d411bf0",
+      "bytes": 14235
+    },
+    {
+      "file": "licenses/micrometer-commons-1.15.4-LICENSE",
+      "sha256": "62fb8a3a9621dc2388174caaabe9c2317b694bb9a1d46c98bcf5655b68f51be3",
+      "bytes": 11359
+    },
+    {
+      "file": "licenses/micrometer-commons-1.15.4-NOTICE",
+      "sha256": "df207ca1a2ea3794caf112d7c1f024c87b4ddfe91d3f243977ad1d3cd085d538",
+      "bytes": 1734
+    },
+    {
+      "file": "licenses/micrometer-observation-1.15.4-LICENSE",
+      "sha256": "62fb8a3a9621dc2388174caaabe9c2317b694bb9a1d46c98bcf5655b68f51be3",
+      "bytes": 11359
+    },
+    {
+      "file": "licenses/micrometer-observation-1.15.4-NOTICE",
+      "sha256": "df207ca1a2ea3794caf112d7c1f024c87b4ddfe91d3f243977ad1d3cd085d538",
+      "bytes": 1734
+    },
+    {
+      "file": "licenses/spring-aop-6.2.11-license.txt",
+      "sha256": "3826b6af06dd7f9a82fa25a4359569a71b444f8489813abbc9803e7eb17fde8b",
+      "bytes": 15694
+    },
+    {
+      "file": "licenses/spring-aop-6.2.11-notice.txt",
+      "sha256": "cc00a811828235903e7549f1d6a87bb2b1b2efaa21022316cb28d9b80f5ff337",
+      "bytes": 477
+    },
+    {
+      "file": "licenses/spring-beans-6.2.11-license.txt",
+      "sha256": "3826b6af06dd7f9a82fa25a4359569a71b444f8489813abbc9803e7eb17fde8b",
+      "bytes": 15694
+    },
+    {
+      "file": "licenses/spring-beans-6.2.11-notice.txt",
+      "sha256": "cc00a811828235903e7549f1d6a87bb2b1b2efaa21022316cb28d9b80f5ff337",
+      "bytes": 477
+    },
+    {
+      "file": "licenses/spring-context-6.2.11-license.txt",
+      "sha256": "3826b6af06dd7f9a82fa25a4359569a71b444f8489813abbc9803e7eb17fde8b",
+      "bytes": 15694
+    },
+    {
+      "file": "licenses/spring-context-6.2.11-notice.txt",
+      "sha256": "cc00a811828235903e7549f1d6a87bb2b1b2efaa21022316cb28d9b80f5ff337",
+      "bytes": 477
+    },
+    {
+      "file": "licenses/spring-core-6.2.11-license.txt",
+      "sha256": "3826b6af06dd7f9a82fa25a4359569a71b444f8489813abbc9803e7eb17fde8b",
+      "bytes": 15694
+    },
+    {
+      "file": "licenses/spring-core-6.2.11-notice.txt",
+      "sha256": "cc00a811828235903e7549f1d6a87bb2b1b2efaa21022316cb28d9b80f5ff337",
+      "bytes": 477
+    },
+    {
+      "file": "licenses/spring-expression-6.2.11-license.txt",
+      "sha256": "3826b6af06dd7f9a82fa25a4359569a71b444f8489813abbc9803e7eb17fde8b",
+      "bytes": 15694
+    },
+    {
+      "file": "licenses/spring-expression-6.2.11-notice.txt",
+      "sha256": "cc00a811828235903e7549f1d6a87bb2b1b2efaa21022316cb28d9b80f5ff337",
+      "bytes": 477
+    },
+    {
+      "file": "licenses/spring-jcl-6.2.11-license.txt",
+      "sha256": "3826b6af06dd7f9a82fa25a4359569a71b444f8489813abbc9803e7eb17fde8b",
+      "bytes": 15694
+    },
+    {
+      "file": "licenses/spring-jcl-6.2.11-notice.txt",
+      "sha256": "cc00a811828235903e7549f1d6a87bb2b1b2efaa21022316cb28d9b80f5ff337",
+      "bytes": 477
+    },
+    {
+      "file": "licenses/spring-test-6.2.11-license.txt",
+      "sha256": "3826b6af06dd7f9a82fa25a4359569a71b444f8489813abbc9803e7eb17fde8b",
+      "bytes": 15694
+    },
+    {
+      "file": "licenses/spring-test-6.2.11-notice.txt",
+      "sha256": "cc00a811828235903e7549f1d6a87bb2b1b2efaa21022316cb28d9b80f5ff337",
+      "bytes": 477
+    }
+  ],
+  "actual_runtime_notice_sources": [
+    {
+      "source_path": "/usr/share/doc/openjdk-21-jre-headless/copyright",
+      "copy": "licenses/OpenJDK21-Debian-copyright.txt",
+      "sha256": "7a1aff82dba5eecc7402e247411010d166486ce0950737b8d53ccbe53d655bab"
+    },
+    {
+      "source_path": "/usr/lib/jvm/java-21-openjdk-amd64/legal/java.base/ASSEMBLY_EXCEPTION",
+      "copy": "licenses/OpenJDK21-ASSEMBLY_EXCEPTION.txt",
+      "sha256": "75292f03bf23d3db7c985aecc191029b93883200721ed23ed34a2e601463df33"
+    }
+  ],
+  "summary": "Spring/MicrometerApache2.0;JUnit/ECJEPL2.0 plus bundled notices;OpenJDKGPLv2withClasspath/Assemblyexceptions. Exact text retained."
+}

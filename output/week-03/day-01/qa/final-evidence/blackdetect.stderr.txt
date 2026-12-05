@@ -1,0 +1,41 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/workspace/spring-framework-lessons/output/week-03/day-01/video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.103
+  Duration: 00:00:38.25, start: 0.000000, bitrate: 433 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920, 227 kb/s, 60 fps, 60 tbr, 15360 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.103
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 1080x1920, q=2-31, 200 kb/s, 60 fps, 60 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 wrapped_avframe
+frame=  181 fps=0.0 q=-0.0 size=N/A time=00:00:03.01 bitrate=N/A speed=6.02x    
+frame=  405 fps=405 q=-0.0 size=N/A time=00:00:06.75 bitrate=N/A speed=6.74x    
+frame=  630 fps=420 q=-0.0 size=N/A time=00:00:10.50 bitrate=N/A speed=6.99x    
+frame=  887 fps=443 q=-0.0 size=N/A time=00:00:14.78 bitrate=N/A speed=7.38x    
+frame= 1123 fps=449 q=-0.0 size=N/A time=00:00:18.71 bitrate=N/A speed=7.48x    
+frame= 1364 fps=454 q=-0.0 size=N/A time=00:00:22.73 bitrate=N/A speed=7.57x    
+frame= 1622 fps=463 q=-0.0 size=N/A time=00:00:27.03 bitrate=N/A speed=7.71x    
+frame= 1868 fps=466 q=-0.0 size=N/A time=00:00:31.13 bitrate=N/A speed=7.77x    
+frame= 2101 fps=466 q=-0.0 size=N/A time=00:00:35.01 bitrate=N/A speed=7.77x    
+[out#0/null @ 0x561c553431c0] video:986KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 2295 fps=469 q=-0.0 Lsize=N/A time=00:00:38.25 bitrate=N/A speed=7.82x    

@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:01,990
+Creating a bean is only the beginning.
+
+2
+00:00:02,070 --> 00:00:03,640
+This new object exists,
+
+3
+00:00:03,640 --> 00:00:06,020
+but its repository is still missing.
+
+4
+00:00:06,020 --> 00:00:07,700
+In our setter-injection example,
+
+5
+00:00:07,700 --> 00:00:09,604
+Spring supplies it next.
+
+6
+00:00:09,684 --> 00:00:12,680
+Before initialization, processors inspect it.
+
+7
+00:00:12,680 --> 00:00:14,200
+Then our initialization callback
+
+8
+00:00:14,200 --> 00:00:15,340
+checks its dependencies
+
+9
+00:00:15,340 --> 00:00:17,920
+and sets the initialized flag.
+
+10
+00:00:18,000 --> 00:00:20,100
+After-initialization processors run
+
+11
+00:00:20,100 --> 00:00:22,504
+before the application uses the bean.
+
+12
+00:00:22,584 --> 00:00:25,880
+Constructor injection happens during construction.
+
+13
+00:00:25,880 --> 00:00:27,120
+Lazy beans can wait
+
+14
+00:00:27,120 --> 00:00:28,778
+until they're requested.
+
+15
+00:00:28,858 --> 00:00:31,340
+Our real context tests confirm the sequence
+
+16
+00:00:31,340 --> 00:00:32,800
+and the ready state.
+
+17
+00:00:32,800 --> 00:00:34,900
+Follow the initialization path.
+
+18
+00:00:36,900 --> 00:00:37,991
+Thanks for watching.
+

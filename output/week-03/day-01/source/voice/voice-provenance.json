@@ -1,0 +1,144 @@
+{
+  "topic": "Bean initialization",
+  "record_date": "2026-12-05",
+  "model": "Kokoro82Mv1.0ONNX",
+  "model_hashes": [
+    {
+      "file": "kokoro-v1.0.onnx",
+      "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5"
+    },
+    {
+      "file": "voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    }
+  ],
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "style_vector_hashes": {
+    "am_puck_sha256": "fcf73c989033e9233e0b98713eca600c8c74dcc1614b37009d5450ff4a2274a0",
+    "am_fenrir_sha256": "c27989f741f7ee34d273a39d8a595cc0837d35f5ced9a29b7cc162614616df43",
+    "blend_style_sha256": "97047472a8b5f59178cef0f8980da547b87222c1375c3ddbca7a31d3d93d8931",
+    "weights": {
+      "am_puck": 0.8,
+      "am_fenrir": 0.2
+    }
+  },
+  "actual_versions": {
+    "kokoro-onnx": "0.6.1",
+    "onnxruntime": "1.31.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "faster-whisper": "1.2.1",
+    "librosa": "1.0.1",
+    "huggingface-hub": "2.4.0"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "inference_speed": 1.02,
+  "utterances": 7,
+  "batches_per_utterance": 1,
+  "regenerated_whole_scenes": [
+    6
+  ],
+  "other_fresh_segments_retained": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "ordinary_joins_s": 0.08,
+  "recap_hold_s": 2.0,
+  "closing_tail_s": 0.25,
+  "sample_rate": 48000,
+  "channels": 1,
+  "subtype": "PCM_24",
+  "duration_s": 38.24075,
+  "script_whitespace_words": 81,
+  "narration_sha256": "f988ee2eb478ed78e8eed6186edb9ce9f4ba18186f2900a53750d25612d40f3c",
+  "asr": "Independent unprompted faster-whisper small.en int8/beam5/noVAD/wordtimestamps",
+  "asr_pin_file": "asr-model.json",
+  "asr_summary": {
+    "model": "faster-whisper small.en int8",
+    "narration_sha256": "f988ee2eb478ed78e8eed6186edb9ce9f4ba18186f2900a53750d25612d40f3c",
+    "reference_words": 83,
+    "asr_words": 83,
+    "edit_distance": 0,
+    "normalized_word_error_rate": 0.0,
+    "transcript": "Creating a bean is only the beginning. This new object exists, but its repository is still missing. In our setter injection example, Spring supplies it next. Before initialization, processors inspect it. Then our initialization callback checks its dependencies and sets the initialized flag. After initialization, processors run before the application uses the bean. Constructor injection happens during construction. Lazy beans can wait until they're requested. Our real context tests confirm the sequence and the ready state. Follow the initialization path. Thanks for watching.",
+    "normalization": "lowercase, strip apostrophes, punctuation to word boundaries; no ASR prompt"
+  },
+  "model_cache": "Existing shared verified model/style/ASR cache used through a temporary task symlink; no duplicate model download. Only the task models symlink is removed after current verification; shared cache and environment preserved.",
+  "license": "Kokoro model/style Apache2.0 per retained card/distribution; kokoro-onnx MIT; Whisper/faster-whisper MIT; actual software versions recorded separately.",
+  "perceptual_review": "Manual listening approval pending. No auditory naturalness, pronunciation, humanlike rhythm or perceived-age acceptance is claimed. Objective verification passes without implying listening approval.",
+  "publication_date": "2026-11-30",
+  "regeneration_reason": "Narrow final takeaway from whole lifecycle to initialization path; excludes destruction/Aware/exhaustivecallback implications. No voice slowdown/word splicing.",
+  "sample_frames": 1835556,
+  "current_environment_verification": {
+    "file": "current-environment-check.json",
+    "sha256": "51cda963ba32a8139162676d14e26395f3d846de9a4c9d5ab26bb41b1f6f6a08",
+    "model_and_style_bank_checks_passed": true,
+    "asr_cached_snapshot_checks_passed": true,
+    "license_file_checks_passed": true,
+    "style_vector_checks_passed": true,
+    "actual_environment_freeze_matches_both_retained_locks": true,
+    "actual_environment_freeze_sha256": "782d15f8a397e3b298c2abde471ff4883d3ee0a00eef223094e0508b67e4ea81"
+  },
+  "current_source_verification": {
+    "file": "current-verification.json",
+    "sha256": "282b920c88964e8b4986374c5965fe38ce9228c1ee2fd20fcf6a4a894135227e",
+    "checks_passed": true,
+    "waveform_asr_summary_and_alignment_share_current_sha256": true,
+    "raw_asr_matches_literal_script_after_documented_normalization": true,
+    "caption_text_and_srt_match_current_timing": true,
+    "waveform_metric_fields_recomputed_and_match": true,
+    "other_six_source_segment_hashes_unchanged": true,
+    "raw_pcm24_decode_and_pitch_recomputation_match_qa_metrics": true
+  },
+  "caption_alignment": {
+    "caption_count": 18,
+    "caption_whitespace_word_range": [
+      3,
+      7
+    ],
+    "minimum_caption_duration_s": 1.0907499999999999,
+    "caption_normalized_text_matches_script": true,
+    "captions_monotonic_and_source_edges_match_segment_frames": true,
+    "srt_matches_timing_after_millisecond_rounding": true,
+    "complete_reveal": 34.47,
+    "reading_hold": [
+      34.9,
+      36.9
+    ]
+  },
+  "raw_asr_timing_notes": {
+    "zero_duration_words": [],
+    "raw_thanks_onset_s": 36.64,
+    "source_thanks_start_s": 36.9,
+    "caption_edge_rule": "Raw recognition remains unchanged; caption outer edges use source segment sample boundaries."
+  },
+  "signal_metrics": {
+    "duration_s": 38.24075,
+    "sample_rate": 48000,
+    "channels": 1,
+    "peak_dbfs": -1.514415166281326,
+    "rms_dbfs": -20.318456199712944,
+    "clipped_samples": 0,
+    "speech_above_minus60db_onset_s": 0.014979166666666667,
+    "speech_above_minus60db_end_s": 37.97539583333333,
+    "endpoint_first_sample": 0.0,
+    "endpoint_last_sample": 0.0
+  },
+  "silence_detection": {
+    "file": "silence-scan.txt",
+    "narration_sha256": "f988ee2eb478ed78e8eed6186edb9ce9f4ba18186f2900a53750d25612d40f3c",
+    "threshold": "-45dB",
+    "minimum_interval_s": 0.15,
+    "longest_prehold_quiet_interval_s": 0.623958,
+    "summary_file": "silence-summary.json",
+    "summary_sha256": "842044f00e12c918dc8819b61205479418776b602c5dd869fe0d81649d560c74"
+  }
+}

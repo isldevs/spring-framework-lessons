@@ -1,0 +1,16 @@
+{
+  "topic": "Bean initialization",
+  "theme": "Bean Lifecycle",
+  "publication_date": "2026-11-30",
+  "proposed_time": "19:00 Asia/Phnom_Penh",
+  "phrases": [
+    "Creating a bean is only the beginning.",
+    "This new object exists, but its repository is still missing. In our setter-injection example, Spring supplies it next.",
+    "Before initialization, processors inspect it. Then our initialization callback checks its dependencies and sets the initialized flag.",
+    "After-initialization processors run before the application uses the bean.",
+    "Constructor injection happens during construction. Lazy beans can wait until they're requested.",
+    "Our real context tests confirm the sequence and the ready state. Follow the initialization path.",
+    "Thanks for watching."
+  ],
+  "status": "Script prepared; lifecycle trace must be verified before success claims are accepted."
+}

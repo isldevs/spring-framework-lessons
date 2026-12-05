@@ -1,0 +1,9 @@
+events before lookup: 5
+lookup returns original: true
+use result: ready:repository
+instantiated | dependency=false | initialized=false
+populated | dependency=true | initialized=false
+before-init | dependency=true | initialized=false
+initialized | dependency=true | initialized=true
+after-init | dependency=true | initialized=true
+used | dependency=true | initialized=true

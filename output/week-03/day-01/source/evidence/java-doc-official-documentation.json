@@ -1,0 +1,62 @@
+[
+  {
+    "name": "beans-overview",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-05T04:31:46.969244+00:00",
+    "html_sha256": "b38100ff6401e4664d693ab37e84f6e3fe893602305e15d70e6c630098e953c8",
+    "text_sha256": "0e764cadc26a613fc30de3a416362061931814bcc75f60fe32ebc5447ce9c877",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "lifecycle",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-05T04:31:47.010666+00:00",
+    "html_sha256": "e008924a9dd2efe037323b9805ba8b1ddda0a1974d8f154fea08ee3292cb8818",
+    "text_sha256": "02b5a4627d949a089f388b5bc25e4c307ef9728e8aedd6f5abbda665a6d13359",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "bpp",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanPostProcessor.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanPostProcessor.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-05T04:31:46.969065+00:00",
+    "html_sha256": "58ba2f692fc86484fd7abebf1bb4317b4df40630e6bce7fa0f39b4da0708d3ca",
+    "text_sha256": "a7a6b6c6219a3ddaeb862fdf176b0dbdcf294fb7df6dd99919c40e307d5a8953",
+    "version_scope": "version-pinned6.2.11API"
+  },
+  {
+    "name": "initializing-bean",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/InitializingBean.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/InitializingBean.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-05T04:31:47.013382+00:00",
+    "html_sha256": "aa13fc5c9007d98f4fd59dff1dd4a41467c6c1f6f3556de9c71b7e6d4d2273d9",
+    "text_sha256": "5eec822a71e4ffe6f32ad0f407335b0099ee2626ab3113a1f6cac0652107ee85",
+    "version_scope": "version-pinned6.2.11API"
+  },
+  {
+    "name": "constructor-di",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-05T04:31:47.011065+00:00",
+    "html_sha256": "8a4bbb608b99d64899aa91fcd84f5e01df909555ab18e2cdbabb720074b7335b",
+    "text_sha256": "6af4a6f02a26535f34a6b34e66ec79ae68e3ad437a7be45a74e2ab780c706d84",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "lazy-api",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/Lazy.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/Lazy.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-05T04:31:46.887110+00:00",
+    "html_sha256": "05155b8b2987a2f00a61fc27e4794de3e0aaf209f6d02e376d903fcdc1a271ac",
+    "text_sha256": "07d4771f8f9e09907eca280ab0d8829b018529e8a705615029167d63dcc4c971",
+    "version_scope": "version-pinned6.2.11API"
+  }
+]

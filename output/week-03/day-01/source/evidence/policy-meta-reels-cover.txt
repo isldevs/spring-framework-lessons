@@ -1,0 +1,8 @@
+Creating Business Reels on Facebook and Instagram Lesson | Meta for Business
+https://business-auth.facebook.com/business/learn/lessons/what-are-fb-ig-reels
+HTTP 200
+ResponseSHA256 6be148f89792136bdd36e7139ef1eaf1dc655000473f15107d92c6ef9a821320
+
+Exact excerpt (<=25words):
+Here you can Preview your reel, Edit cover image, Add a caption , and include Hashtags , a Poll or a Prompt . You can
+

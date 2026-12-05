@@ -1,0 +1,10 @@
+{
+  "model": "faster-whisper small.en int8",
+  "narration_sha256": "094977af17d88ec50140e5eff23b06d4322a749aeb82a6321277e94dbebb4381",
+  "reference_words": 83,
+  "asr_words": 83,
+  "edit_distance": 0,
+  "normalized_word_error_rate": 0.0,
+  "transcript": "Creating a bean is only the beginning. This new object exists, but its repository is still missing. In our setter injection example, Spring supplies it next. Before initialization, processors inspect it. Then our initialization callback checks its dependencies and sets the initialized flag. After initialization, processors run before the application uses the bean. Constructor injection happens during construction. Lazy beans can wait until they're requested. Our real context tests confirm the sequence and the ready state. Follow the whole lifecycle. Thanks for watching.",
+  "normalization": "lowercase, strip apostrophes, punctuation to word boundaries; no ASR prompt"
+}

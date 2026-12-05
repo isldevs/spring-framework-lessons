@@ -1,0 +1,32 @@
+[
+  {
+    "time_seconds": 7.9,
+    "purpose": "Spring supplies the setter repository dependency",
+    "frequency_hz": 349.228231,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 16.78,
+    "purpose": "initialization callback sets the initialized flag",
+    "frequency_hz": 440.0,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 19.68,
+    "purpose": "after-initialization processing runs",
+    "frequency_hz": 523.251131,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 21.1,
+    "purpose": "application normal use follows processing",
+    "frequency_hz": 659.255114,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 34.05,
+    "purpose": "verified lifecycle overview fully revealed",
+    "frequency_hz": 698.456463,
+    "duration_seconds": 0.22
+  }
+]

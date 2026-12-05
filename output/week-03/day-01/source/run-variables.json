@@ -1,0 +1,21 @@
+{
+  "topic": "Bean initialization",
+  "theme": "Bean Lifecycle",
+  "publication_date": "2026-11-30",
+  "proposed_publish_time": "19:00 Asia/Phnom_Penh",
+  "platforms": [
+    "YouTube Shorts",
+    "Facebook Reels"
+  ],
+  "output_directory": "output/week-03/day-01",
+  "hook": "Creating a bean is only the beginning.",
+  "thumbnail_headline": [
+    "How Spring",
+    "Brings Beans",
+    "To Life"
+  ],
+  "highlighted_phrase": "To Life",
+  "public_internal_numbering": false,
+  "social_publication": "Manual approval required; do not upload or schedule.",
+  "curriculum_document": "78_WEEK_OVERVIEW.md absent from searched workspace/history/remote; do not invent or alter it; follow explicit locked prompt."
+}

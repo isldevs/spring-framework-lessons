@@ -1,0 +1,30 @@
+{
+  "changes": [],
+  "raw_asr_score_unchanged": true,
+  "narration_sha256": "094977af17d88ec50140e5eff23b06d4322a749aeb82a6321277e94dbebb4381",
+  "caption_count": 18,
+  "caption_word_range": [
+    3,
+    7
+  ],
+  "display_minimum_caption_duration_seconds": 1.0907499999999999,
+  "raw_zero_duration_words": [
+    {
+      "word": " This",
+      "start": 2.24,
+      "end": 2.24
+    }
+  ],
+  "raw_thanks_word": [
+    {
+      "word": " Thanks",
+      "start": 36.239999999999995,
+      "end": 36.62,
+      "probability": 0.9760252237319946
+    }
+  ],
+  "actual_thanks_segment_start": 36.475083,
+  "sample_edge_clamping": "Caption/anchor outer bounds use exact source segment samples. Raw ASR is unchanged even if an outro onset appears inside the intentional reading hold.",
+  "anchor_semantics": "Observed ASR word onsets/endings for instantiation, shown setter population, before/init/after stages, constructor/lazy qualifications and test proof. These are explanatory edit cues, not Spring runtime/performance measurements.",
+  "perceptual_acceptance": "Manual approval pending; no auditory acceptance performed."
+}

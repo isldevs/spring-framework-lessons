@@ -1,0 +1,10 @@
+{
+  "source_media_checks": "PASS",
+  "duration_display": "38.25 seconds",
+  "master_sha256": "5784e7250d5a0d83e2e7a99e41f1078f5940a7c78b067b86e6be3ddbca34c9c2",
+  "native_controls_playsinline_download": true,
+  "inline_js_syntax_exit": 0,
+  "browser_evidence": "qa/browser-player-check.json",
+  "deployment": "Not deployed; localhost-only QA server closed.",
+  "physical_phone_or_listening_acceptance": "Not performed"
+}

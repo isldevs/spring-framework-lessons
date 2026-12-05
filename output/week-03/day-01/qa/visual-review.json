@@ -1,0 +1,53 @@
+{
+  "record_date": "2026-12-05",
+  "reviewer": "Root assistant: actual view_image inspection",
+  "master_sha256": "5784e7250d5a0d83e2e7a99e41f1078f5940a7c78b067b86e6be3ddbca34c9c2",
+  "reviewed_images": [
+    {
+      "path": "qa/final-cover-side-by-side.png",
+      "sha256": "ac9a3148cfa5d54702ec0b8d6c60e1a1d0034187b7fdfefa7e57f3abda83b46a"
+    },
+    {
+      "path": "qa/final-opening-contact.png",
+      "sha256": "68f7c577ff237390fbefd3a2b0431dc2dd94c5f0c1a33571e0cacf9c2eb9e42d"
+    },
+    {
+      "path": "qa/final-scene-contact.png",
+      "sha256": "459d51d871dfe1ee8bd1cb9af5f2d61c2a360a7416ca8126bf38b4e5dc1c9d06"
+    },
+    {
+      "path": "qa/final-transition-contact.png",
+      "sha256": "3a7c5982523d4d080abf2144198dc0665511264f8fd9f4dbeb54dd07cd70ec36"
+    },
+    {
+      "path": "qa/final-last-frame.png",
+      "sha256": "abdf82a7bdfcf870cf20b0c1617fac246202a7b14d7e608dd938db2be5ec1a27"
+    },
+    {
+      "path": "qa/final-scene-3.png",
+      "sha256": "27000a57525fad2badfd5ccb3b008500fcf258e28b26abacc884e2d00fa7ace7"
+    },
+    {
+      "path": "qa/final-scene-5.png",
+      "sha256": "7a4a29172c782a14eee0baea2be032f1c24570c677d592e6d6b2b8d9537bcb3d"
+    },
+    {
+      "path": "qa/browser-mobile-player.png",
+      "sha256": "d19014f62e1229c6acb7178dd96bc435b2ef437de089912786e1b8cfec1c48c4"
+    },
+    {
+      "path": "qa/cover-feed.png",
+      "sha256": "3415fda15059c544f65aa3386e43efe39624f3bf9d7ce317e7a8637f85149155"
+    },
+    {
+      "path": "qa/cover-profile-square.png",
+      "sha256": "39ef94bcd629a6a326383cfb4e4e24b655a26f8f7c24da436bb66093ad06ceab"
+    },
+    {
+      "path": "qa/cover-profile-portrait.png",
+      "sha256": "8c44d11c72bdb09da9b94d52b6d1662060926f4f1ed653f8d668f6fc4b4f71d8"
+    }
+  ],
+  "observations": "Complete white/blue cover and stable opening headline, purposeful same-object transition, repository reference population, application-owned initialized field change at callback, original reference returned by after-init processor, separate constructor/lazy boundaries, concrete startup-to-lookup recap and Thanks. No visible clipped labels or caption/code overlap in inspected images.",
+  "scope": "Bounded actual encoded still-frame/crop/browser screenshot review. No every-frame human watch, physical-phone test or auditory approval."
+}

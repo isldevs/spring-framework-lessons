@@ -1,0 +1,56 @@
+{
+  "narration_sha256": "f988ee2eb478ed78e8eed6186edb9ce9f4ba18186f2900a53750d25612d40f3c",
+  "timing_semantics": "Observed finalized narration word anchors for editing, not measured Spring runtime or performance.",
+  "events": [
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "population",
+        "supplies"
+      ],
+      "time_seconds": 7.9,
+      "purpose": "Spring supplies the setter repository dependency",
+      "frequency_hz": 349.228231
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "initialization",
+        "flag"
+      ],
+      "time_seconds": 16.78,
+      "purpose": "initialization callback sets the initialized flag",
+      "frequency_hz": 440.0
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "after_processing",
+        "run"
+      ],
+      "time_seconds": 19.68,
+      "purpose": "after-initialization processing runs",
+      "frequency_hz": 523.251131
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "after_processing",
+        "uses"
+      ],
+      "time_seconds": 21.1,
+      "purpose": "application normal use follows processing",
+      "frequency_hz": 659.255114
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "proof",
+        "complete"
+      ],
+      "time_seconds": 34.47,
+      "purpose": "verified lifecycle overview fully revealed",
+      "frequency_hz": 698.456463
+    }
+  ]
+}

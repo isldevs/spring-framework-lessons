@@ -1,0 +1,7 @@
+{
+  "status": "SUPERSEDED PROVISIONAL MIX",
+  "reason": "Whole scene6 wording changed from Follow the whole lifecycle to Follow the initialization path for scope accuracy.",
+  "narration_sha256": "094977af17d88ec50140e5eff23b06d4322a749aeb82a6321277e94dbebb4381",
+  "mix_sha256": "0a31cb165d0796b0ac7ee62a7aa7b290f65fc4b37fc9cec63d273e76190eb2e8",
+  "retained": "Compact metrics, exact cue configuration and normalization commands only; no duplicate WAV."
+}

@@ -1,0 +1,36 @@
+{
+  "version": "6.2.11",
+  "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+  "http_status": 200,
+  "jar_sha256": "f5fcf8046c9f5e0ef7cd183d2ac6b0e5d23cd7f27c174234243c71a5e6399c75",
+  "published_sha1": "ae16c166c03cd2663012a2270c5cd95e01fcd59e",
+  "published_sha1_verified": true,
+  "checked_utc": "2026-12-05T04:31:47.463657+00:00",
+  "license": "Apache2.0; original source headers and Spring notices retained",
+  "sources": [
+    {
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "local_file": "framework-source/AbstractAutowireCapableBeanFactory.java",
+      "sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "bytes": 80847
+    },
+    {
+      "jar_entry": "org/springframework/beans/factory/support/DefaultListableBeanFactory.java",
+      "local_file": "framework-source/DefaultListableBeanFactory.java",
+      "sha256": "478406aa60324c84a7dbd5099e5d518ad2f38f66d029485bf6d858fc56576722",
+      "bytes": 103191
+    },
+    {
+      "jar_entry": "org/springframework/beans/factory/support/ConstructorResolver.java",
+      "local_file": "framework-source/ConstructorResolver.java",
+      "sha256": "e9b216a90b5d702f36ed9b35c7ed4acfbd2340f79d841401755c48ec84d7d8ca",
+      "bytes": 56752
+    },
+    {
+      "jar_entry": "org/springframework/beans/factory/annotation/AutowiredAnnotationBeanPostProcessor.java",
+      "local_file": "framework-source/AutowiredAnnotationBeanPostProcessor.java",
+      "sha256": "ed59d1865a485629b8067a5f80b0822cf127829de4a08c5476eb904188274c25",
+      "bytes": 44485
+    }
+  ]
+}

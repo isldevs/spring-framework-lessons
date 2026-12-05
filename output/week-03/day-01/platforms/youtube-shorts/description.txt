@@ -1,0 +1,19 @@
+Creating an object is only one step in this Spring bean’s setup.
+
+Our AnnotationConfigApplicationContext example records this target sequence:
+instantiated > populated > before-init > initialized > after-init > used
+
+The constructor starts with no setter-supplied Repository and initialized=false. Spring calls setRepository, the before-initialization hook observes the populated dependency, and InitializingBean.afterPropertiesSet completes the example’s setup. The after-initialization hook then runs before the application’s normal use. This observer returns the original bean reference.
+
+Three real JUnit tests verify the lifecycle order, a lazy-bean control and a constructor-injection control. The standalone example also ran and returned ready:repository.
+
+Important boundaries: this is a setter-injected example. Constructor injection is supplied during construction. Not every bean is eagerly created at context refresh, and not every post-processor creates a proxy. The recorded target sequence is a focused demonstration, not every Spring lifecycle callback.
+
+Verified with Spring Framework 6.2.11 and JUnit 5.12.2. Narration is AI-generated.
+
+Official Spring references:
+https://docs.spring.io/spring-framework/reference/core/beans.html
+https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/InitializingBean.html
+https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanPostProcessor.html
+
+#SpringFramework #BeanLifecycle #BeanInitialization #DependencyInjection #Java #Shorts #iSLDevs

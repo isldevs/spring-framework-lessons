@@ -1,0 +1,183 @@
+{
+  "scope": "Read-only verification of final existing source voice; no audio, timing, ASR or caption generation performed. Silence detection reads final WAV and refreshes only its evidence log.",
+  "narration_sha256": "f988ee2eb478ed78e8eed6186edb9ce9f4ba18186f2900a53750d25612d40f3c",
+  "waveform": {
+    "frames": 1835556,
+    "duration_s": 38.24075,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_24"
+  },
+  "script": {
+    "whitespace_words": 81,
+    "normalized_words": 83,
+    "exact_literal_phrases_match_timing": true
+  },
+  "asr": {
+    "raw_transcript_matches_summary": true,
+    "reference_words": 83,
+    "hypothesis_words": 83,
+    "edit_distance": 0,
+    "normalized_wer": 0,
+    "no_display_mappings": true,
+    "zero_duration_words": [],
+    "raw_thanks": [
+      {
+        "word": " Thanks",
+        "start": 36.64,
+        "end": 37.06,
+        "probability": 0.9816790223121643
+      }
+    ],
+    "source_thanks_start": 36.9
+  },
+  "alignment": {
+    "caption_count": 18,
+    "caption_whitespace_word_range": [
+      3,
+      7
+    ],
+    "minimum_caption_duration_s": 1.0907499999999999,
+    "caption_normalized_text_matches_script": true,
+    "captions_monotonic_and_source_edges_match_segment_frames": true,
+    "srt_matches_timing_after_millisecond_rounding": true,
+    "complete_reveal": 34.47,
+    "reading_hold": [
+      34.9,
+      36.9
+    ]
+  },
+  "segments": {
+    "actual_sha256": {
+      "01.wav": "2adb0678e1a70466237ba4c2b0f6fb673ee8e87d86e31fc42a96fe99dd058127",
+      "02.wav": "e575bc8e9a28f2adf65a778c729a6e5c0b2c4aeb42c22aea562d58c527ead471",
+      "03.wav": "c0f811a5d56c106d2513d81cb89206cc112220cd6ac4fdf5398c2c0eb3362876",
+      "04.wav": "8124e96e688796f673c1eefdde4bf57d8b492debd15d26308fc461f00b57c353",
+      "05.wav": "a720b5b5172abcc6b41daeab54f16f90d81575b7eba922edc74fe8d62dc8af1c",
+      "06.wav": "94ed3e3cab2d1e160e83fd4af00a8be1a7f98baf195839eaa655b2bf7dc2ba0b",
+      "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014"
+    },
+    "only_changed_segment_from_retained_initial_run": 6,
+    "unchanged_segments": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+    ]
+  },
+  "recomputed_waveform_metrics": {
+    "duration_s": 38.24075,
+    "sample_rate": 48000,
+    "channels": 1,
+    "peak_dbfs": -1.514415166281326,
+    "rms_dbfs": -20.318456199712944,
+    "clipped_samples": 0,
+    "speech_above_minus60db_onset_s": 0.014979166666666667,
+    "speech_above_minus60db_end_s": 37.97539583333333,
+    "endpoint_first_sample": 0.0,
+    "endpoint_last_sample": 0.0
+  },
+  "silence_detection": {
+    "threshold": "-45dB",
+    "minimum_interval_s": 0.15,
+    "intervals": [
+      {
+        "start": 1.780271,
+        "end": 2.088229,
+        "duration": 0.307958
+      },
+      {
+        "start": 5.735396,
+        "end": 6.012771,
+        "duration": 0.277375
+      },
+      {
+        "start": 9.177021,
+        "end": 9.706521,
+        "duration": 0.5295
+      },
+      {
+        "start": 12.395458,
+        "end": 12.698729,
+        "duration": 0.303271
+      },
+      {
+        "start": 17.394417,
+        "end": 18.018375,
+        "duration": 0.623958
+      },
+      {
+        "start": 22.180708,
+        "end": 22.601437,
+        "duration": 0.420729
+      },
+      {
+        "start": 25.426167,
+        "end": 25.73375,
+        "duration": 0.307583
+      },
+      {
+        "start": 28.445875,
+        "end": 28.874021,
+        "duration": 0.428146
+      },
+      {
+        "start": 32.469729,
+        "end": 32.699229,
+        "duration": 0.2295
+      },
+      {
+        "start": 34.544729,
+        "end": 36.922083,
+        "duration": 2.377354
+      },
+      {
+        "start": 37.8575,
+        "end": 38.24075,
+        "duration": 0.38325
+      }
+    ],
+    "longest_prehold_quiet_interval_s": 0.623958
+  },
+  "evidence_sha256": {
+    "source/script-input.json": "d515c8b244e0c71ff3362f20ba4116cc32d4278663b76ca64aadfb398e0cefe0",
+    "source/timing.json": "03c7e96850715d31a6bb8b3ea845efadd5edbcea2aa721912f5f966d3f07d0ef",
+    "subtitles.srt": "782a090572c0d59f6ea7f6d8e5be7f7a8f93e4459d8e8e46e4e560a997f1a1a0",
+    "source/voice/asr.json": "814121fa9e2db5fb6c0492fc4ddb93243770445216a2b256ca0320d902910338",
+    "source/voice/asr-summary.json": "6cb1e0a0bcbfda5838797c22018d069e2605880cd9946b4608b45c237c2a51e5",
+    "source/voice/qa-metrics.json": "b014ca8128406c49b5a852ec6de234b973394b6ee094600a37447677559b12dc",
+    "source/voice/alignment-provenance.json": "a014d1c9de80d2b41ce5d0e3593734fb87a0457aeb774b0772e86e2d383b6b83",
+    "source/voice/alignment-mappings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "source/voice/regeneration-check.json": "cb0fb0fcc132693200cbab9efd5fce654b48fab8eee1acdb7f1080f58ca786bd",
+    "source/voice/generation.command.json": "e7dddcab4c36e06e687905511657a5bf9ec7e17247de052d558ba034886d7d8b",
+    "source/voice/generation.log": "c73c73b61c6a1a9843ea14d2acd8304a8b58fe4f41a21229f8615bd620a4ad0c",
+    "source/voice/qa.command.json": "633aa9f896a821c94bd25a4ebff03ff51718486b12a684a44b744484e0cfa943",
+    "source/voice/silence-scan.txt": "5a0428fed0b16040c06e4e63061773e47c3765769f42697b0746177e58d33b20",
+    "source/voice/silence-scan.command.json": "03bb5d3dc63f8029cfb4c045e47746f8ffc49974af44f2655b61ea9ecbf72b2b",
+    "source/voice/silence-summary.json": "842044f00e12c918dc8819b61205479418776b602c5dd869fe0d81649d560c74"
+  },
+  "manual_listening": "Pending. This verification makes no auditory quality or perceived-age acceptance claim.",
+  "independent_pcm24_decode_verification": {
+    "method": "Decode each three-byte little-endian sample to signed int24 and divide by 2**23. Independent raw-PCM result matches normalized soundfile float64 decoding.",
+    "sample_count": 1835556,
+    "absolute_threshold": 0.001,
+    "first_sample_above_threshold": 719,
+    "last_sample_above_threshold": 1822819,
+    "onset_s": 0.014979166666666667,
+    "end_s": 37.97539583333333,
+    "all_recomputed_waveform_metrics_match_qa_metrics": true
+  },
+  "recomputed_pitch_metrics": {
+    "method": "Raw PCM24 float64 samples; scipy.signal.resample_poly(y,1,3); librosa.pyin(fmin=60,fmax=400,sr=16000,frame_length=1024,hop_length=160); select f0[voiced & isfinite(f0)].",
+    "all_recorded_pitch_fields_match_exactly": true,
+    "metrics": {
+      "f0_voiced_frames": 2191,
+      "f0_10pct_hz": 89.89842461260089,
+      "f0_50pct_hz": 117.25919621210952,
+      "f0_90pct_hz": 174.6783819410625,
+      "f0_std_semitones": 4.422491362231122
+    }
+  }
+}

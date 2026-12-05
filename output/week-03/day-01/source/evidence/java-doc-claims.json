@@ -1,0 +1,77 @@
+{
+  "claims": [
+    {
+      "claim": "The illustrated initialization callback is invoked after property population.",
+      "source": "initializing-bean",
+      "excerpt": "Invoked by the containing BeanFactory after it has set all bean properties",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/InitializingBean.html",
+      "source_html_sha256": "aa13fc5c9007d98f4fd59dff1dd4a41467c6c1f6f3556de9c71b7e6d4d2273d9",
+      "version_scope": "version-pinned6.2.11API",
+      "excerpt_words": 12
+    },
+    {
+      "claim": "The before-initialization callback runs before InitializingBean/custom init-method callbacks.",
+      "source": "bpp",
+      "excerpt": "before any bean initialization callbacks (like InitializingBean's afterPropertiesSet or a custom init-method).",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanPostProcessor.html",
+      "source_html_sha256": "58ba2f692fc86484fd7abebf1bb4317b4df40630e6bce7fa0f39b4da0708d3ca",
+      "version_scope": "version-pinned6.2.11API",
+      "excerpt_words": 12
+    },
+    {
+      "claim": "The after-initialization callback runs after those initialization callbacks.",
+      "source": "bpp",
+      "excerpt": "after any bean initialization callbacks (like InitializingBean's afterPropertiesSet or a custom init-method).",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanPostProcessor.html",
+      "source_html_sha256": "58ba2f692fc86484fd7abebf1bb4317b4df40630e6bce7fa0f39b4da0708d3ca",
+      "version_scope": "version-pinned6.2.11API",
+      "excerpt_words": 12
+    },
+    {
+      "claim": "The before-initialization processor receives the property-populated target.",
+      "source": "bpp",
+      "excerpt": "The bean will already be populated with property values.",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanPostProcessor.html",
+      "source_html_sha256": "58ba2f692fc86484fd7abebf1bb4317b4df40630e6bce7fa0f39b4da0708d3ca",
+      "version_scope": "version-pinned6.2.11API",
+      "excerpt_words": 9
+    },
+    {
+      "claim": "A post-processor may return the original or a wrapper; wrapping is not universal.",
+      "source": "bpp",
+      "excerpt": "The returned bean instance may be a wrapper around the original. The default implementation returns the given bean as-is.",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanPostProcessor.html",
+      "source_html_sha256": "58ba2f692fc86484fd7abebf1bb4317b4df40630e6bce7fa0f39b4da0708d3ca",
+      "version_scope": "version-pinned6.2.11API",
+      "excerpt_words": 19
+    },
+    {
+      "claim": "Constructor-based DI supplies arguments through constructor invocation, not only later property population.",
+      "source": "constructor-di",
+      "excerpt": "Constructor-based DI is accomplished by the container invoking a constructor with a number of arguments, each representing a dependency.",
+      "source_url": "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html",
+      "source_html_sha256": "8a4bbb608b99d64899aa91fcd84f5e01df909555ab18e2cdbabb720074b7335b",
+      "version_scope": "official current reference; unversioned",
+      "excerpt_words": 19
+    },
+    {
+      "claim": "Setter-based DI is a separate injection mechanism.",
+      "source": "constructor-di",
+      "excerpt": "Setter-based DI is accomplished by the container calling setter methods on your beans",
+      "source_url": "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html",
+      "source_html_sha256": "8a4bbb608b99d64899aa91fcd84f5e01df909555ab18e2cdbabb720074b7335b",
+      "version_scope": "official current reference; unversioned",
+      "excerpt_words": 13
+    },
+    {
+      "claim": "Lazy beans need not initialize at context refresh.",
+      "source": "lazy-api",
+      "excerpt": "not be initialized until referenced by another bean or explicitly retrieved from the enclosing BeanFactory",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/Lazy.html",
+      "source_html_sha256": "05155b8b2987a2f00a61fc27e4794de3e0aaf209f6d02e376d903fcdc1a271ac",
+      "version_scope": "version-pinned6.2.11API",
+      "excerpt_words": 15
+    }
+  ],
+  "scope": "The illustrated callback is InitializingBean.afterPropertiesSet, not @PostConstruct. This target uses setter-injected Repository and constructor-supplied Trace instrumentation. The trace is filtered to the target, not a complete log of all Spring internals."
+}

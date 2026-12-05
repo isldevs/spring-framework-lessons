@@ -1,0 +1,33 @@
+lifecycle order: instantiated > populated > before-init > initialized > after-init > used
+constructor repository absent: true
+before init repository present: true
+before init initialized: false
+after init initialized: true
+lookup returns original: true
+normal use result: ready:repository
+lazy lifecycle events after refresh: 0
+lazy lifecycle events after lookup: 5
+constructor dependency available inside constructor: true
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  └─ LifecycleTest ✔
+│     ├─ recordsSetterPopulationBeforeInitializationAndUse() ✔
+│     ├─ lazyBeanDefersThisLifecycleUntilRequested() ✔
+│     └─ constructorDependencyIsAvailableDuringConstruction() ✔
+└─ JUnit Vintage ✔
+
+Test run finished after 447 ms
+[         4 containers found      ]
+[         0 containers skipped    ]
+[         4 containers started    ]
+[         0 containers aborted    ]
+[         4 containers successful ]
+[         0 containers failed     ]
+[         3 tests found           ]
+[         0 tests skipped         ]
+[         3 tests started         ]
+[         0 tests aborted         ]
+[         3 tests successful      ]
+[         0 tests failed          ]
+

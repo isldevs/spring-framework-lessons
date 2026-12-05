@@ -1,0 +1,90 @@
+{
+  "status": "PASS_OBJECTIVE_CHECKS_MANUAL_LISTENING_PENDING",
+  "narration_sha256": "f988ee2eb478ed78e8eed6186edb9ce9f4ba18186f2900a53750d25612d40f3c",
+  "narration_unchanged": true,
+  "timing_sha256": "03c7e96850715d31a6bb8b3ea845efadd5edbcea2aa721912f5f966d3f07d0ef",
+  "mix_sha256": "0405ea6233da8e85c5534dbf51b0d4f1e0263e99b346a02554c376b3d7fd0522",
+  "pcm_header": {
+    "channels": 2,
+    "sample_width_bytes": 2,
+    "sample_rate": 48000,
+    "sample_count": 1836000,
+    "compression": "NONE"
+  },
+  "duration_seconds": 38.25,
+  "duration_60fps_frames": 2295,
+  "clipped_samples": 0,
+  "peak_absolute_pcm16": 26655,
+  "join_and_phrase_edge_steps": [
+    {
+      "time_seconds": 0.0,
+      "absolute_step_pcm16": 0
+    },
+    {
+      "time_seconds": 1.989625,
+      "absolute_step_pcm16": 1
+    },
+    {
+      "time_seconds": 2.069625,
+      "absolute_step_pcm16": 3
+    },
+    {
+      "time_seconds": 9.604333,
+      "absolute_step_pcm16": 6
+    },
+    {
+      "time_seconds": 9.684333,
+      "absolute_step_pcm16": 1
+    },
+    {
+      "time_seconds": 17.919625,
+      "absolute_step_pcm16": 1
+    },
+    {
+      "time_seconds": 17.999625,
+      "absolute_step_pcm16": 0
+    },
+    {
+      "time_seconds": 22.504375,
+      "absolute_step_pcm16": 2
+    },
+    {
+      "time_seconds": 22.584375,
+      "absolute_step_pcm16": 2
+    },
+    {
+      "time_seconds": 28.777792,
+      "absolute_step_pcm16": 6
+    },
+    {
+      "time_seconds": 28.857792,
+      "absolute_step_pcm16": 0
+    },
+    {
+      "time_seconds": 34.9,
+      "absolute_step_pcm16": 6
+    },
+    {
+      "time_seconds": 36.9,
+      "absolute_step_pcm16": 2
+    },
+    {
+      "time_seconds": 37.99075,
+      "absolute_step_pcm16": 1
+    },
+    {
+      "time_seconds": 38.25,
+      "absolute_step_pcm16": 0
+    }
+  ],
+  "max_edit_edge_step_pcm16": 6,
+  "measurement_references": [
+    "audio-mix-metrics.json",
+    "audio-commands.json",
+    "../audio/loudness-final-measurement.json"
+  ],
+  "software_license_audit": "Recorded Python, NumPy, SciPy and FFmpeg versions match installed software; retained license hashes match actual notices.",
+  "superseded_trial": "../audio/trials/before-initialization-path-wording/status.json",
+  "listening_acceptance": "Pending manual review. Objective checks do not establish naturalness, pronunciation or subjective mix quality.",
+  "encoded_AAC_measurement": "Must be measured on actual final MP4 by mux/verification stage; no encoded AAC claim is inferred from this WAV."
+}

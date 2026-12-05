@@ -1,0 +1,10 @@
+{
+  "record_date": "2026-12-05",
+  "test": "Forward actual final-version hook segment as locally encoded Opus audio through functions.audio",
+  "actual_tool_feedback": "audio content omitted because you do not support audio input",
+  "narration_sha256": "f988ee2eb478ed78e8eed6186edb9ce9f4ba18186f2900a53750d25612d40f3c",
+  "source_segment": "source/voice/segments/01.wav",
+  "segment_sha256": "2adb0678e1a70466237ba4c2b0f6fb673ee8e87d86e31fc42a96fe99dd058127",
+  "result": "Actual listening unavailable; manual voice-quality approval is required under section5 of the current brief. No auditory approval is claimed.",
+  "inference_excluded": "ASR, waveform/pitch metrics, successful rendering and browser playback do not establish naturalness or perceived age."
+}

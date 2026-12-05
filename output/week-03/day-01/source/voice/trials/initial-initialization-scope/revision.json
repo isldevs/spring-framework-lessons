@@ -1,0 +1,14 @@
+{
+  "reason": "Narrow final takeaway from whole lifecycle to initialization path; excludes destruction/Aware/exhaustivecallback implications. No voice slowdown/word splicing.",
+  "superseded_narration_sha256": "094977af17d88ec50140e5eff23b06d4322a749aeb82a6321277e94dbebb4381",
+  "original_segment_sha256": {
+    "01.wav": "2adb0678e1a70466237ba4c2b0f6fb673ee8e87d86e31fc42a96fe99dd058127",
+    "02.wav": "e575bc8e9a28f2adf65a778c729a6e5c0b2c4aeb42c22aea562d58c527ead471",
+    "03.wav": "c0f811a5d56c106d2513d81cb89206cc112220cd6ac4fdf5398c2c0eb3362876",
+    "04.wav": "8124e96e688796f673c1eefdde4bf57d8b492debd15d26308fc461f00b57c353",
+    "05.wav": "a720b5b5172abcc6b41daeab54f16f90d81575b7eba922edc74fe8d62dc8af1c",
+    "06.wav": "e85b065d4c9ab367a3e26dc44d7654b2e7c02f7003b81442a524708afd51c149",
+    "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014"
+  },
+  "superseded_only": true
+}

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "generate.py",
+    "--speed",
+    "1.02",
+    "--hook-speed",
+    "1.02",
+    "--voice",
+    "am_puck80_fenrir20",
+    "--regenerate-scene",
+    "6"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-03/day-01/source/voice",
+  "exit_code": 0
+}

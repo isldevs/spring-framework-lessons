@@ -1,0 +1,676 @@
+{
+  "version": "6.2.11",
+  "license": "Apache2.0, headers and notices retained",
+  "snippets": [
+    {
+      "id": "creation",
+      "source_file": "framework-source/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "line_start": 562,
+      "line_end": 573,
+      "claim": "The target is instantiated through createBeanInstance before the later population/initialization block.",
+      "lines": [
+        {
+          "number": 562,
+          "text": ""
+        },
+        {
+          "number": 563,
+          "text": "\t\t// Instantiate the bean."
+        },
+        {
+          "number": 564,
+          "text": "\t\tBeanWrapper instanceWrapper = null;"
+        },
+        {
+          "number": 565,
+          "text": "\t\tif (mbd.isSingleton()) {"
+        },
+        {
+          "number": 566,
+          "text": "\t\t\tinstanceWrapper = this.factoryBeanInstanceCache.remove(beanName);"
+        },
+        {
+          "number": 567,
+          "text": "\t\t}"
+        },
+        {
+          "number": 568,
+          "text": "\t\tif (instanceWrapper == null) {"
+        },
+        {
+          "number": 569,
+          "text": "\t\t\tinstanceWrapper = createBeanInstance(beanName, mbd, args);"
+        },
+        {
+          "number": 570,
+          "text": "\t\t}"
+        },
+        {
+          "number": 571,
+          "text": "\t\tObject bean = instanceWrapper.getWrappedInstance();"
+        },
+        {
+          "number": 572,
+          "text": "\t\tClass<?> beanType = instanceWrapper.getWrappedClass();"
+        },
+        {
+          "number": 573,
+          "text": "\t\tif (beanType != NullBean.class) {"
+        }
+      ]
+    },
+    {
+      "id": "population-before-initialization",
+      "source_file": "framework-source/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "line_start": 602,
+      "line_end": 608,
+      "claim": "doCreateBean invokes populateBean before initializeBean.",
+      "lines": [
+        {
+          "number": 602,
+          "text": ""
+        },
+        {
+          "number": 603,
+          "text": "\t\t// Initialize the bean instance."
+        },
+        {
+          "number": 604,
+          "text": "\t\tObject exposedObject = bean;"
+        },
+        {
+          "number": 605,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 606,
+          "text": "\t\t\tpopulateBean(beanName, mbd, instanceWrapper);"
+        },
+        {
+          "number": 607,
+          "text": "\t\t\texposedObject = initializeBean(beanName, exposedObject, mbd);"
+        },
+        {
+          "number": 608,
+          "text": "\t\t}"
+        }
+      ]
+    },
+    {
+      "id": "autowired-population-phase",
+      "source_file": "framework-source/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "line_start": 1455,
+      "line_end": 1466,
+      "claim": "populateBean invokes InstantiationAwareBeanPostProcessor.postProcessProperties.",
+      "lines": [
+        {
+          "number": 1455,
+          "text": "\t\t\tif (pvs == null) {"
+        },
+        {
+          "number": 1456,
+          "text": "\t\t\t\tpvs = mbd.getPropertyValues();"
+        },
+        {
+          "number": 1457,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 1458,
+          "text": "\t\t\tfor (InstantiationAwareBeanPostProcessor bp : getBeanPostProcessorCache().instantiationAware) {"
+        },
+        {
+          "number": 1459,
+          "text": "\t\t\t\tPropertyValues pvsToUse = bp.postProcessProperties(pvs, bw.getWrappedInstance(), beanName);"
+        },
+        {
+          "number": 1460,
+          "text": "\t\t\t\tif (pvsToUse == null) {"
+        },
+        {
+          "number": 1461,
+          "text": "\t\t\t\t\treturn;"
+        },
+        {
+          "number": 1462,
+          "text": "\t\t\t\t}"
+        },
+        {
+          "number": 1463,
+          "text": "\t\t\t\tpvs = pvsToUse;"
+        },
+        {
+          "number": 1464,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 1465,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1466,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "autowired-injector",
+      "source_file": "framework-source/AutowiredAnnotationBeanPostProcessor.java",
+      "source_sha256": "ed59d1865a485629b8067a5f80b0822cf127829de4a08c5476eb904188274c25",
+      "version": "6.2.11",
+      "line_start": 505,
+      "line_end": 517,
+      "claim": "AutowiredAnnotationBeanPostProcessor injects annotated fields/methods in its property-processing callback.",
+      "lines": [
+        {
+          "number": 505,
+          "text": "\t@Override"
+        },
+        {
+          "number": 506,
+          "text": "\tpublic PropertyValues postProcessProperties(PropertyValues pvs, Object bean, String beanName) {"
+        },
+        {
+          "number": 507,
+          "text": "\t\tInjectionMetadata metadata = findAutowiringMetadata(beanName, bean.getClass(), pvs);"
+        },
+        {
+          "number": 508,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 509,
+          "text": "\t\t\tmetadata.inject(bean, beanName, pvs);"
+        },
+        {
+          "number": 510,
+          "text": "\t\t}"
+        },
+        {
+          "number": 511,
+          "text": "\t\tcatch (BeanCreationException ex) {"
+        },
+        {
+          "number": 512,
+          "text": "\t\t\tthrow ex;"
+        },
+        {
+          "number": 513,
+          "text": "\t\t}"
+        },
+        {
+          "number": 514,
+          "text": "\t\tcatch (Throwable ex) {"
+        },
+        {
+          "number": 515,
+          "text": "\t\t\tthrow new BeanCreationException(beanName, \"Injection of autowired dependencies failed\", ex);"
+        },
+        {
+          "number": 516,
+          "text": "\t\t}"
+        },
+        {
+          "number": 517,
+          "text": "\t\treturn pvs;"
+        }
+      ]
+    },
+    {
+      "id": "initialization-phases",
+      "source_file": "framework-source/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "line_start": 1812,
+      "line_end": 1833,
+      "claim": "For this target, the before-initialization chain precedes invokeInitMethods and the after-initialization chain follows it. Aware callbacks are also visible but not implemented by this target.",
+      "lines": [
+        {
+          "number": 1812,
+          "text": "\t@SuppressWarnings(\"deprecation\")"
+        },
+        {
+          "number": 1813,
+          "text": "\tprotected Object initializeBean(String beanName, Object bean, @Nullable RootBeanDefinition mbd) {"
+        },
+        {
+          "number": 1814,
+          "text": "\t\tinvokeAwareMethods(beanName, bean);"
+        },
+        {
+          "number": 1815,
+          "text": ""
+        },
+        {
+          "number": 1816,
+          "text": "\t\tObject wrappedBean = bean;"
+        },
+        {
+          "number": 1817,
+          "text": "\t\tif (mbd == null || !mbd.isSynthetic()) {"
+        },
+        {
+          "number": 1818,
+          "text": "\t\t\twrappedBean = applyBeanPostProcessorsBeforeInitialization(wrappedBean, beanName);"
+        },
+        {
+          "number": 1819,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1820,
+          "text": ""
+        },
+        {
+          "number": 1821,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 1822,
+          "text": "\t\t\tinvokeInitMethods(beanName, wrappedBean, mbd);"
+        },
+        {
+          "number": 1823,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1824,
+          "text": "\t\tcatch (Throwable ex) {"
+        },
+        {
+          "number": 1825,
+          "text": "\t\t\tthrow new BeanCreationException("
+        },
+        {
+          "number": 1826,
+          "text": "\t\t\t\t\t(mbd != null ? mbd.getResourceDescription() : null), beanName, ex.getMessage(), ex);"
+        },
+        {
+          "number": 1827,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1828,
+          "text": "\t\tif (mbd == null || !mbd.isSynthetic()) {"
+        },
+        {
+          "number": 1829,
+          "text": "\t\t\twrappedBean = applyBeanPostProcessorsAfterInitialization(wrappedBean, beanName);"
+        },
+        {
+          "number": 1830,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1831,
+          "text": ""
+        },
+        {
+          "number": 1832,
+          "text": "\t\treturn wrappedBean;"
+        },
+        {
+          "number": 1833,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "initializing-bean-callback",
+      "source_file": "framework-source/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "line_start": 1865,
+      "line_end": 1875,
+      "claim": "invokeInitMethods invokes InitializingBean.afterPropertiesSet when applicable.",
+      "lines": [
+        {
+          "number": 1865,
+          "text": "\tprotected void invokeInitMethods(String beanName, Object bean, @Nullable RootBeanDefinition mbd)"
+        },
+        {
+          "number": 1866,
+          "text": "\t\t\tthrows Throwable {"
+        },
+        {
+          "number": 1867,
+          "text": ""
+        },
+        {
+          "number": 1868,
+          "text": "\t\tboolean isInitializingBean = (bean instanceof InitializingBean);"
+        },
+        {
+          "number": 1869,
+          "text": "\t\tif (isInitializingBean && (mbd == null || !mbd.hasAnyExternallyManagedInitMethod(\"afterPropertiesSet\"))) {"
+        },
+        {
+          "number": 1870,
+          "text": "\t\t\tif (logger.isTraceEnabled()) {"
+        },
+        {
+          "number": 1871,
+          "text": "\t\t\t\tlogger.trace(\"Invoking afterPropertiesSet() on bean with name '\" + beanName + \"'\");"
+        },
+        {
+          "number": 1872,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 1873,
+          "text": "\t\t\t((InitializingBean) bean).afterPropertiesSet();"
+        },
+        {
+          "number": 1874,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1875,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "before-chain-result",
+      "source_file": "framework-source/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "line_start": 424,
+      "line_end": 436,
+      "claim": "The before chain feeds each returned nonnull object into the next processor.",
+      "lines": [
+        {
+          "number": 424,
+          "text": "\tpublic Object applyBeanPostProcessorsBeforeInitialization(Object existingBean, String beanName)"
+        },
+        {
+          "number": 425,
+          "text": "\t\t\tthrows BeansException {"
+        },
+        {
+          "number": 426,
+          "text": ""
+        },
+        {
+          "number": 427,
+          "text": "\t\tObject result = existingBean;"
+        },
+        {
+          "number": 428,
+          "text": "\t\tfor (BeanPostProcessor processor : getBeanPostProcessors()) {"
+        },
+        {
+          "number": 429,
+          "text": "\t\t\tObject current = processor.postProcessBeforeInitialization(result, beanName);"
+        },
+        {
+          "number": 430,
+          "text": "\t\t\tif (current == null) {"
+        },
+        {
+          "number": 431,
+          "text": "\t\t\t\treturn result;"
+        },
+        {
+          "number": 432,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 433,
+          "text": "\t\t\tresult = current;"
+        },
+        {
+          "number": 434,
+          "text": "\t\t}"
+        },
+        {
+          "number": 435,
+          "text": "\t\treturn result;"
+        },
+        {
+          "number": 436,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "after-chain-result",
+      "source_file": "framework-source/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "line_start": 440,
+      "line_end": 452,
+      "claim": "The after chain may return the original object or a replacement; this observer returns the original.",
+      "lines": [
+        {
+          "number": 440,
+          "text": "\tpublic Object applyBeanPostProcessorsAfterInitialization(Object existingBean, String beanName)"
+        },
+        {
+          "number": 441,
+          "text": "\t\t\tthrows BeansException {"
+        },
+        {
+          "number": 442,
+          "text": ""
+        },
+        {
+          "number": 443,
+          "text": "\t\tObject result = existingBean;"
+        },
+        {
+          "number": 444,
+          "text": "\t\tfor (BeanPostProcessor processor : getBeanPostProcessors()) {"
+        },
+        {
+          "number": 445,
+          "text": "\t\t\tObject current = processor.postProcessAfterInitialization(result, beanName);"
+        },
+        {
+          "number": 446,
+          "text": "\t\t\tif (current == null) {"
+        },
+        {
+          "number": 447,
+          "text": "\t\t\t\treturn result;"
+        },
+        {
+          "number": 448,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 449,
+          "text": "\t\t\tresult = current;"
+        },
+        {
+          "number": 450,
+          "text": "\t\t}"
+        },
+        {
+          "number": 451,
+          "text": "\t\treturn result;"
+        },
+        {
+          "number": 452,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "lazy-preinstantiation",
+      "source_file": "framework-source/DefaultListableBeanFactory.java",
+      "source_sha256": "478406aa60324c84a7dbd5099e5d518ad2f38f66d029485bf6d858fc56576722",
+      "version": "6.2.11",
+      "line_start": 1185,
+      "line_end": 1193,
+      "claim": "The shown mainline singleton pre-instantiation branch skips lazy-init definitions. The separate runtime test confirms this target defers until lookup.",
+      "lines": [
+        {
+          "number": 1185,
+          "text": "\t\tif (!mbd.isLazyInit()) {"
+        },
+        {
+          "number": 1186,
+          "text": "\t\t\ttry {"
+        },
+        {
+          "number": 1187,
+          "text": "\t\t\t\tinstantiateSingleton(beanName);"
+        },
+        {
+          "number": 1188,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 1189,
+          "text": "\t\t\tcatch (BeanCurrentlyInCreationException ex) {"
+        },
+        {
+          "number": 1190,
+          "text": "\t\t\t\tlogger.info(\"Bean '\" + beanName + \"' marked for pre-instantiation (not lazy-init) \" +"
+        },
+        {
+          "number": 1191,
+          "text": "\t\t\t\t\t\t\"but currently initialized by other thread - skipping it in mainline thread\");"
+        },
+        {
+          "number": 1192,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 1193,
+          "text": "\t\t}"
+        }
+      ]
+    },
+    {
+      "id": "constructor-arguments",
+      "source_file": "framework-source/ConstructorResolver.java",
+      "source_sha256": "e9b216a90b5d702f36ed9b35c7ed4acfbd2340f79d841401755c48ec84d7d8ca",
+      "version": "6.2.11",
+      "line_start": 231,
+      "line_end": 243,
+      "claim": "The constructor-resolution path builds the argument array before instantiation.",
+      "lines": [
+        {
+          "number": 231,
+          "text": "\t\t\t\t\t\tif (resolvedValues.containsNamedArgument()) {"
+        },
+        {
+          "number": 232,
+          "text": "\t\t\t\t\t\t\tparamNames = ConstructorPropertiesChecker.evaluate(candidate, parameterCount);"
+        },
+        {
+          "number": 233,
+          "text": "\t\t\t\t\t\t\tif (paramNames == null) {"
+        },
+        {
+          "number": 234,
+          "text": "\t\t\t\t\t\t\t\tParameterNameDiscoverer pnd = this.beanFactory.getParameterNameDiscoverer();"
+        },
+        {
+          "number": 235,
+          "text": "\t\t\t\t\t\t\t\tif (pnd != null) {"
+        },
+        {
+          "number": 236,
+          "text": "\t\t\t\t\t\t\t\t\tparamNames = pnd.getParameterNames(candidate);"
+        },
+        {
+          "number": 237,
+          "text": "\t\t\t\t\t\t\t\t}"
+        },
+        {
+          "number": 238,
+          "text": "\t\t\t\t\t\t\t}"
+        },
+        {
+          "number": 239,
+          "text": "\t\t\t\t\t\t}"
+        },
+        {
+          "number": 240,
+          "text": "\t\t\t\t\t\targsHolder = createArgumentArray(beanName, mbd, resolvedValues, bw, paramTypes, paramNames,"
+        },
+        {
+          "number": 241,
+          "text": "\t\t\t\t\t\t\t\tgetUserDeclaredConstructor(candidate), autowiring, candidates.length == 1);"
+        },
+        {
+          "number": 242,
+          "text": "\t\t\t\t\t}"
+        },
+        {
+          "number": 243,
+          "text": "\t\t\t\t\tcatch (UnsatisfiedDependencyException ex) {"
+        }
+      ]
+    },
+    {
+      "id": "constructor-instantiation",
+      "source_file": "framework-source/ConstructorResolver.java",
+      "source_sha256": "e9b216a90b5d702f36ed9b35c7ed4acfbd2340f79d841401755c48ec84d7d8ca",
+      "version": "6.2.11",
+      "line_start": 302,
+      "line_end": 313,
+      "claim": "The chosen constructor is invoked with the resolved argument array.",
+      "lines": [
+        {
+          "number": 302,
+          "text": ""
+        },
+        {
+          "number": 303,
+          "text": "\t\t\tif (explicitArgs == null && argsHolderToUse != null) {"
+        },
+        {
+          "number": 304,
+          "text": "\t\t\t\targsHolderToUse.storeCache(mbd, constructorToUse);"
+        },
+        {
+          "number": 305,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 306,
+          "text": "\t\t}"
+        },
+        {
+          "number": 307,
+          "text": ""
+        },
+        {
+          "number": 308,
+          "text": "\t\tAssert.state(argsToUse != null, \"Unresolved constructor arguments\");"
+        },
+        {
+          "number": 309,
+          "text": "\t\tbw.setBeanInstance(instantiate(beanName, mbd, constructorToUse, argsToUse));"
+        },
+        {
+          "number": 310,
+          "text": "\t\treturn bw;"
+        },
+        {
+          "number": 311,
+          "text": "\t}"
+        },
+        {
+          "number": 312,
+          "text": ""
+        },
+        {
+          "number": 313,
+          "text": "\tprivate Object instantiate("
+        }
+      ]
+    }
+  ],
+  "scope": "Relevant branches only; actual tests establish the selected target behavior. No universal complete lifecycle, all-callback ordering, all-scope eagerness, proxy creation or timing benchmark claim."
+}

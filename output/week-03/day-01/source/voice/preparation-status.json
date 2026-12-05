@@ -1,0 +1,17 @@
+{
+  "topic": "Bean initialization",
+  "fresh_generation": "PASS: seven coherent fresh utterances at 1.02 for this lesson; whole utterance 6 regenerated to say Follow the initialization path; other six original source segments retained unchanged; no older-lesson audio",
+  "source_narration_sha256": "f988ee2eb478ed78e8eed6186edb9ce9f4ba18186f2900a53750d25612d40f3c",
+  "asr": "PASS: 83 reference / 83 observed normalized words, zero edits; raw recognition retained",
+  "alignment": "PASS: 18 observed-window captions of 3\u20137 words; no display mappings or uniformly divided estimates; current SRT matches timing",
+  "listening_acceptance": "Manual approval pending; no auditory quality or perceived-age acceptance claimed",
+  "publication_date": "2026-11-30",
+  "duration_s": 38.24075,
+  "reading_hold_s": [
+    34.9,
+    36.9
+  ],
+  "complete_overview_cue_s": 34.47,
+  "objective_source_verification": "PASS: current-verification.json",
+  "environment_model_asr_and_license_verification": "PASS: current-environment-check.json"
+}

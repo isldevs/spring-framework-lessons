@@ -1,0 +1,632 @@
+{
+  "model": "faster-whisper small.en int8",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.64,
+      "text": " Creating a bean is only the beginning.",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " Creating",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.5770487785339355
+        },
+        {
+          "word": " a",
+          "start": 0.3,
+          "end": 0.46,
+          "probability": 0.9962704181671143
+        },
+        {
+          "word": " bean",
+          "start": 0.46,
+          "end": 0.64,
+          "probability": 0.3504105508327484
+        },
+        {
+          "word": " is",
+          "start": 0.64,
+          "end": 0.86,
+          "probability": 0.9933423399925232
+        },
+        {
+          "word": " only",
+          "start": 0.86,
+          "end": 1.12,
+          "probability": 0.9951992630958557
+        },
+        {
+          "word": " the",
+          "start": 1.12,
+          "end": 1.3,
+          "probability": 0.9966573715209961
+        },
+        {
+          "word": " beginning.",
+          "start": 1.3,
+          "end": 1.64,
+          "probability": 0.995732843875885
+        }
+      ]
+    },
+    {
+      "start": 2.2,
+      "end": 3.44,
+      "text": " This new object exists,",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " This",
+          "start": 2.2,
+          "end": 2.24,
+          "probability": 0.9649983644485474
+        },
+        {
+          "word": " new",
+          "start": 2.24,
+          "end": 2.52,
+          "probability": 0.996649444103241
+        },
+        {
+          "word": " object",
+          "start": 2.52,
+          "end": 2.94,
+          "probability": 0.9951475262641907
+        },
+        {
+          "word": " exists,",
+          "start": 2.94,
+          "end": 3.44,
+          "probability": 0.9937693476676941
+        }
+      ]
+    },
+    {
+      "start": 3.64,
+      "end": 5.58,
+      "text": " but its repository is still missing.",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " but",
+          "start": 3.64,
+          "end": 3.7,
+          "probability": 0.9973529577255249
+        },
+        {
+          "word": " its",
+          "start": 3.7,
+          "end": 3.86,
+          "probability": 0.8769971132278442
+        },
+        {
+          "word": " repository",
+          "start": 3.86,
+          "end": 4.44,
+          "probability": 0.9948731064796448
+        },
+        {
+          "word": " is",
+          "start": 4.44,
+          "end": 4.96,
+          "probability": 0.9976450800895691
+        },
+        {
+          "word": " still",
+          "start": 4.96,
+          "end": 5.2,
+          "probability": 0.9981427192687988
+        },
+        {
+          "word": " missing.",
+          "start": 5.2,
+          "end": 5.58,
+          "probability": 0.9984904527664185
+        }
+      ]
+    },
+    {
+      "start": 6.02,
+      "end": 7.42,
+      "text": " In our setter injection example,",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " In",
+          "start": 6.02,
+          "end": 6.1,
+          "probability": 0.9876249432563782
+        },
+        {
+          "word": " our",
+          "start": 6.1,
+          "end": 6.26,
+          "probability": 0.9975550770759583
+        },
+        {
+          "word": " setter",
+          "start": 6.26,
+          "end": 6.52,
+          "probability": 0.7317328751087189
+        },
+        {
+          "word": " injection",
+          "start": 6.52,
+          "end": 6.86,
+          "probability": 0.7948315739631653
+        },
+        {
+          "word": " example,",
+          "start": 6.86,
+          "end": 7.42,
+          "probability": 0.9907017946243286
+        }
+      ]
+    },
+    {
+      "start": 7.7,
+      "end": 9.1,
+      "text": " Spring supplies it next.",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " Spring",
+          "start": 7.7,
+          "end": 7.9,
+          "probability": 0.7437000870704651
+        },
+        {
+          "word": " supplies",
+          "start": 7.9,
+          "end": 8.38,
+          "probability": 0.9746458530426025
+        },
+        {
+          "word": " it",
+          "start": 8.38,
+          "end": 8.68,
+          "probability": 0.9969786405563354
+        },
+        {
+          "word": " next.",
+          "start": 8.68,
+          "end": 9.1,
+          "probability": 0.9935465455055237
+        }
+      ]
+    },
+    {
+      "start": 9.72,
+      "end": 12.46,
+      "text": " Before initialization, processors inspect it.",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " Before",
+          "start": 9.72,
+          "end": 9.94,
+          "probability": 0.959784984588623
+        },
+        {
+          "word": " initialization,",
+          "start": 9.94,
+          "end": 10.58,
+          "probability": 0.9487593173980713
+        },
+        {
+          "word": " processors",
+          "start": 11.14,
+          "end": 11.46,
+          "probability": 0.964342474937439
+        },
+        {
+          "word": " inspect",
+          "start": 11.46,
+          "end": 12.14,
+          "probability": 0.980180025100708
+        },
+        {
+          "word": " it.",
+          "start": 12.14,
+          "end": 12.46,
+          "probability": 0.9976328611373901
+        }
+      ]
+    },
+    {
+      "start": 12.68,
+      "end": 15.34,
+      "text": " Then our initialization callback checks its dependencies",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " Then",
+          "start": 12.68,
+          "end": 12.84,
+          "probability": 0.9929238557815552
+        },
+        {
+          "word": " our",
+          "start": 12.84,
+          "end": 13.02,
+          "probability": 0.8627827167510986
+        },
+        {
+          "word": " initialization",
+          "start": 13.02,
+          "end": 13.54,
+          "probability": 0.989415168762207
+        },
+        {
+          "word": " callback",
+          "start": 13.54,
+          "end": 14.2,
+          "probability": 0.9889219999313354
+        },
+        {
+          "word": " checks",
+          "start": 14.2,
+          "end": 14.58,
+          "probability": 0.9950842261314392
+        },
+        {
+          "word": " its",
+          "start": 14.58,
+          "end": 14.84,
+          "probability": 0.9870771169662476
+        },
+        {
+          "word": " dependencies",
+          "start": 14.84,
+          "end": 15.34,
+          "probability": 0.9954191446304321
+        }
+      ]
+    },
+    {
+      "start": 15.34,
+      "end": 17.26,
+      "text": " and sets the initialized flag.",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " and",
+          "start": 15.34,
+          "end": 15.8,
+          "probability": 0.9627628922462463
+        },
+        {
+          "word": " sets",
+          "start": 15.8,
+          "end": 16.04,
+          "probability": 0.9965742826461792
+        },
+        {
+          "word": " the",
+          "start": 16.04,
+          "end": 16.26,
+          "probability": 0.9979285001754761
+        },
+        {
+          "word": " initialized",
+          "start": 16.26,
+          "end": 16.78,
+          "probability": 0.9823219180107117
+        },
+        {
+          "word": " flag.",
+          "start": 16.78,
+          "end": 17.26,
+          "probability": 0.9972983002662659
+        }
+      ]
+    },
+    {
+      "start": 18.04,
+      "end": 20.1,
+      "text": " After initialization, processors run",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " After",
+          "start": 18.04,
+          "end": 18.26,
+          "probability": 0.9967783093452454
+        },
+        {
+          "word": " initialization,",
+          "start": 18.26,
+          "end": 18.82,
+          "probability": 0.9904548525810242
+        },
+        {
+          "word": " processors",
+          "start": 19.32,
+          "end": 19.68,
+          "probability": 0.9976995587348938
+        },
+        {
+          "word": " run",
+          "start": 19.68,
+          "end": 20.1,
+          "probability": 0.9963154196739197
+        }
+      ]
+    },
+    {
+      "start": 20.1,
+      "end": 22.1,
+      "text": " before the application uses the bean.",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " before",
+          "start": 20.1,
+          "end": 20.44,
+          "probability": 0.9966387748718262
+        },
+        {
+          "word": " the",
+          "start": 20.44,
+          "end": 20.58,
+          "probability": 0.9980031847953796
+        },
+        {
+          "word": " application",
+          "start": 20.58,
+          "end": 21.1,
+          "probability": 0.9988129138946533
+        },
+        {
+          "word": " uses",
+          "start": 21.1,
+          "end": 21.6,
+          "probability": 0.9991362690925598
+        },
+        {
+          "word": " the",
+          "start": 21.6,
+          "end": 21.84,
+          "probability": 0.9992699027061462
+        },
+        {
+          "word": " bean.",
+          "start": 21.84,
+          "end": 22.1,
+          "probability": 0.943739116191864
+        }
+      ]
+    },
+    {
+      "start": 22.86,
+      "end": 25.14,
+      "text": " Constructor injection happens during construction.",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " Constructor",
+          "start": 22.86,
+          "end": 23.2,
+          "probability": 0.9727124571800232
+        },
+        {
+          "word": " injection",
+          "start": 23.2,
+          "end": 23.54,
+          "probability": 0.9868677854537964
+        },
+        {
+          "word": " happens",
+          "start": 23.54,
+          "end": 24.16,
+          "probability": 0.9984492063522339
+        },
+        {
+          "word": " during",
+          "start": 24.16,
+          "end": 24.56,
+          "probability": 0.9986479878425598
+        },
+        {
+          "word": " construction.",
+          "start": 24.56,
+          "end": 25.14,
+          "probability": 0.9984757304191589
+        }
+      ]
+    },
+    {
+      "start": 25.88,
+      "end": 28.26,
+      "text": " Lazy beans can wait until they're requested.",
+      "avg_logprob": -0.09997151471744074,
+      "words": [
+        {
+          "word": " Lazy",
+          "start": 25.88,
+          "end": 26.12,
+          "probability": 0.9861693978309631
+        },
+        {
+          "word": " beans",
+          "start": 26.12,
+          "end": 26.52,
+          "probability": 0.9374602437019348
+        },
+        {
+          "word": " can",
+          "start": 26.52,
+          "end": 26.8,
+          "probability": 0.9975468516349792
+        },
+        {
+          "word": " wait",
+          "start": 26.8,
+          "end": 27.12,
+          "probability": 0.9994968175888062
+        },
+        {
+          "word": " until",
+          "start": 27.12,
+          "end": 27.52,
+          "probability": 0.9973306655883789
+        },
+        {
+          "word": " they're",
+          "start": 27.52,
+          "end": 27.78,
+          "probability": 0.7284851223230362
+        },
+        {
+          "word": " requested.",
+          "start": 27.78,
+          "end": 28.26,
+          "probability": 0.9990807771682739
+        }
+      ]
+    },
+    {
+      "start": 28.860000000000003,
+      "end": 31.34,
+      "text": " Our real context tests confirm the sequence",
+      "avg_logprob": -0.26880543927351636,
+      "words": [
+        {
+          "word": " Our",
+          "start": 28.560000000000002,
+          "end": 28.98,
+          "probability": 0.17015524208545685
+        },
+        {
+          "word": " real",
+          "start": 28.98,
+          "end": 29.26,
+          "probability": 0.9602320194244385
+        },
+        {
+          "word": " context",
+          "start": 29.26,
+          "end": 29.74,
+          "probability": 0.7996509075164795
+        },
+        {
+          "word": " tests",
+          "start": 29.74,
+          "end": 30.28,
+          "probability": 0.9770897626876831
+        },
+        {
+          "word": " confirm",
+          "start": 30.28,
+          "end": 30.72,
+          "probability": 0.9783252477645874
+        },
+        {
+          "word": " the",
+          "start": 30.72,
+          "end": 30.98,
+          "probability": 0.9950842261314392
+        },
+        {
+          "word": " sequence",
+          "start": 30.98,
+          "end": 31.34,
+          "probability": 0.9577391147613525
+        }
+      ]
+    },
+    {
+      "start": 31.34,
+      "end": 32.3,
+      "text": " and the ready state.",
+      "avg_logprob": -0.26880543927351636,
+      "words": [
+        {
+          "word": " and",
+          "start": 31.34,
+          "end": 31.64,
+          "probability": 0.9888534545898438
+        },
+        {
+          "word": " the",
+          "start": 31.64,
+          "end": 31.74,
+          "probability": 0.9843616485595703
+        },
+        {
+          "word": " ready",
+          "start": 31.74,
+          "end": 31.92,
+          "probability": 0.8783812522888184
+        },
+        {
+          "word": " state.",
+          "start": 31.92,
+          "end": 32.3,
+          "probability": 0.9829564094543457
+        }
+      ]
+    },
+    {
+      "start": 32.8,
+      "end": 34.42,
+      "text": " Follow the initialization path.",
+      "avg_logprob": -0.26880543927351636,
+      "words": [
+        {
+          "word": " Follow",
+          "start": 32.8,
+          "end": 32.96,
+          "probability": 0.9766561388969421
+        },
+        {
+          "word": " the",
+          "start": 32.96,
+          "end": 33.24,
+          "probability": 0.9983398914337158
+        },
+        {
+          "word": " initialization",
+          "start": 33.24,
+          "end": 33.72,
+          "probability": 0.9507085084915161
+        },
+        {
+          "word": " path.",
+          "start": 33.72,
+          "end": 34.42,
+          "probability": 0.995971143245697
+        }
+      ]
+    },
+    {
+      "start": 36.86,
+      "end": 37.66,
+      "text": " Thanks for watching.",
+      "avg_logprob": -0.26880543927351636,
+      "words": [
+        {
+          "word": " Thanks",
+          "start": 36.64,
+          "end": 37.06,
+          "probability": 0.9816790223121643
+        },
+        {
+          "word": " for",
+          "start": 37.06,
+          "end": 37.24,
+          "probability": 0.9989468455314636
+        },
+        {
+          "word": " watching.",
+          "start": 37.24,
+          "end": 37.66,
+          "probability": 0.9984726309776306
+        }
+      ]
+    }
+  ]
+}
