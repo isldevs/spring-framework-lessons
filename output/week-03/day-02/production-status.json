@@ -1,0 +1,27 @@
+{
+  "topic": "BeanPostProcessor",
+  "theme": "Bean Lifecycle",
+  "approved_publication_date": "2026-12-01",
+  "proposed_publish_time": "19:00 Asia/Phnom_Penh",
+  "overall_status": "MEDIA GENERATED AND VERIFIED; MANUAL VOICE APPROVAL PENDING",
+  "technical_verification": "PASS:3JUnitcontexttests+standalonePostProcessorDemo",
+  "objective_media_qa": "PASS:actualencodedmeasurementsandhash-boundvisualreview",
+  "perceptual_voice_acceptance": "Manual approval required; actual listening unavailable as expressly permitted by section5. No naturalness/pronunciation/perceived-age approval claimed.",
+  "video_sha256": "a119e905c960e3ad5d0f80a3e599a3f8fe34196b92c5277fa4c205af58948800",
+  "duration": 39.233333,
+  "frames": 2354,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "video_codec": "h264",
+  "pixel_format": "yuv420p",
+  "color": "Rec.709 SDR;bt709 primaries/transfer/matrix,limited range",
+  "audio_codec": "aac",
+  "audio_sample_rate": 48000,
+  "audio_channels": 2,
+  "social_upload_schedule_publish": "NOT PERFORMED",
+  "live_preview_page": "Prepared locally,NOT DEPLOYED",
+  "curriculum_document": "78_WEEK_OVERVIEW.md absent from searched workspace/history/complete remote tree; no curriculum file created or modified. Supplied locked topic/date preserved."
+}

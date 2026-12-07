@@ -1,0 +1,65 @@
+{
+  "narration_sha256": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+  "events": [
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "pipeline",
+        "before"
+      ],
+      "time_seconds": 8.52,
+      "purpose": "Before-initialization callback reaches the target",
+      "frequency_hz": 440
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "pipeline",
+        "initialization"
+      ],
+      "time_seconds": 9.74,
+      "purpose": "Initialization callback completes",
+      "frequency_hz": 523.251
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "pipeline",
+        "wrapper"
+      ],
+      "time_seconds": 14.26,
+      "purpose": "Compatible wrapper returned by after hook",
+      "frequency_hz": 659.255
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "exposed",
+        "delegates"
+      ],
+      "time_seconds": 19.06,
+      "purpose": "Wrapper delegates to same initialized original",
+      "frequency_hz": 587.33
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "proof",
+        "tests"
+      ],
+      "time_seconds": 29.14,
+      "purpose": "Actual JUnit verification revealed",
+      "frequency_hz": 698.456
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "proof",
+        "complete"
+      ],
+      "time_seconds": 35.29,
+      "purpose": "Completed initialization-to-caller overview",
+      "frequency_hz": 783.991
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "reviewer": "visual-production agent using actual view_image outputs",
+  "scope": "Source-rendered images only, not encoded playback or auditory review. These crops simulate likely feed/profile proportions, not a platform guarantee.",
+  "images": [
+    {
+      "file": "qa/cover-feed.png",
+      "sha256": "3b1b747e10b4688107b325f0a564fa73b349084337704c05623026bb2176857f"
+    },
+    {
+      "file": "qa/cover-profile-square.png",
+      "sha256": "91e7f5b85de65de40936111baa767a6c52fec56bb4edd21150f980c1f5b9e673"
+    },
+    {
+      "file": "qa/cover-profile-portrait.png",
+      "sha256": "7203d1661ac7897b28d7b9a296797949c87bc0db2f4b3e9497d094099a60836a"
+    },
+    {
+      "file": "qa/mobile-preview.png",
+      "sha256": "1a7338b409d343f1fa16eaee28b10cd49e597aec4c2a8d3fd0d2d58e0f655c57"
+    },
+    {
+      "file": "qa/source-opening-contact.png",
+      "sha256": "38fb17041affaf64ea7ea5699cea67dc66b550cbbb8fad383931682b24ab14ec"
+    }
+  ],
+  "observations": [
+    "All three headline lines and only the blue Transforms highlight are readable in the 200px feed preview.",
+    "Square and portrait simulations preserve the complete headline, instance/wrapper diagram and separate hook caption.",
+    "Scene contact sheet shows target initialization state, compatible wrapper containing same target, exposed-interface call and concrete six-step recap without caption overlap.",
+    "Opening contact shows stable complete headline0\u20131s and sequential nonoverlapping headline transition while the original object panel moves into place1\u20132s."
+  ],
+  "passed": true,
+  "limitations": [
+    "Actual naturalness/listening acceptance is pending and cannot be inferred from these images.",
+    "Actual encoded first-frame, continuity and media checks are delegated to the final MP4 QA."
+  ]
+}

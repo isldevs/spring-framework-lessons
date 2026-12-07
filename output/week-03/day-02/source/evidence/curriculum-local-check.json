@@ -1,0 +1,80 @@
+{
+  "record_date": "2026-12-07",
+  "local_head": "5b2283b61584270edec76e4f59cc91d927e98576",
+  "searches": [
+    {
+      "command": [
+        "rg",
+        "--files",
+        "--hidden",
+        "--no-ignore",
+        "/workspace",
+        "-g",
+        "78_WEEK_OVERVIEW.md",
+        "-g",
+        "*78*WEEK*",
+        "-g",
+        "*WEEK*OVERVIEW*",
+        "-g",
+        "*curriculum*",
+        "-g",
+        "!**/source/evidence/curriculum-*.json"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "broad_candidates": [],
+      "requested_file_matches": []
+    },
+    {
+      "command": [
+        "git",
+        "ls-tree",
+        "-r",
+        "HEAD",
+        "--name-only"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "broad_candidates": [
+        "output/week-03/day-01/source/evidence/curriculum-local-check.json",
+        "output/week-03/day-01/source/evidence/curriculum-remote-check.json",
+        "output/week-03/day-01/source/evidence/java-doc-beans-overview.html",
+        "output/week-03/day-01/source/evidence/java-doc-beans-overview.txt"
+      ],
+      "requested_file_matches": []
+    },
+    {
+      "command": [
+        "git",
+        "log",
+        "--all",
+        "--name-only",
+        "--pretty=format:",
+        "--",
+        "78_WEEK_OVERVIEW.md",
+        "**/78_WEEK_OVERVIEW.md",
+        "*OVERVIEW*",
+        "*curriculum*"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "broad_candidates": [
+        "output/week-03/day-01/source/evidence/curriculum-local-check.json",
+        "output/week-03/day-01/source/evidence/curriculum-remote-check.json"
+      ],
+      "requested_file_matches": []
+    }
+  ],
+  "found": false,
+  "modifications": "None; no original curriculum file found or created.",
+  "locked_prompt": {
+    "topic": "BeanPostProcessor",
+    "theme": "Bean Lifecycle",
+    "publication_date": "2026-12-01",
+    "proposed_publish_time": "19:00 Asia/Phnom_Penh"
+  },
+  "limitation": "Could not compare against an unavailable 78_WEEK_OVERVIEW.md; current supplied topic/date/sequence are preserved.",
+  "self_evidence_exclusion": "Only curriculum-*.json search evidence records are excluded; the requested Markdown curriculum is not excluded.",
+  "workspace_scope": "Includes hidden and ignored paths.",
+  "candidate_interpretation": "Broad tree/history searches only find earlier curriculum search evidence and Spring documentation filenames; none is the requested curriculum Markdown."
+}

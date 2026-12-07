@@ -1,0 +1,38 @@
+{
+  "master_sha256": "a119e905c960e3ad5d0f80a3e599a3f8fe34196b92c5277fa4c205af58948800",
+  "required_nonempty_files": 23,
+  "lesson_manifest_files_verified": 462,
+  "archives": [
+    {
+      "name": "day-02-youtube-shorts-upload.zip",
+      "bytes": 2326561,
+      "sha256": "de88df3dec14a1e0703401fa0601eba44948d9941aa4770f96ed7d1f858ccd89",
+      "crc_members_and_hashes_verified": true
+    },
+    {
+      "name": "day-02-facebook-reels-upload.zip",
+      "bytes": 2325394,
+      "sha256": "662bf32d346166e43593d3b97d1a57ac6bcfd9d9a1087bd2535a781315998479",
+      "crc_members_and_hashes_verified": true
+    },
+    {
+      "name": "day-02-production.zip",
+      "bytes": 48992475,
+      "sha256": "ef513fa30df592e211752b1c1b927ce73a86f1602e4403f7a69a39f448f90909",
+      "crc_members_and_hashes_verified": true
+    }
+  ],
+  "excluded": [
+    ".venv",
+    "__pycache__",
+    "models",
+    "node_modules",
+    "venv",
+    "*.pyc",
+    "*.pyo",
+    "symlinks"
+  ],
+  "media": "Actual narrated MP4 and both upload packages generated and verified.",
+  "approval_status": "Manual voice-quality approval pending, as explicitly allowed by this lesson brief when listening review is unavailable. No auditory approval is claimed.",
+  "publication": "Not uploaded, scheduled or published."
+}

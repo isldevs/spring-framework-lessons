@@ -1,0 +1,330 @@
+{
+  "method": "Consolidate exact byte-identical committed older mirrored media with hardlinks; both paths/bytes preserved. No model, lesson, source or history removed. Unrelated unfinished day04 and current week03 excluded.",
+  "duplicate_storage_released_bytes": 250132783,
+  "files": [
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/narration.wav",
+      "mirror": "/workspace/output/week-01/day-01/narration.wav",
+      "bytes": 6250136,
+      "sha256": "6778ff732d95d2de974a6950b3618f5c0620ed6b85822432dc2d69664823c693"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/platforms/facebook-reels/facebook-reels.mp4",
+      "mirror": "/workspace/output/week-01/day-01/platforms/facebook-reels/facebook-reels.mp4",
+      "bytes": 2413584,
+      "sha256": "03eeaca3cb3fcfd445587ba1ef6e35b8e06e5ba7a4d15873fd1194c822a144ff"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/platforms/youtube-shorts/youtube-shorts.mp4",
+      "mirror": "/workspace/output/week-01/day-01/platforms/youtube-shorts/youtube-shorts.mp4",
+      "bytes": 2413584,
+      "sha256": "03eeaca3cb3fcfd445587ba1ef6e35b8e06e5ba7a4d15873fd1194c822a144ff"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/source/animation/background.wav",
+      "mirror": "/workspace/output/week-01/day-01/source/animation/background.wav",
+      "bytes": 8333500,
+      "sha256": "0909e5f5ae247bdafb91d86088c60a258664f08aeae9187e17255058b63389b8"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/source/animation/effects.wav",
+      "mirror": "/workspace/output/week-01/day-01/source/animation/effects.wav",
+      "bytes": 8333500,
+      "sha256": "178403e92474c1159f89ac2b438dd8e50ee6a015e40b4dd34b0c65642ee70a53"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/source/animation/mix.wav",
+      "mirror": "/workspace/output/week-01/day-01/source/animation/mix.wav",
+      "bytes": 12500286,
+      "sha256": "bf24873f611eefcc591a321ea38374412e5fbd61ea457d46a1eed45e1a5ebf44"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/source/animation/premix.wav",
+      "mirror": "/workspace/output/week-01/day-01/source/animation/premix.wav",
+      "bytes": 8333500,
+      "sha256": "4734cd7726875adf09f1027527ee6394d72175e157818cfe1105f875110450d6"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/source/voice/segments/03.wav",
+      "mirror": "/workspace/output/week-01/day-01/source/voice/segments/03.wav",
+      "bytes": 1145288,
+      "sha256": "907066785dbfd07c00027d5286e379730d621c38deb1a4fef77587e33340983d"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/source/voice/segments/05.wav",
+      "mirror": "/workspace/output/week-01/day-01/source/voice/segments/05.wav",
+      "bytes": 1271168,
+      "sha256": "f709c42ee194673f8459fe510999052d6dccb0402f737844d41f46582a1d3ee8"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/source/voice/segments/06.wav",
+      "mirror": "/workspace/output/week-01/day-01/source/voice/segments/06.wav",
+      "bytes": 1542578,
+      "sha256": "8631310e4727d1e5f2a33f2045bd84c62c2b437629fd1f24842b41603779287c"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-01/video.mp4",
+      "mirror": "/workspace/output/week-01/day-01/video.mp4",
+      "bytes": 2413584,
+      "sha256": "03eeaca3cb3fcfd445587ba1ef6e35b8e06e5ba7a4d15873fd1194c822a144ff"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02/narration.wav",
+      "mirror": "/workspace/output/week-01/day-02/narration.wav",
+      "bytes": 5156972,
+      "sha256": "38cda050d3241cd6ac5fff47b60e96af348a63c7fbbc56e819bf7984dc099244"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02/platforms/facebook-reels/facebook-reels.mp4",
+      "mirror": "/workspace/output/week-01/day-02/platforms/facebook-reels/facebook-reels.mp4",
+      "bytes": 1952067,
+      "sha256": "91335571e3011105f6aa29f8a8024ac3b4d6d929e9a547b7174cd9f32e0e7a9e"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02/platforms/youtube-shorts/youtube-shorts.mp4",
+      "mirror": "/workspace/output/week-01/day-02/platforms/youtube-shorts/youtube-shorts.mp4",
+      "bytes": 1952067,
+      "sha256": "91335571e3011105f6aa29f8a8024ac3b4d6d929e9a547b7174cd9f32e0e7a9e"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02/source/animation/background.wav",
+      "mirror": "/workspace/output/week-01/day-02/source/animation/background.wav",
+      "bytes": 6875948,
+      "sha256": "978916303d71eba27f1e7c483fb66c1e8be433f8351cfab3ba9390e229608ae9"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02/source/animation/effects.wav",
+      "mirror": "/workspace/output/week-01/day-02/source/animation/effects.wav",
+      "bytes": 6875948,
+      "sha256": "5b5192287e20cdf52b09e6ddf3c9f79876ace9439da1538bdf8d172bfe12182e"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02/source/animation/mix.wav",
+      "mirror": "/workspace/output/week-01/day-02/source/animation/mix.wav",
+      "bytes": 10313958,
+      "sha256": "2981cead1279871dc9821cb5b04679e86740da0a01353054f86658bb1bfdfb02"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02/source/animation/premix.wav",
+      "mirror": "/workspace/output/week-01/day-02/source/animation/premix.wav",
+      "bytes": 6875948,
+      "sha256": "a803f3cddf02c2afa5947e82c3a0186a1db9732f466070ab2cd7432e50237368"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02/source/voice/segments/03.wav",
+      "mirror": "/workspace/output/week-01/day-02/source/voice/segments/03.wav",
+      "bytes": 1042700,
+      "sha256": "616b2184a9de685537baa0e0da91b30e13947925863e98208f97da1e13ac87f3"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02/source/voice/segments/06.wav",
+      "mirror": "/workspace/output/week-01/day-02/source/voice/segments/06.wav",
+      "bytes": 1028162,
+      "sha256": "aa8cd8fed15928556db3122300195770761d69585923a1f8658e6239a49cc23e"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-02/video.mp4",
+      "mirror": "/workspace/output/week-01/day-02/video.mp4",
+      "bytes": 1952067,
+      "sha256": "91335571e3011105f6aa29f8a8024ac3b4d6d929e9a547b7174cd9f32e0e7a9e"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03/narration.wav",
+      "mirror": "/workspace/output/week-01/day-03/narration.wav",
+      "bytes": 5649272,
+      "sha256": "f9047223934ffa400f270d86dc930cb477cbe29fba1bbfbad880ddae475d8e1d"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03/platforms/facebook-reels/facebook-reels.mp4",
+      "mirror": "/workspace/output/week-01/day-03/platforms/facebook-reels/facebook-reels.mp4",
+      "bytes": 2118086,
+      "sha256": "49d895bd36c7b93eb9bb6154f43a7320ea2689603b3ad90026f0e593f40d2d7f"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03/platforms/youtube-shorts/youtube-shorts.mp4",
+      "mirror": "/workspace/output/week-01/day-03/platforms/youtube-shorts/youtube-shorts.mp4",
+      "bytes": 2118086,
+      "sha256": "49d895bd36c7b93eb9bb6154f43a7320ea2689603b3ad90026f0e593f40d2d7f"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03/source/animation/background.wav",
+      "mirror": "/workspace/output/week-01/day-03/source/animation/background.wav",
+      "bytes": 7532348,
+      "sha256": "99897e14a2b7f91dad28a21f5a1760f7c3fbe69f7b36f32662128e9f3bda4da5"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03/source/animation/effects.wav",
+      "mirror": "/workspace/output/week-01/day-03/source/animation/effects.wav",
+      "bytes": 7532348,
+      "sha256": "0208f759892227d9bf7ba596df51c0fd9941fb79a856e97d9eccebcb4d6663c2"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03/source/animation/mix.wav",
+      "mirror": "/workspace/output/week-01/day-03/source/animation/mix.wav",
+      "bytes": 11298558,
+      "sha256": "63ccd89ffd875efc689e134ca024c061b53fa7c460a12671a36d035232d7feca"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03/source/animation/premix.wav",
+      "mirror": "/workspace/output/week-01/day-03/source/animation/premix.wav",
+      "bytes": 7532348,
+      "sha256": "16e340b1ca48049623eed3e88c02416bd3ae9f11ee55243b95e5cd3b341041b5"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03/source/voice/segments/04.wav",
+      "mirror": "/workspace/output/week-01/day-03/source/voice/segments/04.wav",
+      "bytes": 1038518,
+      "sha256": "e0b5336701c3cc6ef2dbcdc523682940fe7e3b0aedc5548c48becf7236d1d4bc"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03/source/voice/segments/06.wav",
+      "mirror": "/workspace/output/week-01/day-03/source/voice/segments/06.wav",
+      "bytes": 1271132,
+      "sha256": "f28bac1b7cb52508ef039b7ed5473088ba14af9f16ca4f683e1279fb15013b87"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-03/video.mp4",
+      "mirror": "/workspace/output/week-01/day-03/video.mp4",
+      "bytes": 2118086,
+      "sha256": "49d895bd36c7b93eb9bb6154f43a7320ea2689603b3ad90026f0e593f40d2d7f"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05/narration.wav",
+      "mirror": "/workspace/output/week-01/day-05/narration.wav",
+      "bytes": 5657252,
+      "sha256": "a3eb2a1163e0eac3385931230511c231353276bcf3d6fa7898d0fcf89d31bb28"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05/platforms/facebook-reels/facebook-reels.mp4",
+      "mirror": "/workspace/output/week-01/day-05/platforms/facebook-reels/facebook-reels.mp4",
+      "bytes": 2061803,
+      "sha256": "3b882122e03afd42b9505b6e7f570741719c3704f86ca11b1453ee92584c9c83"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05/platforms/youtube-shorts/youtube-shorts.mp4",
+      "mirror": "/workspace/output/week-01/day-05/platforms/youtube-shorts/youtube-shorts.mp4",
+      "bytes": 2061803,
+      "sha256": "3b882122e03afd42b9505b6e7f570741719c3704f86ca11b1453ee92584c9c83"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05/source/animation/background.wav",
+      "mirror": "/workspace/output/week-01/day-05/source/animation/background.wav",
+      "bytes": 7542988,
+      "sha256": "9313026d65e42bb4dc205ac0809c6039569cf65374cd4fe8eaa1c34e83ed5296"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05/source/animation/effects.wav",
+      "mirror": "/workspace/output/week-01/day-05/source/animation/effects.wav",
+      "bytes": 7542988,
+      "sha256": "214504a9925287ce358c2a1dee7a88e0dd37653761971a8a1ffcadd1bf4c357c"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05/source/animation/mix.wav",
+      "mirror": "/workspace/output/week-01/day-05/source/animation/mix.wav",
+      "bytes": 11314518,
+      "sha256": "54f977f997d7bc0021780ecceb3694224eba228ceaa36632b33dd0194588a3f4"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05/source/animation/premix.wav",
+      "mirror": "/workspace/output/week-01/day-05/source/animation/premix.wav",
+      "bytes": 7542988,
+      "sha256": "bca99a7c5062aacb399e6b4b6322dbe14ac251a4810c80f5241c144343db8168"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05/source/voice/segments/04.wav",
+      "mirror": "/workspace/output/week-01/day-05/source/voice/segments/04.wav",
+      "bytes": 1031666,
+      "sha256": "2f5c441d5d98e68f0b9cb73d7ab5e7a35d038900d78cb27eff0b8a6b6a3b8102"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05/source/voice/segments/05.wav",
+      "mirror": "/workspace/output/week-01/day-05/source/voice/segments/05.wav",
+      "bytes": 1042478,
+      "sha256": "54bbcd25e43400c88b735575950edfbee86d8d9438deb17bd7088f921aff155a"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-05/video.mp4",
+      "mirror": "/workspace/output/week-01/day-05/video.mp4",
+      "bytes": 2061803,
+      "sha256": "3b882122e03afd42b9505b6e7f570741719c3704f86ca11b1453ee92584c9c83"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/narration.wav",
+      "mirror": "/workspace/output/week-01/day-06/narration.wav",
+      "bytes": 5488244,
+      "sha256": "f6aa1ffad01550e40ea0c7c01e68572ad437ddf214460d96ce9bb3aa7525953b"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/platforms/facebook-reels/facebook-reels.mp4",
+      "mirror": "/workspace/output/week-01/day-06/platforms/facebook-reels/facebook-reels.mp4",
+      "bytes": 2053541,
+      "sha256": "af155cc6dd42523d81b3297e2c2d3caa45739e0fddb54643480273524dd5a302"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/platforms/youtube-shorts/youtube-shorts.mp4",
+      "mirror": "/workspace/output/week-01/day-06/platforms/youtube-shorts/youtube-shorts.mp4",
+      "bytes": 2053541,
+      "sha256": "af155cc6dd42523d81b3297e2c2d3caa45739e0fddb54643480273524dd5a302"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/source/animation/background.wav",
+      "mirror": "/workspace/output/week-01/day-06/source/animation/background.wav",
+      "bytes": 7317644,
+      "sha256": "4b71aba809fe6d3bfb3e26c4ae1ee2245ea5bf6c9af0908621c46a94ac133a79"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/source/animation/effects.wav",
+      "mirror": "/workspace/output/week-01/day-06/source/animation/effects.wav",
+      "bytes": 7317644,
+      "sha256": "167263b52c782e0c612ab104b56ed4250f2a1453364011649e38217eb1c882b4"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/source/animation/mix.wav",
+      "mirror": "/workspace/output/week-01/day-06/source/animation/mix.wav",
+      "bytes": 10976502,
+      "sha256": "142ea235e23fb02958cf680fd42da215e7221b380f3c814b627bf75be6652192"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/source/animation/premix.wav",
+      "mirror": "/workspace/output/week-01/day-06/source/animation/premix.wav",
+      "bytes": 7317644,
+      "sha256": "0c06d1e6b385700bfd24d7c89ea864231123f6433a0732b1ac374b6853b122cd"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/source/voice/segments/02.wav",
+      "mirror": "/workspace/output/week-01/day-06/source/voice/segments/02.wav",
+      "bytes": 1012760,
+      "sha256": "acbb267c3677a2296269ff5be2c2b02fb7ea2ed521a5b94027f5a8eabd603bd1"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/source/voice/segments/03.wav",
+      "mirror": "/workspace/output/week-01/day-06/source/voice/segments/03.wav",
+      "bytes": 1033016,
+      "sha256": "5b7acb246760175c73b7569566c3711ed496f59790fa550b69078cf7ca2a45ee"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/source/voice/segments/06.wav",
+      "mirror": "/workspace/output/week-01/day-06/source/voice/segments/06.wav",
+      "bytes": 1086428,
+      "sha256": "4847cb8be596adc26b7e08e24c3d44fea3e291b9bcb8b0376440627ee68ef5fa"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-06/video.mp4",
+      "mirror": "/workspace/output/week-01/day-06/video.mp4",
+      "bytes": 2053541,
+      "sha256": "af155cc6dd42523d81b3297e2c2d3caa45739e0fddb54643480273524dd5a302"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-07/narration.wav",
+      "mirror": "/workspace/output/week-01/day-07/narration.wav",
+      "bytes": 5325962,
+      "sha256": "cbbedc48165a835978f87a82d162d72182ab52684a492f75fc9accae0f3080ff"
+    },
+    {
+      "repo": "/workspace/spring-framework-lessons/output/week-01/day-07/platforms/facebook-reels/facebook-reels.mp4",
+      "mirror": "/workspace/output/week-01/day-07/platforms/facebook-reels/facebook-reels.mp4",
+      "bytes": 2050702,
+      "sha256": "cddd6f1b3dd42e6e35d361e0300fb2d2482e12ec5424cb88be360e2999d99be1"
+    }
+  ]
+}

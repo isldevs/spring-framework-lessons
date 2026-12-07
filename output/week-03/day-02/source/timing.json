@@ -1,0 +1,268 @@
+{
+  "sample_rate": 48000,
+  "voice": "am_puck80_fenrir20",
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "delivery_target": "Younger to middle adult male; smooth, connected explanation. No pitch shifting. Perceived age and naturalness require listening acceptance.",
+  "speed": 1.02,
+  "hook_speed": 1.02,
+  "inference_speed_per_scene": {
+    "1": 1.02,
+    "2": 1.02,
+    "3": 1.02,
+    "4": 1.02,
+    "5": 1.02,
+    "6": 1.02,
+    "7": 1.02
+  },
+  "one_inference_batch_per_scene": true,
+  "regenerated_scene_only": null,
+  "regenerated_scenes": [],
+  "reused_scene_segments": [],
+  "recap_hold_seconds": 2.0,
+  "recap_hold_start": 35.885708,
+  "recap_hold_end": 37.885708,
+  "thanks_start": 37.885708,
+  "thanks_end": 39.226458,
+  "duration": 39.22645833333333,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.386542
+    },
+    {
+      "scene": 2,
+      "start": 2.386542,
+      "end": 8.371417
+    },
+    {
+      "scene": 3,
+      "start": 8.371417,
+      "end": 15.341167
+    },
+    {
+      "scene": 4,
+      "start": 15.341167,
+      "end": 22.603333
+    },
+    {
+      "scene": 5,
+      "start": 22.603333,
+      "end": 28.275542
+    },
+    {
+      "scene": 6,
+      "start": 28.275542,
+      "end": 37.885708
+    },
+    {
+      "scene": 7,
+      "start": 37.885708,
+      "end": 39.226458
+    }
+  ],
+  "phrases": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.306542,
+      "text": "Spring can change your bean before you use it."
+    },
+    {
+      "scene": 2,
+      "start": 2.386542,
+      "end": 8.291417,
+      "text": "BeanPostProcessor works on instances. BeanFactoryPostProcessor works on metadata."
+    },
+    {
+      "scene": 3,
+      "start": 8.371417,
+      "end": 15.261167,
+      "text": "Our before hook runs, then initialization. After initialization, our processor returns a compatible wrapper."
+    },
+    {
+      "scene": 4,
+      "start": 15.341167,
+      "end": 22.523333,
+      "text": "The context exposes the wrapper through the same interface. It delegates to the initialized target and adds a prefix."
+    },
+    {
+      "scene": 5,
+      "start": 22.603333,
+      "end": 28.195542,
+      "text": "Not every processor wraps beans. Advanced proxy creation can happen at other stages."
+    },
+    {
+      "scene": 6,
+      "start": 28.275542,
+      "end": 35.885708,
+      "text": "Real context tests verify the replacement and delegation. Follow the instance through initialization to the caller."
+    },
+    {
+      "scene": 7,
+      "start": 37.885708,
+      "end": 38.976458,
+      "text": "Thanks for watching."
+    }
+  ],
+  "captions": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 1.16,
+      "text": "Spring can change your bean"
+    },
+    {
+      "scene": 1,
+      "start": 1.16,
+      "end": 2.306542,
+      "text": "before you use it."
+    },
+    {
+      "scene": 2,
+      "start": 2.386542,
+      "end": 5.18,
+      "text": "BeanPostProcessor works on instances."
+    },
+    {
+      "scene": 2,
+      "start": 5.18,
+      "end": 8.291417,
+      "text": "BeanFactoryPostProcessor works on metadata."
+    },
+    {
+      "scene": 3,
+      "start": 8.371417,
+      "end": 11.14,
+      "text": "Our before hook runs, then initialization."
+    },
+    {
+      "scene": 3,
+      "start": 11.14,
+      "end": 13.48,
+      "text": "After initialization, our processor returns"
+    },
+    {
+      "scene": 3,
+      "start": 13.48,
+      "end": 15.261167,
+      "text": "a compatible wrapper."
+    },
+    {
+      "scene": 4,
+      "start": 15.341167,
+      "end": 17.18,
+      "text": "The context exposes the wrapper"
+    },
+    {
+      "scene": 4,
+      "start": 17.18,
+      "end": 18.92,
+      "text": "through the same interface."
+    },
+    {
+      "scene": 4,
+      "start": 18.92,
+      "end": 20.82,
+      "text": "It delegates to the initialized target"
+    },
+    {
+      "scene": 4,
+      "start": 20.82,
+      "end": 22.523333,
+      "text": "and adds a prefix."
+    },
+    {
+      "scene": 5,
+      "start": 22.603333,
+      "end": 25.02,
+      "text": "Not every processor wraps beans."
+    },
+    {
+      "scene": 5,
+      "start": 25.02,
+      "end": 26.78,
+      "text": "Advanced proxy creation can happen"
+    },
+    {
+      "scene": 5,
+      "start": 26.78,
+      "end": 28.195542,
+      "text": "at other stages."
+    },
+    {
+      "scene": 6,
+      "start": 28.275542,
+      "end": 30.06,
+      "text": "Real context tests verify"
+    },
+    {
+      "scene": 6,
+      "start": 30.06,
+      "end": 32.58,
+      "text": "the replacement and delegation."
+    },
+    {
+      "scene": 6,
+      "start": 32.58,
+      "end": 34.34,
+      "text": "Follow the instance through initialization"
+    },
+    {
+      "scene": 6,
+      "start": 34.34,
+      "end": 35.885708,
+      "text": "to the caller."
+    },
+    {
+      "scene": 7,
+      "start": 37.885708,
+      "end": 38.976458,
+      "text": "Thanks for watching."
+    }
+  ],
+  "caption_method": "Observed final unprompted small.en word windows plus exact sample-derived source utterance edges. Two inspected compound-name spacing mappings only; raw ASR and raw WER unchanged; no uniformly divided estimated timing.",
+  "scene_cues_absolute": {
+    "distinction": {
+      "instance": 4.06,
+      "metadata": 7.24
+    },
+    "pipeline": {
+      "before": 8.52,
+      "initialization": 9.74,
+      "after": 11.14,
+      "returns": 12.84,
+      "wrapper": 14.26
+    },
+    "exposed": {
+      "context": 15.46,
+      "interface": 17.96,
+      "delegates": 19.06,
+      "prefix": 21.58
+    },
+    "boundaries": {
+      "not_every": 22.64,
+      "advanced": 25.02,
+      "stages": 27.2
+    },
+    "proof": {
+      "tests": 29.14,
+      "replacement": 30.5,
+      "delegation": 31.42,
+      "follow": 32.58,
+      "initialization": 33.76,
+      "caller": 34.98,
+      "complete": 35.29
+    }
+  },
+  "recap_cues_absolute": {
+    "complete": 35.29,
+    "recap_hold_start": 35.885708,
+    "recap_hold_end": 37.885708
+  },
+  "narration_sha256": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+  "anchor_method": "Observed ASR word onsets/endings for instance/metadata distinction, before/init/after callbacks, wrapper return/exposure/delegation, advanced-boundary qualification and test proof. Explanatory edit cues, not Spring runtime/performance measurements."
+}

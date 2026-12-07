@@ -1,0 +1,194 @@
+{
+  "scope": "Read-only current voice audit; no synthesis, speech edits, ASR alteration or timing mutation. Original logs and current metrics retained.",
+  "narration_sha256": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+  "waveform": {
+    "frames": 1882870,
+    "duration_s": 39.22645833333333,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_24"
+  },
+  "script": {
+    "whitespace_words": 82,
+    "normalized_words": 82,
+    "exact_literal_phrases_match_timing": true
+  },
+  "asr": {
+    "raw_transcript_matches_summary": true,
+    "reference_words": 82,
+    "hypothesis_words": 87,
+    "edit_distance": 7,
+    "normalized_wer": 0.08536585365853659,
+    "no_display_mappings": false,
+    "display_mappings": [
+      {
+        "tag": "replace",
+        "expected": [
+          "beanpostprocessor"
+        ],
+        "observed": [
+          "bean",
+          "post",
+          "processor"
+        ]
+      },
+      {
+        "tag": "replace",
+        "expected": [
+          "beanfactorypostprocessor"
+        ],
+        "observed": [
+          "bean",
+          "factory",
+          "post",
+          "processor"
+        ]
+      }
+    ],
+    "raw_score_unchanged": true,
+    "zero_duration_words": [
+      {
+        "word": " Bean",
+        "start": 2.62,
+        "end": 2.62
+      }
+    ],
+    "raw_thanks": [
+      {
+        "word": " Thanks",
+        "start": 37.58,
+        "end": 38.04,
+        "probability": 0.9844555854797363
+      }
+    ],
+    "source_thanks_start": 37.885708
+  },
+  "alignment": {
+    "caption_count": 19,
+    "caption_whitespace_word_range": [
+      3,
+      6
+    ],
+    "minimum_caption_duration_s": 1.0907499999999999,
+    "caption_normalized_text_matches_script": true,
+    "captions_monotonic_and_source_edges_match_segment_frames": true,
+    "srt_matches_timing_after_millisecond_rounding": true,
+    "complete_reveal": 35.29,
+    "reading_hold": [
+      35.885708,
+      37.885708
+    ]
+  },
+  "segments": {
+    "actual_sha256": {
+      "01.wav": "9b7e9062fd7aa3b4af419a0815e82671df5cf25a342aa5afe957080b7f910ee1",
+      "02.wav": "23a411e710819b2f8f73d1c1490a56f7da858bf3f144d4120abba26b8fd743a6",
+      "03.wav": "512c8c9ec5072fb1976824f14a58052495a12cb5214016d021b7c4426dd15fa5",
+      "04.wav": "788d6cb916b03b4619d3ccfe97a388ca5a20cc8c1ab2af1fa1b9ccf7b9445f20",
+      "05.wav": "632ed56b1a961457967ff2f7cdb4cd64352b2c0cddbfefca16967f76538765d8",
+      "06.wav": "010879271b0d7c84224d71cc700b58cf1fbdd4b288d1a4207c0bcb6df4cd2653",
+      "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014"
+    },
+    "fresh_whole_utterances": 7,
+    "older_lesson_audio_copied": false,
+    "regeneration_needed": false
+  },
+  "recomputed_waveform_metrics": {
+    "duration_s": 39.22645833333333,
+    "sample_rate": 48000,
+    "channels": 1,
+    "peak_dbfs": -1.514415166281326,
+    "rms_dbfs": -21.065393693382827,
+    "clipped_samples": 0,
+    "speech_above_minus60db_onset_s": 0.015854166666666666,
+    "speech_above_minus60db_end_s": 38.960520833333334,
+    "endpoint_first_sample": 0.0,
+    "endpoint_last_sample": 0.0
+  },
+  "silence_detection": {
+    "narration_sha256": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+    "threshold": "-45dB",
+    "minimum_interval_s": 0.15,
+    "intervals": [
+      {
+        "start": 2.107854,
+        "end": 2.414937,
+        "duration": 0.307083
+      },
+      {
+        "start": 4.846229,
+        "end": 5.106479,
+        "duration": 0.26025
+      },
+      {
+        "start": 7.92125,
+        "end": 8.391083,
+        "duration": 0.469833
+      },
+      {
+        "start": 10.797667,
+        "end": 11.109521,
+        "duration": 0.311854
+      },
+      {
+        "start": 14.850521,
+        "end": 15.361458,
+        "duration": 0.510937
+      },
+      {
+        "start": 18.693062,
+        "end": 18.954042,
+        "duration": 0.260979
+      },
+      {
+        "start": 22.118437,
+        "end": 22.620708,
+        "duration": 0.502271
+      },
+      {
+        "start": 24.720437,
+        "end": 24.936854,
+        "duration": 0.216417
+      },
+      {
+        "start": 27.873,
+        "end": 28.292604,
+        "duration": 0.419604
+      },
+      {
+        "start": 32.157562,
+        "end": 32.514979,
+        "duration": 0.357417
+      },
+      {
+        "start": 35.430542,
+        "end": 37.907792,
+        "duration": 2.47725
+      },
+      {
+        "start": 38.843187,
+        "end": 39.226458,
+        "duration": 0.383271
+      }
+    ],
+    "longest_prehold_quiet_interval_s": 0.510937,
+    "interpretation": "Detected quiet intervals include natural sentence/consonant spaces; the two-second completed-diagram hold is intentional. Threshold onset is not digital-silence duration or a listening review."
+  },
+  "evidence_sha256": {
+    "source/script-input.json": "b2383108fdbe22d4559903002a6b67060360df27fa9edc57c12cb95eb64fc2c7",
+    "source/timing.json": "b32344b7aa889ee7da2cd1b4c3e3c6d6d9b7ccf1ac53a90d254a2bfdc1a38ff2",
+    "subtitles.srt": "6da9697d96ab61e6154264c39762bfbf2538fadbe37131e3229561845f979025",
+    "source/voice/asr.json": "b9976d84e6a2b1399bfc07c0f7389d05c517ba98cd0351d08349a7a4540449a1",
+    "source/voice/asr-summary.json": "d31fbec68ee5cd9cb9971cbb72a0a8fd703069ff472c1954b6b2021a878fa775",
+    "source/voice/qa-metrics.json": "0176fa2be289344e7a2f6ffbf82af5fbb1483e50a3cba655581bc6f5532a33e7",
+    "source/voice/alignment-provenance.json": "6f5d80d442e159290056737fee3f54e236893a231a29835148812187c540210a",
+    "source/voice/alignment-mappings.json": "bfa50135e4a69d60c153082f9dbee1ab22da298d1036110acef724bea7ec7eac",
+    "source/voice/generation.command.json": "a827accf0d7af25bc3ac6608c124e585e46281341914ca15275f01b4060a8e44",
+    "source/voice/generation.log": "0e496d6d4c1b277056d3a9ba04bde7cbba6809d26a947dbf384cd704e088481a",
+    "source/voice/qa.command.json": "aa578ce1e2819f0fa4d0693cc4ebd84b9ca892e9950a3ffac371a703c62b1da1",
+    "source/voice/silence-scan.txt": "491e9144cbecda868d34c8b72e21ddda1e327f383b1f510320463cf1a59298cc",
+    "source/voice/silence-scan.command.json": "233244693cee9028ca63e25a8cb36a542fa1d3a9b8dbd9e3d018509e7ca1e487",
+    "source/voice/silence-summary.json": "7fe6ee5513a1a4db92679f08e020eec213265756d00380282763754b754afcc9"
+  },
+  "manual_listening": "Pending. Root forwarded this actual fresh hook through the audio tool; response reported unsupported audio input. This audit makes no auditory quality or perceived-age acceptance claim."
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "name": "beans-overview",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-07T05:36:56.701883+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Mon, 30 Nov 2026 12:56:02 GMT"
+    },
+    "html_file": "java-doc-beans-overview.html",
+    "text_file": "java-doc-beans-overview.txt",
+    "html_sha256": "b38100ff6401e4664d693ab37e84f6e3fe893602305e15d70e6c630098e953c8",
+    "text_sha256": "e1d22ed967e9de85bdb99be0fbafcc0d729368a92b3aacceae0ac0798dccb3ad",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "bpp",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanPostProcessor.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanPostProcessor.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-07T05:36:56.688867+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Thu, 11 Sep 2025 07:03:02 GMT"
+    },
+    "html_file": "java-doc-bpp.html",
+    "text_file": "java-doc-bpp.txt",
+    "html_sha256": "58ba2f692fc86484fd7abebf1bb4317b4df40630e6bce7fa0f39b4da0708d3ca",
+    "text_sha256": "fdaf8ba0c1d6cf54fd86febf4e87e42b889f72096837b21334435cbe5c2695d7",
+    "version_scope": "version-pinned 6.2.11 API"
+  },
+  {
+    "name": "bfpp",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanFactoryPostProcessor.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanFactoryPostProcessor.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-07T05:36:56.689341+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Thu, 11 Sep 2025 07:03:02 GMT"
+    },
+    "html_file": "java-doc-bfpp.html",
+    "text_file": "java-doc-bfpp.txt",
+    "html_sha256": "119758bc2bc9be2c0ee50b079f356976653f546932b1b68e3ce6b4beab6654b7",
+    "text_sha256": "fd6b9dbaf297cee65d763f267ea9bcec1874d866af1fd7e9a1f65d3fff576951",
+    "version_scope": "version-pinned 6.2.11 API"
+  },
+  {
+    "name": "extension-points",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-extension.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-extension.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-07T05:36:56.701466+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Mon, 30 Nov 2026 12:56:02 GMT"
+    },
+    "html_file": "java-doc-extension-points.html",
+    "text_file": "java-doc-extension-points.txt",
+    "html_sha256": "9a766c527118577128af7b5d3fa6fdcf14c09cfb2e3c578eb831bb3ef2c511d8",
+    "text_sha256": "82f2674aea0ed147de5bf8913eef63ec41d7c99a181870362eee21723dcc8720",
+    "version_scope": "official current reference; unversioned"
+  }
+]

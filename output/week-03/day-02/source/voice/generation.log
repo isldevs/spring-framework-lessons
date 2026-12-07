@@ -1,0 +1,177 @@
+synth 0 Spring can change your bean before you use it. speed 1.02
+single scene batch; phonemes 51
+duration 2.3065416666666665 total 2.3865416666666666 phoneme timings 0
+synth 1 BeanPostProcessor works on instances. BeanFactoryPostProcessor works on metadata. speed 1.02
+single scene batch; phonemes 101
+duration 5.904875 total 8.371416666666667 phoneme timings 0
+synth 2 Our before hook runs, then initialization. After initialization, our processor returns a compatible wrapper. speed 1.02
+single scene batch; phonemes 115
+duration 6.88975 total 15.341166666666666 phoneme timings 0
+synth 3 The context exposes the wrapper through the same interface. It delegates to the initialized target and adds a prefix. speed 1.02
+single scene batch; phonemes 124
+duration 7.182166666666666 total 22.60333333333333 phoneme timings 0
+synth 4 Not every processor wraps beans. Advanced proxy creation can happen at other stages. speed 1.02
+single scene batch; phonemes 94
+duration 5.592208333333334 total 28.275541666666665 phoneme timings 0
+synth 5 Real context tests verify the replacement and delegation. Follow the instance through initialization to the caller. speed 1.02
+single scene batch; phonemes 123
+duration 7.610166666666666 total 37.88570833333333 phoneme timings 0
+synth 6 Thanks for watching. speed 1.02
+single scene batch; phonemes 21
+duration 1.09075 total 39.22645833333333 phoneme timings 0
+{
+  "sample_rate": 48000,
+  "voice": "am_puck80_fenrir20",
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "delivery_target": "Younger to middle adult male; smooth, connected explanation. No pitch shifting. Perceived age and naturalness require listening acceptance.",
+  "speed": 1.02,
+  "hook_speed": 1.02,
+  "inference_speed_per_scene": {
+    "1": 1.02,
+    "2": 1.02,
+    "3": 1.02,
+    "4": 1.02,
+    "5": 1.02,
+    "6": 1.02,
+    "7": 1.02
+  },
+  "one_inference_batch_per_scene": true,
+  "regenerated_scene_only": null,
+  "regenerated_scenes": [],
+  "reused_scene_segments": [],
+  "recap_hold_seconds": 2.0,
+  "recap_hold_start": 35.885708,
+  "recap_hold_end": 37.885708,
+  "thanks_start": 37.885708,
+  "thanks_end": 39.226458,
+  "duration": 39.22645833333333,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.386542
+    },
+    {
+      "scene": 2,
+      "start": 2.386542,
+      "end": 8.371417
+    },
+    {
+      "scene": 3,
+      "start": 8.371417,
+      "end": 15.341167
+    },
+    {
+      "scene": 4,
+      "start": 15.341167,
+      "end": 22.603333
+    },
+    {
+      "scene": 5,
+      "start": 22.603333,
+      "end": 28.275542
+    },
+    {
+      "scene": 6,
+      "start": 28.275542,
+      "end": 37.885708
+    },
+    {
+      "scene": 7,
+      "start": 37.885708,
+      "end": 39.226458
+    }
+  ],
+  "phrases": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.306542,
+      "text": "Spring can change your bean before you use it."
+    },
+    {
+      "scene": 2,
+      "start": 2.386542,
+      "end": 8.291417,
+      "text": "BeanPostProcessor works on instances. BeanFactoryPostProcessor works on metadata."
+    },
+    {
+      "scene": 3,
+      "start": 8.371417,
+      "end": 15.261167,
+      "text": "Our before hook runs, then initialization. After initialization, our processor returns a compatible wrapper."
+    },
+    {
+      "scene": 4,
+      "start": 15.341167,
+      "end": 22.523333,
+      "text": "The context exposes the wrapper through the same interface. It delegates to the initialized target and adds a prefix."
+    },
+    {
+      "scene": 5,
+      "start": 22.603333,
+      "end": 28.195542,
+      "text": "Not every processor wraps beans. Advanced proxy creation can happen at other stages."
+    },
+    {
+      "scene": 6,
+      "start": 28.275542,
+      "end": 35.885708,
+      "text": "Real context tests verify the replacement and delegation. Follow the instance through initialization to the caller."
+    },
+    {
+      "scene": 7,
+      "start": 37.885708,
+      "end": 38.976458,
+      "text": "Thanks for watching."
+    }
+  ],
+  "captions": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 2.306542,
+      "text": "Spring can change your bean before you use it."
+    },
+    {
+      "scene": 2,
+      "start": 2.386542,
+      "end": 8.291417,
+      "text": "BeanPostProcessor works on instances. BeanFactoryPostProcessor works on metadata."
+    },
+    {
+      "scene": 3,
+      "start": 8.371417,
+      "end": 15.261167,
+      "text": "Our before hook runs, then initialization. After initialization, our processor returns a compatible wrapper."
+    },
+    {
+      "scene": 4,
+      "start": 15.341167,
+      "end": 22.523333,
+      "text": "The context exposes the wrapper through the same interface. It delegates to the initialized target and adds a prefix."
+    },
+    {
+      "scene": 5,
+      "start": 22.603333,
+      "end": 28.195542,
+      "text": "Not every processor wraps beans. Advanced proxy creation can happen at other stages."
+    },
+    {
+      "scene": 6,
+      "start": 28.275542,
+      "end": 35.885708,
+      "text": "Real context tests verify the replacement and delegation. Follow the instance through initialization to the caller."
+    },
+    {
+      "scene": 7,
+      "start": 37.885708,
+      "end": 38.976458,
+      "text": "Thanks for watching."
+    }
+  ],
+  "caption_method": "Scene utterance boundaries are exact synthesis edit points. Shorter display captions will use independent ASR word timing."
+}

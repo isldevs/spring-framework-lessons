@@ -1,0 +1,59 @@
+{
+  "word_distinctions": {
+    "Spring": "spɹˈɪŋ",
+    "bean": "bˈiːn",
+    "BeanPostProcessor": "bˈiːn pˈoʊst pɹˈɑːsɛsɚ",
+    "BeanFactoryPostProcessor": "bˈiːn fˈæktɚɹi pˈoʊst pɹˈɑːsɛsɚ",
+    "initialization": "ɪnˌɪʃəlᵻzˈeɪʃən",
+    "initialized": "ɪnˈɪʃəlˌaɪzd",
+    "compatible wrapper": "kəmpˈæɾᵻbəl ɹˈæpɚ",
+    "interface": "ˈɪntɚfˌeɪs",
+    "delegates": "dˈɛlɪɡˌeɪts",
+    "prefix": "pɹˈiːfɪks",
+    "Thanks for watching.": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "text": "Spring can change your bean before you use it.",
+      "phonemes": "spɹˈɪŋ kæn tʃˈeɪndʒ jʊɹ bˈiːn bᵻfˌɔːɹ juː jˈuːz ɪt.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 2,
+      "text": "BeanPostProcessor works on instances. BeanFactoryPostProcessor works on metadata.",
+      "phonemes": "bˈiːn pˈoʊst pɹˈɑːsɛsɚ wˈɜːks ˌɔn ˈɪnstənsᵻz. bˈiːn fˈæktɚɹi pˈoʊst pɹˈɑːsɛsɚ wˈɜːks ˌɔn mˌɛɾədˈeɪɾə.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 3,
+      "text": "Our before hook runs, then initialization. After initialization, our processor returns a compatible wrapper.",
+      "phonemes": "ˌaʊɚ bᵻfˌɔːɹ hˈʊk ɹˈʌnz, ðˈɛn ɪnˌɪʃəlᵻzˈeɪʃən. ˈæftɚɹ ɪnˌɪʃəlᵻzˈeɪʃən, ˌaʊɚ pɹˈɑːsɛsɚ ɹᵻtˈɜːnz ɐ kəmpˈæɾᵻbəl ɹˈæpɚ.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 4,
+      "text": "The context exposes the wrapper through the same interface. It delegates to the initialized target and adds a prefix.",
+      "phonemes": "ðə kˈɑːntɛkst ɛkspˈoʊzᵻz ðə ɹˈæpɚ θɹuː ðə sˈeɪm ˈɪntɚfˌeɪs. ɪt dˈɛlɪɡˌeɪts tə ðɪ ɪnˈɪʃəlˌaɪzd tˈɑːɹɡɪt ænd ˈædz ɐ pɹˈiːfɪks.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 5,
+      "text": "Not every processor wraps beans. Advanced proxy creation can happen at other stages.",
+      "phonemes": "nˌɑːt ˈɛvɹi pɹˈɑːsɛsɚ ɹˈæps bˈiːnz. ɐdvˈænst pɹˈɑːksi kɹiːˈeɪʃən kæn hˈæpən æɾ ˈʌðɚ stˈeɪdʒᵻz.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 6,
+      "text": "Real context tests verify the replacement and delegation. Follow the instance through initialization to the caller.",
+      "phonemes": "ɹˈiːəl kˈɑːntɛkst tˈɛsts vˈɛɹᵻfˌaɪ ðə ɹᵻplˈeɪsmənt ænd dˌɛlɪɡˈeɪʃən. fˈɑːloʊ ðɪ ˈɪnstəns θɹuː ɪnˌɪʃəlᵻzˈeɪʃən tə ðə kˈɔːlɚ.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 7,
+      "text": "Thanks for watching.",
+      "phonemes": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ.",
+      "inference_batches": 1
+    }
+  ]
+}

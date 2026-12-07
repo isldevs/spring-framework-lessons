@@ -1,0 +1,69 @@
+{
+  "narration_sha256": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+  "threshold": "-45dB",
+  "minimum_interval_s": 0.15,
+  "intervals": [
+    {
+      "start": 2.107854,
+      "end": 2.414937,
+      "duration": 0.307083
+    },
+    {
+      "start": 4.846229,
+      "end": 5.106479,
+      "duration": 0.26025
+    },
+    {
+      "start": 7.92125,
+      "end": 8.391083,
+      "duration": 0.469833
+    },
+    {
+      "start": 10.797667,
+      "end": 11.109521,
+      "duration": 0.311854
+    },
+    {
+      "start": 14.850521,
+      "end": 15.361458,
+      "duration": 0.510937
+    },
+    {
+      "start": 18.693062,
+      "end": 18.954042,
+      "duration": 0.260979
+    },
+    {
+      "start": 22.118437,
+      "end": 22.620708,
+      "duration": 0.502271
+    },
+    {
+      "start": 24.720437,
+      "end": 24.936854,
+      "duration": 0.216417
+    },
+    {
+      "start": 27.873,
+      "end": 28.292604,
+      "duration": 0.419604
+    },
+    {
+      "start": 32.157562,
+      "end": 32.514979,
+      "duration": 0.357417
+    },
+    {
+      "start": 35.430542,
+      "end": 37.907792,
+      "duration": 2.47725
+    },
+    {
+      "start": 38.843187,
+      "end": 39.226458,
+      "duration": 0.383271
+    }
+  ],
+  "longest_prehold_quiet_interval_s": 0.510937,
+  "interpretation": "Detected quiet intervals include natural sentence/consonant spaces; the two-second completed-diagram hold is intentional. Threshold onset is not digital-silence duration or a listening review."
+}

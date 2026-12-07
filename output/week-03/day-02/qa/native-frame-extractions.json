@@ -1,0 +1,115 @@
+{
+  "master_sha256": "a119e905c960e3ad5d0f80a3e599a3f8fe34196b92c5277fa4c205af58948800",
+  "samples": [
+    {
+      "time_seconds": 10.3,
+      "path": "qa/native-callback-init.png",
+      "sha256": "558f179eaa627bba40a50e115725abe0d1496f41aa2a30419fc50f9a28a08691",
+      "command": [
+        "ffmpeg",
+        "-v",
+        "error",
+        "-ss",
+        "10.3",
+        "-i",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/video.mp4",
+        "-frames:v",
+        "1",
+        "-update",
+        "1",
+        "-y",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/qa/native-callback-init.png"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "time_seconds": 16.4,
+      "path": "qa/native-wrapper-exposure.png",
+      "sha256": "c040cde22c0afc31b36fbf1476572e2f71354f9ae679ec6906e11167eb35fdeb",
+      "command": [
+        "ffmpeg",
+        "-v",
+        "error",
+        "-ss",
+        "16.4",
+        "-i",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/video.mp4",
+        "-frames:v",
+        "1",
+        "-update",
+        "1",
+        "-y",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/qa/native-wrapper-exposure.png"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "time_seconds": 20.3,
+      "path": "qa/native-delegation.png",
+      "sha256": "e24d555139ed96416dc7c91172c5b644c709c413cacf1f0ddd426512f853e360",
+      "command": [
+        "ffmpeg",
+        "-v",
+        "error",
+        "-ss",
+        "20.3",
+        "-i",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/video.mp4",
+        "-frames:v",
+        "1",
+        "-update",
+        "1",
+        "-y",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/qa/native-delegation.png"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "time_seconds": 29.9,
+      "path": "qa/native-junit-proof.png",
+      "sha256": "9fb23e720dd104aaa1074b0232e0e7ab399868e661e8fe88b4c54b08306ec41c",
+      "command": [
+        "ffmpeg",
+        "-v",
+        "error",
+        "-ss",
+        "29.9",
+        "-i",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/video.mp4",
+        "-frames:v",
+        "1",
+        "-update",
+        "1",
+        "-y",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/qa/native-junit-proof.png"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "time_seconds": 36.8,
+      "path": "qa/native-recap.png",
+      "sha256": "1586bdcc00506f25a87e1da230e3e463ce32acfb0b919c6285ba7357f76ed49a",
+      "command": [
+        "ffmpeg",
+        "-v",
+        "error",
+        "-ss",
+        "36.8",
+        "-i",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/video.mp4",
+        "-frames:v",
+        "1",
+        "-update",
+        "1",
+        "-y",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/qa/native-recap.png"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Spring can change the bean reference your application receives.
+
+Our custom BeanPostProcessor runs before initialization, lets the initialization callback complete, then returns an interface-compatible wrapper from its after-initialization hook. The context exposes that wrapper, and calls delegate to the initialized target inside.
+
+Three real JUnit tests passed: replacement/order/delegation, an unchanged non-target bean and a metadata-processing control. The standalone example returned wrapped:hello, with one wrapper call and one target call. The processor is registered early through a static @Bean method.
+
+BeanPostProcessor works on bean instances; BeanFactoryPostProcessor works on bean-factory metadata. This is a handwritten wrapper example. Not every processor wraps beans, and advanced proxy creation can happen at other lifecycle stages.
+
+Verified with Spring Framework 6.2.11 and JUnit 5.12.2. Narration is AI-generated.
+
+Official Spring references:
+https://docs.spring.io/spring-framework/reference/core/beans.html
+https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/config/BeanPostProcessor.html
+
+#SpringFramework #BeanPostProcessor #BeanLifecycle #Java #DependencyInjection #Shorts #iSLDevs

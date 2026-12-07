@@ -1,0 +1,198 @@
+{
+  "topic": "BeanPostProcessor",
+  "publication_date": "2026-12-01",
+  "record_date": "2026-12-07",
+  "model": "Kokoro82Mv1.0ONNX",
+  "model_hashes": [
+    {
+      "path": "models/kokoro-v1.0.onnx",
+      "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+      "pass": true
+    },
+    {
+      "path": "models/voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "pass": true
+    }
+  ],
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "style_vector_hashes": {
+    "am_puck_sha256": "fcf73c989033e9233e0b98713eca600c8c74dcc1614b37009d5450ff4a2274a0",
+    "am_fenrir_sha256": "c27989f741f7ee34d273a39d8a595cc0837d35f5ced9a29b7cc162614616df43",
+    "blend_style_sha256": "97047472a8b5f59178cef0f8980da547b87222c1375c3ddbca7a31d3d93d8931",
+    "weights": {
+      "am_puck": 0.8,
+      "am_fenrir": 0.2
+    }
+  },
+  "actual_versions": {
+    "kokoro-onnx": "0.6.1",
+    "onnxruntime": "1.31.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "faster-whisper": "1.2.1",
+    "librosa": "1.0.1",
+    "huggingface-hub": "2.4.0"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "inference_speed": 1.02,
+  "utterances": 7,
+  "batches_per_utterance": 1,
+  "fresh_whole_utterances": 7,
+  "regenerated_whole_scenes": [],
+  "older_lesson_audio_copied": false,
+  "ordinary_joins_s": 0.08,
+  "recap_hold_s": 2,
+  "closing_tail_s": 0.25,
+  "sample_rate": 48000,
+  "channels": 1,
+  "subtype": "PCM_24",
+  "duration_s": 39.22645833333333,
+  "script_whitespace_words": 82,
+  "narration_sha256": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+  "sample_frames": 1882870,
+  "asr": "Independent unprompted faster-whisper small.en int8/beam5/noVAD/wordtimestamps",
+  "asr_pin_file": "asr-model.json",
+  "asr_summary": {
+    "model": "faster-whisper small.en int8",
+    "narration_sha256": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+    "reference_words": 82,
+    "asr_words": 87,
+    "edit_distance": 7,
+    "normalized_word_error_rate": 0.08536585365853659,
+    "transcript": "Spring can change your Bean before you use it. Bean Post Processor works on instances. Bean Factory Post Processor works on metadata. Our before hook runs, then initialization. After initialization, our processor returns a compatible wrapper. The context exposes the wrapper through the same interface. It delegates to the initialized target and adds a prefix. Not every processor wraps Beans. Advanced proxy creation can happen at other stages. Real context tests verify the replacement and delegation. Follow the instance through initialization to the caller. Thanks for watching.",
+    "normalization": "lowercase, strip apostrophes, punctuation to word boundaries; no ASR prompt"
+  },
+  "model_cache": "Existing verified shared models/style/ASR cache and environment reused through a temporary models symlink. No duplicate model downloads; symlink excluded from artifacts and removed after verification.",
+  "license": "Kokoro model/style Apache2.0 retained distribution/modelcard; kokoro-onnx MIT; Whisper/faster-whisper MIT; current software versions and locks retained.",
+  "perceptual_review": "Manual listening approval pending. Actual fresh hook tool forwarding returned unsupported audio input per root record. No auditory naturalness, pronunciation, humanlike rhythm or perceived-age acceptance claimed.",
+  "current_environment_verification": {
+    "file": "current-environment-check.json",
+    "sha256": "07f9ea1eaa8179a43e57f425f3f4216390562ac10025fd55fcf5ea6b735e5bb7",
+    "model_and_style_bank_checks_passed": true,
+    "asr_cached_snapshot_checks_passed": true,
+    "license_file_checks_passed": true,
+    "actual_environment_freeze_matches_retained_lock": true
+  },
+  "current_source_verification": {
+    "file": "current-verification.json",
+    "sha256": "a4fd3d8b348e7f3b9dcb8298f688daddb5fe52f29e3f4a81ec860757e100906d",
+    "checks_passed": true,
+    "waveform_asr_summary_and_alignment_share_current_sha256": true,
+    "caption_text_and_srt_match_current_timing": true,
+    "waveform_metric_fields_recomputed_and_match": true
+  },
+  "caption_alignment": {
+    "caption_count": 19,
+    "caption_whitespace_word_range": [
+      3,
+      6
+    ],
+    "minimum_caption_duration_s": 1.0907499999999999,
+    "caption_normalized_text_matches_script": true,
+    "captions_monotonic_and_source_edges_match_segment_frames": true,
+    "srt_matches_timing_after_millisecond_rounding": true,
+    "complete_reveal": 35.29,
+    "reading_hold": [
+      35.885708,
+      37.885708
+    ]
+  },
+  "raw_asr_timing_notes": {
+    "zero_duration_words": [
+      {
+        "word": " Bean",
+        "start": 2.62,
+        "end": 2.62
+      }
+    ],
+    "raw_thanks_onset_s": 37.58,
+    "source_thanks_start_s": 37.885708,
+    "caption_edge_rule": "Raw recognition remains unchanged; caption outer edges use source segment sample boundaries; only the two compound-name spacing mappings are accepted."
+  },
+  "signal_metrics": {
+    "duration_s": 39.22645833333333,
+    "sample_rate": 48000,
+    "channels": 1,
+    "peak_dbfs": -1.514415166281326,
+    "rms_dbfs": -21.065393693382827,
+    "clipped_samples": 0,
+    "speech_above_minus60db_onset_s": 0.015854166666666666,
+    "speech_above_minus60db_end_s": 38.960520833333334,
+    "endpoint_first_sample": 0.0,
+    "endpoint_last_sample": 0.0
+  },
+  "silence_detection": {
+    "narration_sha256": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+    "threshold": "-45dB",
+    "minimum_interval_s": 0.15,
+    "intervals": [
+      {
+        "start": 2.107854,
+        "end": 2.414937,
+        "duration": 0.307083
+      },
+      {
+        "start": 4.846229,
+        "end": 5.106479,
+        "duration": 0.26025
+      },
+      {
+        "start": 7.92125,
+        "end": 8.391083,
+        "duration": 0.469833
+      },
+      {
+        "start": 10.797667,
+        "end": 11.109521,
+        "duration": 0.311854
+      },
+      {
+        "start": 14.850521,
+        "end": 15.361458,
+        "duration": 0.510937
+      },
+      {
+        "start": 18.693062,
+        "end": 18.954042,
+        "duration": 0.260979
+      },
+      {
+        "start": 22.118437,
+        "end": 22.620708,
+        "duration": 0.502271
+      },
+      {
+        "start": 24.720437,
+        "end": 24.936854,
+        "duration": 0.216417
+      },
+      {
+        "start": 27.873,
+        "end": 28.292604,
+        "duration": 0.419604
+      },
+      {
+        "start": 32.157562,
+        "end": 32.514979,
+        "duration": 0.357417
+      },
+      {
+        "start": 35.430542,
+        "end": 37.907792,
+        "duration": 2.47725
+      },
+      {
+        "start": 38.843187,
+        "end": 39.226458,
+        "duration": 0.383271
+      }
+    ],
+    "longest_prehold_quiet_interval_s": 0.510937,
+    "interpretation": "Detected quiet intervals include natural sentence/consonant spaces; the two-second completed-diagram hold is intentional. Threshold onset is not digital-silence duration or a listening review."
+  }
+}

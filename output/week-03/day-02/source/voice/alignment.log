@@ -1,0 +1,165 @@
+{
+  "duration": 39.22645833333333,
+  "caption_count": 19,
+  "minimum_caption_seconds": 1.0907499999999999,
+  "captions": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 1.16,
+      "text": "Spring can change your bean"
+    },
+    {
+      "scene": 1,
+      "start": 1.16,
+      "end": 2.306542,
+      "text": "before you use it."
+    },
+    {
+      "scene": 2,
+      "start": 2.386542,
+      "end": 5.18,
+      "text": "BeanPostProcessor works on instances."
+    },
+    {
+      "scene": 2,
+      "start": 5.18,
+      "end": 8.291417,
+      "text": "BeanFactoryPostProcessor works on metadata."
+    },
+    {
+      "scene": 3,
+      "start": 8.371417,
+      "end": 11.14,
+      "text": "Our before hook runs, then initialization."
+    },
+    {
+      "scene": 3,
+      "start": 11.14,
+      "end": 13.48,
+      "text": "After initialization, our processor returns"
+    },
+    {
+      "scene": 3,
+      "start": 13.48,
+      "end": 15.261167,
+      "text": "a compatible wrapper."
+    },
+    {
+      "scene": 4,
+      "start": 15.341167,
+      "end": 17.18,
+      "text": "The context exposes the wrapper"
+    },
+    {
+      "scene": 4,
+      "start": 17.18,
+      "end": 18.92,
+      "text": "through the same interface."
+    },
+    {
+      "scene": 4,
+      "start": 18.92,
+      "end": 20.82,
+      "text": "It delegates to the initialized target"
+    },
+    {
+      "scene": 4,
+      "start": 20.82,
+      "end": 22.523333,
+      "text": "and adds a prefix."
+    },
+    {
+      "scene": 5,
+      "start": 22.603333,
+      "end": 25.02,
+      "text": "Not every processor wraps beans."
+    },
+    {
+      "scene": 5,
+      "start": 25.02,
+      "end": 26.78,
+      "text": "Advanced proxy creation can happen"
+    },
+    {
+      "scene": 5,
+      "start": 26.78,
+      "end": 28.195542,
+      "text": "at other stages."
+    },
+    {
+      "scene": 6,
+      "start": 28.275542,
+      "end": 30.06,
+      "text": "Real context tests verify"
+    },
+    {
+      "scene": 6,
+      "start": 30.06,
+      "end": 32.58,
+      "text": "the replacement and delegation."
+    },
+    {
+      "scene": 6,
+      "start": 32.58,
+      "end": 34.34,
+      "text": "Follow the instance through initialization"
+    },
+    {
+      "scene": 6,
+      "start": 34.34,
+      "end": 35.885708,
+      "text": "to the caller."
+    },
+    {
+      "scene": 7,
+      "start": 37.885708,
+      "end": 38.976458,
+      "text": "Thanks for watching."
+    }
+  ],
+  "anchors": {
+    "distinction": {
+      "instance": 4.06,
+      "metadata": 7.24
+    },
+    "pipeline": {
+      "before": 8.52,
+      "initialization": 9.74,
+      "after": 11.14,
+      "returns": 12.84,
+      "wrapper": 14.26
+    },
+    "exposed": {
+      "context": 15.46,
+      "interface": 17.96,
+      "delegates": 19.06,
+      "prefix": 21.58
+    },
+    "boundaries": {
+      "not_every": 22.64,
+      "advanced": 25.02,
+      "stages": 27.2
+    },
+    "proof": {
+      "tests": 29.14,
+      "replacement": 30.5,
+      "delegation": 31.42,
+      "follow": 32.58,
+      "initialization": 33.76,
+      "caller": 34.98,
+      "complete": 35.29
+    }
+  },
+  "hold": [
+    35.885708,
+    37.885708
+  ],
+  "raw_zero_duration_words": [
+    {
+      "word": " Bean",
+      "start": 2.62,
+      "end": 2.62
+    }
+  ]
+}

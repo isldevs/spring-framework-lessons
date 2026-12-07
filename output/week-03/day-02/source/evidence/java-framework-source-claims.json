@@ -1,0 +1,772 @@
+{
+  "version": "6.2.11",
+  "license": "Apache-2.0; unmodified source headers and matching binary license/notices retained",
+  "snippets": [
+    {
+      "id": "pre-instantiation-boundary",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 516,
+      "line_end": 529,
+      "claim": "createBean may return a pre-instantiation result before entering doCreateBean; the illustrated doCreateBean route is an ordinary selected path.",
+      "lines": [
+        {
+          "number": 516,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 517,
+          "text": "\t\t\t// Give BeanPostProcessors a chance to return a proxy instead of the target bean instance."
+        },
+        {
+          "number": 518,
+          "text": "\t\t\tObject bean = resolveBeforeInstantiation(beanName, mbdToUse);"
+        },
+        {
+          "number": 519,
+          "text": "\t\t\tif (bean != null) {"
+        },
+        {
+          "number": 520,
+          "text": "\t\t\t\treturn bean;"
+        },
+        {
+          "number": 521,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 522,
+          "text": "\t\t}"
+        },
+        {
+          "number": 523,
+          "text": "\t\tcatch (Throwable ex) {"
+        },
+        {
+          "number": 524,
+          "text": "\t\t\tthrow new BeanCreationException(mbdToUse.getResourceDescription(), beanName,"
+        },
+        {
+          "number": 525,
+          "text": "\t\t\t\t\t\"BeanPostProcessor before instantiation of bean failed\", ex);"
+        },
+        {
+          "number": 526,
+          "text": "\t\t}"
+        },
+        {
+          "number": 527,
+          "text": ""
+        },
+        {
+          "number": 528,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 529,
+          "text": "\t\t\tObject beanInstance = doCreateBean(beanName, mbdToUse, args);"
+        }
+      ]
+    },
+    {
+      "id": "populate-and-initialize-exposed-object",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 603,
+      "line_end": 608,
+      "claim": "doCreateBean populates the target and assigns initializeBean's returned reference to exposedObject.",
+      "lines": [
+        {
+          "number": 603,
+          "text": "\t\t// Initialize the bean instance."
+        },
+        {
+          "number": 604,
+          "text": "\t\tObject exposedObject = bean;"
+        },
+        {
+          "number": 605,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 606,
+          "text": "\t\t\tpopulateBean(beanName, mbd, instanceWrapper);"
+        },
+        {
+          "number": 607,
+          "text": "\t\t\texposedObject = initializeBean(beanName, exposedObject, mbd);"
+        },
+        {
+          "number": 608,
+          "text": "\t\t}"
+        }
+      ]
+    },
+    {
+      "id": "early-reference-boundary",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 618,
+      "line_end": 628,
+      "claim": "An early singleton reference may adjust exposedObject in the circular-reference branch. This example does not exercise that branch.",
+      "lines": [
+        {
+          "number": 618,
+          "text": "\t\tif (earlySingletonExposure) {"
+        },
+        {
+          "number": 619,
+          "text": "\t\t\tObject earlySingletonReference = getSingleton(beanName, false);"
+        },
+        {
+          "number": 620,
+          "text": "\t\t\tif (earlySingletonReference != null) {"
+        },
+        {
+          "number": 621,
+          "text": "\t\t\t\tif (exposedObject == bean) {"
+        },
+        {
+          "number": 622,
+          "text": "\t\t\t\t\texposedObject = earlySingletonReference;"
+        },
+        {
+          "number": 623,
+          "text": "\t\t\t\t}"
+        },
+        {
+          "number": 624,
+          "text": "\t\t\t\telse if (!this.allowRawInjectionDespiteWrapping && hasDependentBean(beanName)) {"
+        },
+        {
+          "number": 625,
+          "text": "\t\t\t\t\tString[] dependentBeans = getDependentBeans(beanName);"
+        },
+        {
+          "number": 626,
+          "text": "\t\t\t\t\tSet<String> actualDependentBeans = CollectionUtils.newLinkedHashSet(dependentBeans.length);"
+        },
+        {
+          "number": 627,
+          "text": "\t\t\t\t\tfor (String dependentBean : dependentBeans) {"
+        },
+        {
+          "number": 628,
+          "text": "\t\t\t\t\t\tif (!removeSingletonIfCreatedForTypeCheckOnly(dependentBean)) {"
+        }
+      ]
+    },
+    {
+      "id": "returned-exposed-object",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 645,
+      "line_end": 655,
+      "claim": "After disposable-bean registration the selected creation path returns exposedObject, which may differ from the initial target.",
+      "lines": [
+        {
+          "number": 645,
+          "text": "\t\t// Register bean as disposable."
+        },
+        {
+          "number": 646,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 647,
+          "text": "\t\t\tregisterDisposableBeanIfNecessary(beanName, bean, mbd);"
+        },
+        {
+          "number": 648,
+          "text": "\t\t}"
+        },
+        {
+          "number": 649,
+          "text": "\t\tcatch (BeanDefinitionValidationException ex) {"
+        },
+        {
+          "number": 650,
+          "text": "\t\t\tthrow new BeanCreationException("
+        },
+        {
+          "number": 651,
+          "text": "\t\t\t\t\tmbd.getResourceDescription(), beanName, \"Invalid destruction signature\", ex);"
+        },
+        {
+          "number": 652,
+          "text": "\t\t}"
+        },
+        {
+          "number": 653,
+          "text": ""
+        },
+        {
+          "number": 654,
+          "text": "\t\treturn exposedObject;"
+        },
+        {
+          "number": 655,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "before-chain-result",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 424,
+      "line_end": 436,
+      "claim": "The before chain passes each non-null returned object to the next processor. A null return stops that chain and retains its preceding object.",
+      "lines": [
+        {
+          "number": 424,
+          "text": "\tpublic Object applyBeanPostProcessorsBeforeInitialization(Object existingBean, String beanName)"
+        },
+        {
+          "number": 425,
+          "text": "\t\t\tthrows BeansException {"
+        },
+        {
+          "number": 426,
+          "text": ""
+        },
+        {
+          "number": 427,
+          "text": "\t\tObject result = existingBean;"
+        },
+        {
+          "number": 428,
+          "text": "\t\tfor (BeanPostProcessor processor : getBeanPostProcessors()) {"
+        },
+        {
+          "number": 429,
+          "text": "\t\t\tObject current = processor.postProcessBeforeInitialization(result, beanName);"
+        },
+        {
+          "number": 430,
+          "text": "\t\t\tif (current == null) {"
+        },
+        {
+          "number": 431,
+          "text": "\t\t\t\treturn result;"
+        },
+        {
+          "number": 432,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 433,
+          "text": "\t\t\tresult = current;"
+        },
+        {
+          "number": 434,
+          "text": "\t\t}"
+        },
+        {
+          "number": 435,
+          "text": "\t\treturn result;"
+        },
+        {
+          "number": 436,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "after-chain-result",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 440,
+      "line_end": 452,
+      "claim": "The after chain passes each non-null returned object to the next processor. A null return stops that chain and retains its preceding object.",
+      "lines": [
+        {
+          "number": 440,
+          "text": "\tpublic Object applyBeanPostProcessorsAfterInitialization(Object existingBean, String beanName)"
+        },
+        {
+          "number": 441,
+          "text": "\t\t\tthrows BeansException {"
+        },
+        {
+          "number": 442,
+          "text": ""
+        },
+        {
+          "number": 443,
+          "text": "\t\tObject result = existingBean;"
+        },
+        {
+          "number": 444,
+          "text": "\t\tfor (BeanPostProcessor processor : getBeanPostProcessors()) {"
+        },
+        {
+          "number": 445,
+          "text": "\t\t\tObject current = processor.postProcessAfterInitialization(result, beanName);"
+        },
+        {
+          "number": 446,
+          "text": "\t\t\tif (current == null) {"
+        },
+        {
+          "number": 447,
+          "text": "\t\t\t\treturn result;"
+        },
+        {
+          "number": 448,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 449,
+          "text": "\t\t\tresult = current;"
+        },
+        {
+          "number": 450,
+          "text": "\t\t}"
+        },
+        {
+          "number": 451,
+          "text": "\t\treturn result;"
+        },
+        {
+          "number": 452,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "initialization-phases",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 1813,
+      "line_end": 1833,
+      "claim": "initializeBean invokes Aware callbacks, conditionally applies the before chain, invokes init methods, conditionally applies the after chain, and returns wrappedBean.",
+      "lines": [
+        {
+          "number": 1813,
+          "text": "\tprotected Object initializeBean(String beanName, Object bean, @Nullable RootBeanDefinition mbd) {"
+        },
+        {
+          "number": 1814,
+          "text": "\t\tinvokeAwareMethods(beanName, bean);"
+        },
+        {
+          "number": 1815,
+          "text": ""
+        },
+        {
+          "number": 1816,
+          "text": "\t\tObject wrappedBean = bean;"
+        },
+        {
+          "number": 1817,
+          "text": "\t\tif (mbd == null || !mbd.isSynthetic()) {"
+        },
+        {
+          "number": 1818,
+          "text": "\t\t\twrappedBean = applyBeanPostProcessorsBeforeInitialization(wrappedBean, beanName);"
+        },
+        {
+          "number": 1819,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1820,
+          "text": ""
+        },
+        {
+          "number": 1821,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 1822,
+          "text": "\t\t\tinvokeInitMethods(beanName, wrappedBean, mbd);"
+        },
+        {
+          "number": 1823,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1824,
+          "text": "\t\tcatch (Throwable ex) {"
+        },
+        {
+          "number": 1825,
+          "text": "\t\t\tthrow new BeanCreationException("
+        },
+        {
+          "number": 1826,
+          "text": "\t\t\t\t\t(mbd != null ? mbd.getResourceDescription() : null), beanName, ex.getMessage(), ex);"
+        },
+        {
+          "number": 1827,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1828,
+          "text": "\t\tif (mbd == null || !mbd.isSynthetic()) {"
+        },
+        {
+          "number": 1829,
+          "text": "\t\t\twrappedBean = applyBeanPostProcessorsAfterInitialization(wrappedBean, beanName);"
+        },
+        {
+          "number": 1830,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1831,
+          "text": ""
+        },
+        {
+          "number": 1832,
+          "text": "\t\treturn wrappedBean;"
+        },
+        {
+          "number": 1833,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "factory-metadata-contract",
+      "source_file": "java-framework-source-BeanFactoryPostProcessor.java",
+      "jar_entry": "org/springframework/beans/factory/config/BeanFactoryPostProcessor.java",
+      "source_sha256": "8c934dbd78fb3218f9deab0884e30851801cc5acdd8f744c9e2eea8d04b72307",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 31,
+      "line_end": 35,
+      "claim": "The BFPP API restricts this hook to definitions; touching bean instances can cause premature creation and side effects.",
+      "lines": [
+        {
+          "number": 31,
+          "text": " * <p>A {@code BeanFactoryPostProcessor} may interact with and modify bean"
+        },
+        {
+          "number": 32,
+          "text": " * definitions, but never bean instances. Doing so may cause premature bean"
+        },
+        {
+          "number": 33,
+          "text": " * instantiation, violating the container and causing unintended side effects."
+        },
+        {
+          "number": 34,
+          "text": " * If bean instance interaction is required, consider implementing"
+        },
+        {
+          "number": 35,
+          "text": " * {@link BeanPostProcessor} instead."
+        }
+      ]
+    },
+    {
+      "id": "factory-method-contract",
+      "source_file": "java-framework-source-BeanFactoryPostProcessor.java",
+      "jar_entry": "org/springframework/beans/factory/config/BeanFactoryPostProcessor.java",
+      "source_sha256": "8c934dbd78fb3218f9deab0884e30851801cc5acdd8f744c9e2eea8d04b72307",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 65,
+      "line_end": 73,
+      "claim": "postProcessBeanFactory receives ConfigurableListableBeanFactory for factory/definition changes. Read this intended metadata phase alongside early-creation caveats, not as proof no individual infrastructure bean exists.",
+      "lines": [
+        {
+          "number": 65,
+          "text": "\t/**"
+        },
+        {
+          "number": 66,
+          "text": "\t * Modify the application context's internal bean factory after its standard"
+        },
+        {
+          "number": 67,
+          "text": "\t * initialization. All bean definitions will have been loaded, but no beans"
+        },
+        {
+          "number": 68,
+          "text": "\t * will have been instantiated yet. This allows for overriding or adding"
+        },
+        {
+          "number": 69,
+          "text": "\t * properties even to eager-initializing beans."
+        },
+        {
+          "number": 70,
+          "text": "\t * @param beanFactory the bean factory used by the application context"
+        },
+        {
+          "number": 71,
+          "text": "\t * @throws org.springframework.beans.BeansException in case of errors"
+        },
+        {
+          "number": 72,
+          "text": "\t */"
+        },
+        {
+          "number": 73,
+          "text": "\tvoid postProcessBeanFactory(ConfigurableListableBeanFactory beanFactory) throws BeansException;"
+        }
+      ]
+    },
+    {
+      "id": "refresh-phase-order",
+      "source_file": "java-framework-source-AbstractApplicationContext.java",
+      "jar_entry": "org/springframework/context/support/AbstractApplicationContext.java",
+      "source_sha256": "79db2aff205f86d73e8ec10fd101303b0093c0ca66cd2c78ceca3105963645b5",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 607,
+      "line_end": 612,
+      "claim": "The refresh method invokes factory post-processors before calling registration of bean post-processors. This is phase ordering, not a universal claim about every individual creation event.",
+      "lines": [
+        {
+          "number": 607,
+          "text": "\t\t\t\tStartupStep beanPostProcess = this.applicationStartup.start(\"spring.context.beans.post-process\");"
+        },
+        {
+          "number": 608,
+          "text": "\t\t\t\t// Invoke factory processors registered as beans in the context."
+        },
+        {
+          "number": 609,
+          "text": "\t\t\t\tinvokeBeanFactoryPostProcessors(beanFactory);"
+        },
+        {
+          "number": 610,
+          "text": "\t\t\t\t// Register bean processors that intercept bean creation."
+        },
+        {
+          "number": 611,
+          "text": "\t\t\t\tregisterBeanPostProcessors(beanFactory);"
+        },
+        {
+          "number": 612,
+          "text": "\t\t\t\tbeanPostProcess.end();"
+        }
+      ]
+    },
+    {
+      "id": "factory-processor-invocation",
+      "source_file": "java-framework-source-PostProcessorRegistrationDelegate.java",
+      "jar_entry": "org/springframework/context/support/PostProcessorRegistrationDelegate.java",
+      "source_sha256": "a3ce0cb570b005954fdffeb6bbef9379b77217d80d1e75e5d1993cf57783303e",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 357,
+      "line_end": 366,
+      "claim": "The delegate dispatches postProcessBeanFactory for the selected factory post-processors.",
+      "lines": [
+        {
+          "number": 357,
+          "text": "\tprivate static void invokeBeanFactoryPostProcessors("
+        },
+        {
+          "number": 358,
+          "text": "\t\t\tCollection<? extends BeanFactoryPostProcessor> postProcessors, ConfigurableListableBeanFactory beanFactory) {"
+        },
+        {
+          "number": 359,
+          "text": ""
+        },
+        {
+          "number": 360,
+          "text": "\t\tfor (BeanFactoryPostProcessor postProcessor : postProcessors) {"
+        },
+        {
+          "number": 361,
+          "text": "\t\t\tStartupStep postProcessBeanFactory = beanFactory.getApplicationStartup().start(\"spring.context.bean-factory.post-process\")"
+        },
+        {
+          "number": 362,
+          "text": "\t\t\t\t\t.tag(\"postProcessor\", postProcessor::toString);"
+        },
+        {
+          "number": 363,
+          "text": "\t\t\tpostProcessor.postProcessBeanFactory(beanFactory);"
+        },
+        {
+          "number": 364,
+          "text": "\t\t\tpostProcessBeanFactory.end();"
+        },
+        {
+          "number": 365,
+          "text": "\t\t}"
+        },
+        {
+          "number": 366,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "processor-early-creation-warning",
+      "source_file": "java-framework-source-PostProcessorRegistrationDelegate.java",
+      "jar_entry": "org/springframework/context/support/PostProcessorRegistrationDelegate.java",
+      "source_sha256": "a3ce0cb570b005954fdffeb6bbef9379b77217d80d1e75e5d1993cf57783303e",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 227,
+      "line_end": 244,
+      "claim": "BPP discovery is followed by a checker warning about beans created during processor instantiation; such beans may miss the full chain. getBean instantiates a PriorityOrdered processor here.",
+      "lines": [
+        {
+          "number": 227,
+          "text": "\t\tString[] postProcessorNames = beanFactory.getBeanNamesForType(BeanPostProcessor.class, true, false);"
+        },
+        {
+          "number": 228,
+          "text": ""
+        },
+        {
+          "number": 229,
+          "text": "\t\t// Register BeanPostProcessorChecker that logs a warn message when"
+        },
+        {
+          "number": 230,
+          "text": "\t\t// a bean is created during BeanPostProcessor instantiation, i.e. when"
+        },
+        {
+          "number": 231,
+          "text": "\t\t// a bean is not eligible for getting processed by all BeanPostProcessors."
+        },
+        {
+          "number": 232,
+          "text": "\t\tint beanProcessorTargetCount = beanFactory.getBeanPostProcessorCount() + 1 + postProcessorNames.length;"
+        },
+        {
+          "number": 233,
+          "text": "\t\tbeanFactory.addBeanPostProcessor("
+        },
+        {
+          "number": 234,
+          "text": "\t\t\t\tnew BeanPostProcessorChecker(beanFactory, postProcessorNames, beanProcessorTargetCount));"
+        },
+        {
+          "number": 235,
+          "text": ""
+        },
+        {
+          "number": 236,
+          "text": "\t\t// Separate between BeanPostProcessors that implement PriorityOrdered,"
+        },
+        {
+          "number": 237,
+          "text": "\t\t// Ordered, and the rest."
+        },
+        {
+          "number": 238,
+          "text": "\t\tList<BeanPostProcessor> priorityOrderedPostProcessors = new ArrayList<>();"
+        },
+        {
+          "number": 239,
+          "text": "\t\tList<BeanPostProcessor> internalPostProcessors = new ArrayList<>();"
+        },
+        {
+          "number": 240,
+          "text": "\t\tList<String> orderedPostProcessorNames = new ArrayList<>();"
+        },
+        {
+          "number": 241,
+          "text": "\t\tList<String> nonOrderedPostProcessorNames = new ArrayList<>();"
+        },
+        {
+          "number": 242,
+          "text": "\t\tfor (String ppName : postProcessorNames) {"
+        },
+        {
+          "number": 243,
+          "text": "\t\t\tif (beanFactory.isTypeMatch(ppName, PriorityOrdered.class)) {"
+        },
+        {
+          "number": 244,
+          "text": "\t\t\t\tBeanPostProcessor pp = beanFactory.getBean(ppName, BeanPostProcessor.class);"
+        }
+      ]
+    },
+    {
+      "id": "processor-registration",
+      "source_file": "java-framework-source-PostProcessorRegistrationDelegate.java",
+      "jar_entry": "org/springframework/context/support/PostProcessorRegistrationDelegate.java",
+      "source_sha256": "a3ce0cb570b005954fdffeb6bbef9379b77217d80d1e75e5d1993cf57783303e",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 371,
+      "line_end": 382,
+      "claim": "The registration helper adds the selected BeanPostProcessor instances to the bean factory.",
+      "lines": [
+        {
+          "number": 371,
+          "text": "\tprivate static void registerBeanPostProcessors("
+        },
+        {
+          "number": 372,
+          "text": "\t\t\tConfigurableListableBeanFactory beanFactory, List<? extends BeanPostProcessor> postProcessors) {"
+        },
+        {
+          "number": 373,
+          "text": ""
+        },
+        {
+          "number": 374,
+          "text": "\t\tif (beanFactory instanceof AbstractBeanFactory abstractBeanFactory) {"
+        },
+        {
+          "number": 375,
+          "text": "\t\t\t// Bulk addition is more efficient against our CopyOnWriteArrayList there"
+        },
+        {
+          "number": 376,
+          "text": "\t\t\tabstractBeanFactory.addBeanPostProcessors(postProcessors);"
+        },
+        {
+          "number": 377,
+          "text": "\t\t}"
+        },
+        {
+          "number": 378,
+          "text": "\t\telse {"
+        },
+        {
+          "number": 379,
+          "text": "\t\t\tfor (BeanPostProcessor postProcessor : postProcessors) {"
+        },
+        {
+          "number": 380,
+          "text": "\t\t\t\tbeanFactory.addBeanPostProcessor(postProcessor);"
+        },
+        {
+          "number": 381,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 382,
+          "text": "\t\t}"
+        }
+      ]
+    }
+  ],
+  "scope": "Relevant 6.2.11 branches only. Runtime tests separately establish this lesson's selected ordinary target behavior. No claim that all processors create proxies, that no individual beans are created before all processor registration, that every bean uses the doCreateBean route, or that these excerpts show all lifecycle/annotation/proxy/destruction processing. No timing/performance result."
+}

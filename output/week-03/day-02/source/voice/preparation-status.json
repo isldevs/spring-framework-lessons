@@ -1,0 +1,17 @@
+{
+  "topic": "BeanPostProcessor",
+  "publication_date": "2026-12-01",
+  "fresh_generation": "PASS: seven fresh coherent whole utterances at1.02 for this lesson. No older-lesson audio, no slowdown/pitchshift/wordsplicing; no regeneration needed.",
+  "source_narration_sha256": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+  "duration_s": 39.22645833333333,
+  "asr": "Raw unprompted recognition retained: 82 reference / 87 observed tokens, 7 edits, 8.536585% raw WER. Only two compound-name spacing mappings documented.",
+  "alignment": "PASS:19actual observed-window captions of3\u20136words, exact script tokens, source edge clamping, SRT matches timing.",
+  "listening_acceptance": "Manual approval pending; no auditory quality/perceived-age acceptance claimed.",
+  "reading_hold_s": [
+    35.885708,
+    37.885708
+  ],
+  "complete_overview_cue_s": 35.29,
+  "objective_source_verification": "PASS: current-verification.json",
+  "environment_model_asr_and_license_verification": "PASS: current-environment-check.json"
+}

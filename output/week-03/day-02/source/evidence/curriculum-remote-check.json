@@ -1,0 +1,27 @@
+{
+  "record_date": "2026-12-07",
+  "requested_filename": "78_WEEK_OVERVIEW.md",
+  "remote_repository": "isldevs/spring-framework-lessons",
+  "remote_ref": "master",
+  "remote_tree_sha": "5b2283b61584270edec76e4f59cc91d927e98576",
+  "remote_tree_entries": 6530,
+  "remote_tree_truncated": false,
+  "remote_curriculum_matches": [],
+  "broad_search_candidates": [
+    "output/week-03/day-01/source/evidence/curriculum-local-check.json",
+    "output/week-03/day-01/source/evidence/curriculum-remote-check.json",
+    "output/week-03/day-01/source/evidence/java-doc-beans-overview.html",
+    "output/week-03/day-01/source/evidence/java-doc-beans-overview.txt"
+  ],
+  "broad_candidate_interpretation": "Only prior curriculum search evidence and Spring beans-overview documentation were found; none is the requested curriculum Markdown file.",
+  "fetch_file_result": {
+    "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+    "error_code": "NOT_FOUND",
+    "error_data": {
+      "message": "Not Found",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "404"
+    }
+  },
+  "preservation": "No curriculum file was created, edited, renamed or replaced. The explicit locked prompt is production authority for BeanPostProcessor, 2026-12-01, proposed 19:00 Asia/Phnom_Penh. Missing original document remains a curriculum-verification limitation."
+}

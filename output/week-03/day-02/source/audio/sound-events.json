@@ -1,0 +1,38 @@
+[
+  {
+    "time_seconds": 8.52,
+    "purpose": "Before-initialization callback reaches the target",
+    "frequency_hz": 440,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 9.74,
+    "purpose": "Initialization callback completes",
+    "frequency_hz": 523.251,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 14.26,
+    "purpose": "Compatible wrapper returned by after hook",
+    "frequency_hz": 659.255,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 19.06,
+    "purpose": "Wrapper delegates to same initialized original",
+    "frequency_hz": 587.33,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 29.14,
+    "purpose": "Actual JUnit verification revealed",
+    "frequency_hz": 698.456,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 35.29,
+    "purpose": "Completed initialization-to-caller overview",
+    "frequency_hz": 783.991,
+    "duration_seconds": 0.22
+  }
+]

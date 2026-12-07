@@ -1,0 +1,25 @@
+[
+  {
+    "tag": "replace",
+    "expected": [
+      "beanpostprocessor"
+    ],
+    "observed": [
+      "bean",
+      "post",
+      "processor"
+    ]
+  },
+  {
+    "tag": "replace",
+    "expected": [
+      "beanfactorypostprocessor"
+    ],
+    "observed": [
+      "bean",
+      "factory",
+      "post",
+      "processor"
+    ]
+  }
+]

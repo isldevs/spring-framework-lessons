@@ -1,0 +1,16 @@
+{
+  "topic": "BeanPostProcessor",
+  "theme": "Bean Lifecycle",
+  "publication_date": "2026-12-01",
+  "proposed_time": "19:00 Asia/Phnom_Penh",
+  "phrases": [
+    "Spring can change your bean before you use it.",
+    "BeanPostProcessor works on instances. BeanFactoryPostProcessor works on metadata.",
+    "Our before hook runs, then initialization. After initialization, our processor returns a compatible wrapper.",
+    "The context exposes the wrapper through the same interface. It delegates to the initialized target and adds a prefix.",
+    "Not every processor wraps beans. Advanced proxy creation can happen at other stages.",
+    "Real context tests verify the replacement and delegation. Follow the instance through initialization to the caller.",
+    "Thanks for watching."
+  ],
+  "status": "Original script prepared; actual replacement/instance lifecycle tests must pass before claims are accepted."
+}

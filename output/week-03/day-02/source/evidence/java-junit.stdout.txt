@@ -1,0 +1,34 @@
+factory callback saw definition: true
+factory callback saw target singleton: false
+factory attribute: metadata-only
+lifecycle order: constructed > before-init > initialized > after-init > wrapper-created > caller-received-wrapper > wrapper-call > target-call
+context exposes wrapper: true
+wrapper delegates same original: true
+before init initialized: false
+after init initialized: true
+wrapper use result: wrapped:hello
+wrapper and target calls: 1, 1
+non-target unchanged: true
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  └─ PostProcessorTest ✔
+│     ├─ factoryProcessorChangesMetadataBeforeTargetSingletonExists() ✔
+│     ├─ exposesCompatibleWrapperAfterInitializationAndDelegatesToOriginal() ✔
+│     └─ leavesNonTargetBeanUnchanged() ✔
+└─ JUnit Vintage ✔
+
+Test run finished after 686 ms
+[         4 containers found      ]
+[         0 containers skipped    ]
+[         4 containers started    ]
+[         0 containers aborted    ]
+[         4 containers successful ]
+[         0 containers failed     ]
+[         3 tests found           ]
+[         0 tests skipped         ]
+[         3 tests started         ]
+[         0 tests aborted         ]
+[         3 tests successful      ]
+[         0 tests failed          ]
+

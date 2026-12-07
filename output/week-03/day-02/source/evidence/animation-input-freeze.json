@@ -1,0 +1,11 @@
+{
+  "source/animation/render.py": "5c995a913e5006a4ddf8b311a9f66b846e1870d2ef96b6c2bb9bcb6dbb7d8079",
+  "source/animation/assets/Inter-Variable.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+  "source/timing.json": "b32344b7aa889ee7da2cd1b4c3e3c6d6d9b7ccf1ac53a90d254a2bfdc1a38ff2",
+  "source/script-input.json": "b2383108fdbe22d4559903002a6b67060360df27fa9edc57c12cb95eb64fc2c7",
+  "narration.wav": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+  "subtitles.srt": "6da9697d96ab61e6154264c39762bfbf2538fadbe37131e3229561845f979025",
+  "cover.png": "ebef33ac07ba2a0650ad23daa62699407927a332e49e12c57792abefe554a4bc",
+  "thumbnail-style.json": "150e3f47950c103baabaa3452cabf9fc5a29b9b89e7ca1e1d7c128ad601cf7a4",
+  "subtitle-style.json": "7b0ad9f69a73f0f218a6ba9e2bbe5c63ea4d5f4177cd3042fbcc04724a5d6f4c"
+}

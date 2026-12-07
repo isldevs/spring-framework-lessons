@@ -1,0 +1,3 @@
+The caller receives the reference returned by our after-initialization hook: a compatible wrapper that delegates to the initialized target.
+
+This example uses a handwritten wrapper, not a JDK or CGLIB proxy. Not every BeanPostProcessor wraps beans. BeanFactoryPostProcessor is different: it works on bean-factory metadata.

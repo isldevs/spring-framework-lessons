@@ -1,0 +1,97 @@
+{
+  "scope": "Current local model/style/ASR/cache/license and installed dependency verification; no listening claim.",
+  "model_and_style_bank": [
+    {
+      "path": "models/kokoro-v1.0.onnx",
+      "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+      "pass": true
+    },
+    {
+      "path": "models/voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "pass": true
+    }
+  ],
+  "asr_snapshot": [
+    {
+      "path": "config.json",
+      "sha256": "666a9605530ac1f61fa8177f3702b4dacec9966749e42610839fcc32661d5fae",
+      "pass": true
+    },
+    {
+      "path": "model.bin",
+      "sha256": "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a",
+      "pass": true
+    },
+    {
+      "path": "tokenizer.json",
+      "sha256": "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df",
+      "pass": true
+    },
+    {
+      "path": "vocabulary.txt",
+      "sha256": "ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf",
+      "pass": true
+    }
+  ],
+  "license_files": [
+    {
+      "path": "licenses/Kokoro-82M-model-card.md",
+      "sha256": "91dcabced89db6f109b8786642f50402d3ee87450e8189589b6f85520e7f4d78",
+      "pass": true
+    },
+    {
+      "path": "licenses/Kokoro-82M-voices.md",
+      "sha256": "ec7e4941ad7e194af61e3455928528a9ff5360c7c505e412efab27d6a69ea106",
+      "pass": true
+    },
+    {
+      "path": "licenses/Kokoro-LICENSE.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "pass": true
+    },
+    {
+      "path": "licenses/Whisper-LICENSE.txt",
+      "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+      "pass": true
+    },
+    {
+      "path": "licenses/faster-whisper-LICENSE.txt",
+      "sha256": "af6798135e729f8aa6c853936d037dfdea449734d26b8ea6a89805fca758c0d5",
+      "pass": true
+    },
+    {
+      "path": "licenses/faster-whisper-small.en-model-card.md",
+      "sha256": "c87ff776137c2ecb30ee3b324b4cf5f38abf9423464613641ee45430bf580851",
+      "pass": true
+    },
+    {
+      "path": "licenses/kokoro-onnx-LICENSE.txt",
+      "sha256": "f61fdd0217de9ece8fa699912848d91187d84879fc2e689f0906d0c1299e955e",
+      "pass": true
+    },
+    {
+      "path": "licenses/kokoro-onnx-README.md",
+      "sha256": "26c1abe64de52f1c22fe17e95b45c5aa3767604ab704ee851994d22c7c4e6582",
+      "pass": true
+    },
+    {
+      "path": "licenses/model-release.json",
+      "sha256": "2d2e1b3b4afdaa332439b930597fef6faf464a6776ec203872ba8408406bf7ad",
+      "pass": true
+    }
+  ],
+  "dependency_freeze_matches_lock": true,
+  "actual_environment_freeze_sha256": "782d15f8a397e3b298c2abde471ff4883d3ee0a00eef223094e0508b67e4ea81",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "versions": {
+    "kokoro-onnx": "0.6.1",
+    "onnxruntime": "1.31.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "faster-whisper": "1.2.1",
+    "librosa": "1.0.1",
+    "huggingface-hub": "2.4.0"
+  }
+}

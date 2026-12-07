@@ -1,0 +1,85 @@
+{
+  "changes": [
+    {
+      "tag": "replace",
+      "expected": [
+        "beanpostprocessor"
+      ],
+      "observed": [
+        "bean",
+        "post",
+        "processor"
+      ]
+    },
+    {
+      "tag": "replace",
+      "expected": [
+        "beanfactorypostprocessor"
+      ],
+      "observed": [
+        "bean",
+        "factory",
+        "post",
+        "processor"
+      ]
+    }
+  ],
+  "mapping_windows": [
+    {
+      "tag": "replace",
+      "expected": [
+        "beanpostprocessor"
+      ],
+      "observed": [
+        "bean",
+        "post",
+        "processor"
+      ],
+      "start": 2.62,
+      "end": 3.4,
+      "timing": "Union of actual compound-word ASR windows; no split or estimated subword timing."
+    },
+    {
+      "tag": "replace",
+      "expected": [
+        "beanfactorypostprocessor"
+      ],
+      "observed": [
+        "bean",
+        "factory",
+        "post",
+        "processor"
+      ],
+      "start": 5.18,
+      "end": 6.56,
+      "timing": "Union of actual compound-word ASR windows; no split or estimated subword timing."
+    }
+  ],
+  "raw_asr_score_unchanged": true,
+  "narration_sha256": "600864ec2b79895eec780549ffc67b6dc6b8523a29280b003b42e0344cbb185a",
+  "caption_count": 19,
+  "caption_word_range": [
+    3,
+    6
+  ],
+  "display_minimum_caption_duration_seconds": 1.0907499999999999,
+  "raw_zero_duration_words": [
+    {
+      "word": " Bean",
+      "start": 2.62,
+      "end": 2.62
+    }
+  ],
+  "raw_thanks_word": [
+    {
+      "word": " Thanks",
+      "start": 37.58,
+      "end": 38.04,
+      "probability": 0.9844555854797363
+    }
+  ],
+  "actual_thanks_segment_start": 37.885708,
+  "sample_edge_clamping": "Caption/anchor outer bounds use exact source segment samples. Raw ASR is unchanged, including its approximate outro onset inside the intentional reading hold and a zero-duration Bean token inside the compound name.",
+  "anchor_semantics": "Observed ASR word onsets/endings for instance/metadata distinction, before/init/after callbacks, wrapper return/exposure/delegation, advanced-boundary qualification and test proof. Explanatory edit cues, not Spring runtime/performance measurements.",
+  "perceptual_acceptance": "Manual approval pending; no auditory acceptance performed."
+}

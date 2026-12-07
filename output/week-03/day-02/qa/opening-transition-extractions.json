@@ -1,0 +1,71 @@
+{
+  "master_sha256": "a119e905c960e3ad5d0f80a3e599a3f8fe34196b92c5277fa4c205af58948800",
+  "frames": [
+    {
+      "seconds": 1.25,
+      "command": [
+        "ffmpeg",
+        "-v",
+        "error",
+        "-ss",
+        "1.25",
+        "-i",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/video.mp4",
+        "-frames:v",
+        "1",
+        "-update",
+        "1",
+        "-y",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/qa/opening-transition-1.25.png"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "path": "qa/opening-transition-1.25.png",
+      "sha256": "8bf27b56a9979f59da5f3067c61a4c383a8598ec7c1de2eaf94350f6f3febd0f"
+    },
+    {
+      "seconds": 1.5,
+      "command": [
+        "ffmpeg",
+        "-v",
+        "error",
+        "-ss",
+        "1.5",
+        "-i",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/video.mp4",
+        "-frames:v",
+        "1",
+        "-update",
+        "1",
+        "-y",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/qa/opening-transition-1.5.png"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "path": "qa/opening-transition-1.5.png",
+      "sha256": "c3cd00b118570655853649d62291dc6c2036ccb54c75e15d34794a457dce0c11"
+    },
+    {
+      "seconds": 1.75,
+      "command": [
+        "ffmpeg",
+        "-v",
+        "error",
+        "-ss",
+        "1.75",
+        "-i",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/video.mp4",
+        "-frames:v",
+        "1",
+        "-update",
+        "1",
+        "-y",
+        "/workspace/spring-framework-lessons/output/week-03/day-02/qa/opening-transition-1.75.png"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "path": "qa/opening-transition-1.75.png",
+      "sha256": "e7f21c4f8e2ae00a8e022396ce9a9a9b00d3aacf493b91d761a154876a64ea87"
+    }
+  ]
+}

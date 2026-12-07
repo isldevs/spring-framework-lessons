@@ -1,0 +1,14 @@
+events before lookup: 5
+exposed class: WrappedMessageService
+exposed is original: false
+wrapper delegates original: true
+before init initialized: false
+after init initialized: true
+use result: wrapped:hello
+wrapper calls: 1
+target calls: 1
+trace: constructed > before-init > initialized > after-init > wrapper-created > caller-received-wrapper > wrapper-call > target-call
+factory callback saw definition: true
+factory callback saw target singleton: false
+factory attribute: metadata-only
+non-target unchanged: true
