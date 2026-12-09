@@ -1,0 +1,17 @@
+{
+  "topic": "@PostConstruct",
+  "publication_date": "2026-12-02",
+  "fresh_generation": "PASS: seven fresh coherent whole utterances at1.02; no older-lesson audio, slowdown, pitchshift or isolated-word splice.",
+  "source_narration_sha256": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+  "duration_s": 39.040416666666665,
+  "asr": "76reference/79observed tokens,6edits,7.894737%rawWER, unchanged.",
+  "alignment": "PASS:15observed-window3\u20137wordcues; exactscript/SRT and sampleedges; 3documented mappings.",
+  "listening_acceptance": "Manual listening approval pending. Actual naturalness, terminology pronunciation, rhythm and perceived younger-to-middle-adult age are unverified; no auditory approval is claimed. Root audio-input probe record: [omitted 1 audio items ...]",
+  "reading_hold_s": [
+    35.699667,
+    37.699667
+  ],
+  "complete_overview_cue_s": 35.17,
+  "objective_source_verification": "PASS:current-verification.json",
+  "environment_verification": "PASS:current-environment-check.json"
+}

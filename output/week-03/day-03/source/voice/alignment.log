@@ -1,0 +1,155 @@
+{
+  "duration": 39.040416666666665,
+  "caption_count": 15,
+  "minimum_caption_seconds": 1.0907499999999999,
+  "captions": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 1.62,
+      "text": "Your constructor and PostConstruct"
+    },
+    {
+      "scene": 1,
+      "start": 1.62,
+      "end": 3.218042,
+      "text": "run at different times."
+    },
+    {
+      "scene": 2,
+      "start": 3.298042,
+      "end": 6.64,
+      "text": "Here, the constructor runs before setter injection."
+    },
+    {
+      "scene": 2,
+      "start": 6.64,
+      "end": 9.762708,
+      "text": "Spring then supplies our configuration dependency."
+    },
+    {
+      "scene": 3,
+      "start": 9.842708,
+      "end": 12.66,
+      "text": "Spring invokes the Jakarta PostConstruct callback"
+    },
+    {
+      "scene": 3,
+      "start": 12.66,
+      "end": 15.572167,
+      "text": "to validate our injected configuration."
+    },
+    {
+      "scene": 4,
+      "start": 15.652167,
+      "end": 19.02,
+      "text": "Invalid configuration fails initialization."
+    },
+    {
+      "scene": 4,
+      "start": 19.02,
+      "end": 21.68775,
+      "text": "Valid configuration lets startup continue."
+    },
+    {
+      "scene": 5,
+      "start": 21.76775,
+      "end": 24.38,
+      "text": "The whole application may not be ready."
+    },
+    {
+      "scene": 5,
+      "start": 24.38,
+      "end": 26.76,
+      "text": "Transactional proxy advice is not guaranteed"
+    },
+    {
+      "scene": 5,
+      "start": 26.76,
+      "end": 28.333375,
+      "text": "during this callback."
+    },
+    {
+      "scene": 6,
+      "start": 28.413375,
+      "end": 30.02,
+      "text": "Real context tests verify"
+    },
+    {
+      "scene": 6,
+      "start": 30.02,
+      "end": 32.78,
+      "text": "the order and both outcomes."
+    },
+    {
+      "scene": 6,
+      "start": 32.78,
+      "end": 35.699667,
+      "text": "Construct, inject, validate, then use the bean."
+    },
+    {
+      "scene": 7,
+      "start": 37.699667,
+      "end": 38.790417,
+      "text": "Thanks for watching."
+    }
+  ],
+  "anchors": {
+    "construction": {
+      "constructor": 3.8,
+      "setter": 5.12,
+      "supplies": 6.9,
+      "dependency": 8.36
+    },
+    "callback": {
+      "invokes": 10.16,
+      "jakarta": 10.88,
+      "postconstruct": 11.26,
+      "validate": 13.0,
+      "injected": 13.74,
+      "configuration": 14.22
+    },
+    "outcomes": {
+      "invalid": 15.7,
+      "fails": 16.78,
+      "valid": 19.02,
+      "startup": 20.14,
+      "continue": 20.58
+    },
+    "boundaries": {
+      "whole": 21.86,
+      "application": 22.12,
+      "ready": 23.5,
+      "transactional": 24.38,
+      "not": 25.94,
+      "callback": 27.4
+    },
+    "proof": {
+      "tests": 29.18,
+      "order": 30.42,
+      "outcomes": 31.22,
+      "construct": 32.78,
+      "inject": 33.16,
+      "validate": 34.0,
+      "use": 34.46,
+      "bean": 34.88,
+      "complete": 35.17
+    }
+  },
+  "hold": [
+    35.699667,
+    37.699667
+  ],
+  "raw_zero_duration_words": [
+    {
+      "word": " Valid",
+      "start": 19.02,
+      "end": 19.02
+    },
+    {
+      "word": " Construct,",
+      "start": 32.78,
+      "end": 32.78
+    }
+  ]
+}

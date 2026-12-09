@@ -1,0 +1,58 @@
+{
+  "word_distinctions": {
+    "Spring": "spɹˈɪŋ",
+    "bean": "bˈiːn",
+    "PostConstruct": "pˈoʊst kˈɑːnstɹʌkt",
+    "Jakarta": "dʒɐkˈɑːɹɾə",
+    "post-processor": "pˈoʊstpɹˈɑːsɛsɚ",
+    "constructor": "kənstɹˈʌktɚ",
+    "setter injection": "sˈɛɾɚɹ ɪndʒˈɛkʃən",
+    "configuration": "kənfˌɪɡjɚɹˈeɪʃən",
+    "transactional proxy advice": "tɹænsˈækʃənəl pɹˈɑːksi ɐdvˈaɪs",
+    "Thanks for watching.": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "text": "Your constructor and PostConstruct run at different times.",
+      "phonemes": "jʊɹ kənstɹˈʌktɚ ænd pˈoʊst kˈɑːnstɹʌkt ɹˈʌn æt dˈɪfɹənt tˈaɪmz.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 2,
+      "text": "Here, the constructor runs before setter injection. Spring then supplies our configuration dependency.",
+      "phonemes": "hˈɪɹ, ðə kənstɹˈʌktɚ ɹˈʌnz bᵻfˌɔːɹ sˈɛɾɚɹ ɪndʒˈɛkʃən. spɹˈɪŋ ðˈɛn səplˈaɪz ˌaʊɚ kənfˌɪɡjɚɹˈeɪʃən dᵻpˈɛndənsi.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 3,
+      "text": "Spring invokes the Jakarta PostConstruct callback to validate our injected configuration.",
+      "phonemes": "spɹˈɪŋ ɪnvˈoʊks ðə dʒɐkˈɑːɹɾə pˈoʊst kˈɑːnstɹʌkt kˈɔːlbæk tə vˈælᵻdˌeɪt ˌaʊɚɹ ɪndʒˈɛktᵻd kənfˌɪɡjɚɹˈeɪʃən.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 4,
+      "text": "Invalid configuration fails initialization. Valid configuration lets startup continue.",
+      "phonemes": "ɪnvˈælɪd kənfˌɪɡjɚɹˈeɪʃən fˈeɪlz ɪnˌɪʃəlᵻzˈeɪʃən. vˈælɪd kənfˌɪɡjɚɹˈeɪʃən lˈɛts stˈɑːɹɾʌp kəntˈɪnjuː.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 5,
+      "text": "Other beans may still be uninitialized. Transactional proxy advice is not guaranteed during this callback.",
+      "phonemes": "ˈʌðɚ bˈiːnz mˈeɪ stˈɪl biː ˌʌnɪnˈɪʃəlˌaɪzd. tɹænsˈækʃənəl pɹˈɑːksi ɐdvˈaɪs ɪz nˌɑːt ɡˌæɹəntˈiːd dˈʊɹɹɪŋ ðɪs kˈɔːlbæk.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 6,
+      "text": "Real context tests verify the order and both outcomes. Construct, inject, validate, then use the bean.",
+      "phonemes": "ɹˈiːəl kˈɑːntɛkst tˈɛsts vˈɛɹᵻfˌaɪ ðɪ ˈɔːɹdɚ ænd bˈoʊθ ˈaʊtkʌmz. kˈɑːnstɹʌkt, ɪndʒˈɛkt, vˈælᵻdˌeɪt, ðˈɛn jˈuːz ðə bˈiːn.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 7,
+      "text": "Thanks for watching.",
+      "phonemes": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ.",
+      "inference_batches": 1
+    }
+  ]
+}

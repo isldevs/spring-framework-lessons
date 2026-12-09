@@ -1,0 +1,93 @@
+{
+  "claims": [
+    {
+      "id": "jakarta-namespace",
+      "claim": "Use jakarta.annotation.PostConstruct for this modern Spring example; include the matching annotation API on the classpath.",
+      "source": "postconstruct-reference",
+      "excerpt": "As of Jakarta EE 9, the package lives in jakarta.annotation now.",
+      "source_url": "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/postconstruct-and-predestroy-annotations.html",
+      "source_html_sha256": "c9ef8cfa5f9d0231d763f024e66ac2f721724808d52921e51ce23685d714331a",
+      "source_text_sha256": "655c3b5bcce1389d5dae89f8c68198ed29066567678424068e5cc48fa1c870d4",
+      "version_scope": "official current reference; unversioned",
+      "excerpt_words": 11
+    },
+    {
+      "id": "processor-registration",
+      "claim": "The documented standard support uses registered CommonAnnotationBeanPostProcessor; this AnnotationConfigApplicationContext provides annotation infrastructure with Jakarta API present.",
+      "source": "postconstruct-reference",
+      "excerpt": "Provided that the CommonAnnotationBeanPostProcessor is registered within the Spring ApplicationContext",
+      "source_url": "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/postconstruct-and-predestroy-annotations.html",
+      "source_html_sha256": "c9ef8cfa5f9d0231d763f024e66ac2f721724808d52921e51ce23685d714331a",
+      "source_text_sha256": "655c3b5bcce1389d5dae89f8c68198ed29066567678424068e5cc48fa1c870d4",
+      "version_scope": "official current reference; unversioned",
+      "excerpt_words": 10
+    },
+    {
+      "id": "after-dependency-injection",
+      "claim": "The annotation callback follows dependency injection for this bean; it is not a global all-beans-ready event.",
+      "source": "jakarta-postconstruct-api",
+      "excerpt": "The PostConstruct annotation is used on a method that needs to be executed after dependency injection is done",
+      "source_url": "https://jakarta.ee/specifications/annotations/2.1/apidocs/jakarta.annotation/jakarta/annotation/PostConstruct.html",
+      "source_html_sha256": "9a10efa729bc25ad93ba8b962c0fa468892e4e8b995760dcb673ec2965c1fab8",
+      "source_text_sha256": "7d37030c098234824a8ebc46a226c5ba1bc0a25a0b9ce1980de20888b8b874f5",
+      "version_scope": "version-pinned Jakarta Annotations2.1 API",
+      "excerpt_words": 18
+    },
+    {
+      "id": "before-service",
+      "claim": "The callback performs initialization before this class is put into service.",
+      "source": "jakarta-postconstruct-api",
+      "excerpt": "This method must be invoked before the class is put into service.",
+      "source_url": "https://jakarta.ee/specifications/annotations/2.1/apidocs/jakarta.annotation/jakarta/annotation/PostConstruct.html",
+      "source_html_sha256": "9a10efa729bc25ad93ba8b962c0fa468892e4e8b995760dcb673ec2965c1fab8",
+      "source_text_sha256": "7d37030c098234824a8ebc46a226c5ba1bc0a25a0b9ce1980de20888b8b874f5",
+      "version_scope": "version-pinned Jakarta Annotations2.1 API",
+      "excerpt_words": 12
+    },
+    {
+      "id": "configuration-validation",
+      "claim": "A small injected-configuration validation is an appropriate initialization example; avoid starting cross-bean work here.",
+      "source": "lifecycle-reference",
+      "excerpt": "Such individual initialization methods are only meant for validating the configuration state",
+      "source_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html",
+      "source_html_sha256": "e008924a9dd2efe037323b9805ba8b1ddda0a1974d8f154fea08ee3292cb8818",
+      "source_text_sha256": "f2efa30f60a100d9a83cd56caba802d9c2bc18ca55ddc90de49c24c77f835079",
+      "version_scope": "official current reference; unversioned",
+      "excerpt_words": 12
+    },
+    {
+      "id": "callback-order",
+      "claim": "When distinct initialization mechanisms coexist, PostConstruct precedes InitializingBean.afterPropertiesSet and a custom init method; this demo uses the annotation.",
+      "source": "lifecycle-reference",
+      "excerpt": "Methods annotated with @PostConstruct afterPropertiesSet() as defined by the InitializingBean callback interface A custom configured init() method",
+      "source_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html",
+      "source_html_sha256": "e008924a9dd2efe037323b9805ba8b1ddda0a1974d8f154fea08ee3292cb8818",
+      "source_text_sha256": "f2efa30f60a100d9a83cd56caba802d9c2bc18ca55ddc90de49c24c77f835079",
+      "version_scope": "official current reference; unversioned",
+      "excerpt_words": 17
+    },
+    {
+      "id": "transactional-proxy-boundary",
+      "claim": "Do not assume proxy-based transactional advice is active in PostConstruct; the example does not assert transaction behavior.",
+      "source": "transaction-reference",
+      "excerpt": "you should not rely on this feature in your initialization code",
+      "source_url": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html",
+      "source_html_sha256": "735b3cf6ec12b009fc476211114219f62907a025072c6ec0316f1b77ae6040a7",
+      "source_text_sha256": "9df4c2f478cd971e82b46d962db9ae16c009624f40d492370663b12cf07d6991",
+      "version_scope": "official current reference; unversioned",
+      "excerpt_words": 11
+    },
+    {
+      "id": "inherited-annotation-processing",
+      "claim": "CommonAnnotationBeanPostProcessor inherits the initialization annotation mechanism from InitDestroyAnnotationBeanPostProcessor.",
+      "source": "common-annotation-api",
+      "excerpt": "through inheriting from InitDestroyAnnotationBeanPostProcessor with pre-configured annotation types.",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/CommonAnnotationBeanPostProcessor.html",
+      "source_html_sha256": "6eca017a08e145c3e9f29b27ec12861a6bf6f8fe2d3ce9ea6ab8614fe4d85ced",
+      "source_text_sha256": "c13ea59bb50a0dd4eaad45b5838414df88a6dd5a4c56a5362d52cf297486570e",
+      "version_scope": "version-pinned 6.2.11 API",
+      "excerpt_words": 8
+    }
+  ],
+  "scope": "Eight bounded claims validated against six fresh official pages. Spring API is pinned6.2.11 and Jakarta API2.1; current unversioned Spring references are identified separately. The normal setter-injected managed target path is not global application readiness or a proxy/transaction guarantee. Exact framework source and independent runtime tests establish separate evidence."
+}

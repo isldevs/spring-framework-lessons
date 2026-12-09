@@ -1,0 +1,8 @@
+{
+  "checked_utc": "2026-12-09T06:05:08.685122+00:00",
+  "source_hook_file": "source/voice/segments/01.wav",
+  "source_hook_sha256": "86319c694e3e0ed15dfcff10c71c8a080190a2723abe19bea741652948f9fcc8",
+  "submission": "Actual full fresh hook converted by FFmpeg to16kmonoPCM16WAV and forwarded through functions.audio",
+  "observed_model_view_response": "[omitted 1 audio items ...]",
+  "scope": "No listenable audio exposed to this review. No auditory approval or explicit unsupported-error cause inferred from the omission. Manual voice-quality approval pending."
+}

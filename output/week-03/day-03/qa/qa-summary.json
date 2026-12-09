@@ -1,0 +1,377 @@
+{
+  "status": "PASS objective encoded-media and source checks; auditory approval pending manual listening",
+  "video_sha256": "fa3b40351287f99eefce8013c1e591530c8d8b96e25a00edc34d8fc12490113a",
+  "video_bytes": 2244727,
+  "validated_file_sha256": {
+    "source/timing.json": "c1d2130d8f9bc71db437ac7365482eaf4fd126b11cb85b04a57474b57b8a5d53",
+    "source/script-input.json": "5c0e2160d8014615fcf30691c718e45e2dab9e1ba5e158607c78b51dcdbb4515",
+    "source/animation/render.py": "50ea93ef9e7d659653e1e0749e6f6aa7311928327907635836780e8dfdb6f77e",
+    "subtitles.srt": "5610e3601eb3e694ea24a57fcddd74302cb7eaf2d616b704c483e34f35920dbe",
+    "narration.wav": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+    "cover.png": "51413875ab3dfaea178c0a0a8423c30309070461cba99e7bb0b1ee8bfa7ec793",
+    "source/voice/asr-summary.json": "c74cc438a5a183d4e45720a6f7dffe04077b88f0b6fa601c9c79928ba8e997f1",
+    "source/voice/asr.json": "fa7547f4cbee7e9822a5e83a29845a9c0352b07025f63b026205b36219fc66a3",
+    "source/voice/alignment-mappings.json": "ae64fda7a2634a637b6e35ca91bf26b305851545c183f8b868999224abb12e1d",
+    "source/voice/alignment-provenance.json": "2ba5c0f0f20f397d7b639f37278f256fe170adeba5cad086df9179ec543c0cba",
+    "source/voice/qa-metrics.json": "c8b5ecf224f90bc0ead1e527a966877fdf2205e90f3314cdd123164796538fe4",
+    "thumbnail-style.json": "020b4a9465daff522962217b3862553b16c364e5536bb86a9dc6913fea4a90f2",
+    "subtitle-style.json": "7b0ad9f69a73f0f218a6ba9e2bbe5c63ea4d5f4177cd3042fbcc04724a5d6f4c",
+    "source/animation/assets/Inter-Variable.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+    "source/animation/assets/DejaVuSansMono.ttf": "54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8",
+    "source/evidence/java-verification-result.json": "6f9ead3b595a2bd07dce088dc4e5e76332af8cc5f568dc09211f505fac6be226",
+    "source/evidence/java-source-hashes.sha256": "035a9d1bfb053da7eba61148104f5b6c4ccb2fd887c3b78163a1ad9c266f613d",
+    "source/evidence/java-junit.stdout.txt": "d570ce047c345b3f0e45de9346c39e74d28fc8fa63688ebe57e9709161610f58",
+    "source/evidence/java-application.stdout.txt": "65da5ea74638735f83390cc29de086205ad61c047fcc2b1d372d5edc56f14954",
+    "source/evidence/java-framework-source-provenance.json": "81546c0315dc39155f0b5ab15701b6cac378496dcbf9415c9ad966f31347a02d",
+    "source/evidence/java-doc-official-documentation.json": "81e6c1314bc1e35f80eaf171c14db9153a00b7ae253553b07e4e223140568de7",
+    "source/evidence/java-invalid-context-stacktrace.txt": "5614613189d08ee417cb8265962f4fc4b2d737c04852db2e26529936f770caa6",
+    "source/evidence/java-junit.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/evidence/java-application.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/qa/verify.py": "2c6f5fe248ad71dc62e43923cb7d679fd58b8bb31853e6eafd6d4c60c6d02ee6",
+    "source/java/logging.properties": "4d467650f5260f3e34d3f795d73ee25543ce977839e95e8d8c710e1eb6c95f20",
+    "source/evidence/java-junit.command.json": "c1b3d6c2431c61ae4c4c1128c2fc987c25050857e37515e3fede6a6061b74075",
+    "video.mp4": "fa3b40351287f99eefce8013c1e591530c8d8b96e25a00edc34d8fc12490113a",
+    "first-frame.png": "ea0c74c407dae0da96aca9457d0a49b52b88ec84424d595a0f625b28bba86383"
+  },
+  "duration": 39.05,
+  "video_stream": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "width": 1080,
+    "height": 1920,
+    "coded_width": 1080,
+    "coded_height": 1920,
+    "closed_captions": 0,
+    "film_grain": 0,
+    "has_b_frames": 2,
+    "pix_fmt": "yuv420p",
+    "level": 42,
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 1,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 599808,
+    "duration": "39.050000",
+    "bit_rate": "254077",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "2343",
+    "extradata_size": 50,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "vendor_id": "[0][0][0][0]",
+      "encoder": "Lavc61.19.101 libx264"
+    }
+  },
+  "audio_stream": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bits_per_sample": 0,
+    "initial_padding": 0,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 1874400,
+    "duration": "39.050000",
+    "bit_rate": "192625",
+    "nb_frames": "1832",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler",
+      "vendor_id": "[0][0][0][0]"
+    }
+  },
+  "frames": 2343,
+  "frame_timestamps_checked": 2343,
+  "audio_packet_timestamps_checked": 1832,
+  "maximum_audio_packet_step_error_seconds": 6.666666697401069e-07,
+  "maximum_frame_step_error_seconds": 6.666666694833678e-07,
+  "full_decode_exit": 0,
+  "full_decode_errors": "",
+  "black_intervals": 0,
+  "silence_evidence": "qa/final-evidence/silencedetect.stderr.txt",
+  "loudness": {
+    "input_i": "-14.34",
+    "input_tp": "-1.80",
+    "input_lra": "3.70",
+    "input_thresh": "-25.07",
+    "output_i": "-14.09",
+    "output_tp": "-1.00",
+    "output_lra": "3.00",
+    "output_thresh": "-24.68",
+    "normalization_type": "dynamic",
+    "target_offset": "0.09"
+  },
+  "cover_first_frame_ssim": 0.994931,
+  "faststart": true,
+  "captions": {
+    "cues": 15,
+    "exact_script_tokens": true,
+    "actual_word_alignment_and_sample_edges": "source/timing.json and source/voice final ASR evidence; no uniformly estimated division",
+    "srt_timing_tolerance_seconds": 0.0011,
+    "no_overlaps": true,
+    "alignment_provenance_check": {
+      "source_wav_hash_matches": true,
+      "raw_asr_model": "faster-whisper small.en int8",
+      "raw_reference_words": 76,
+      "raw_observed_words": 79,
+      "raw_edit_distance": 6,
+      "raw_normalized_wer": 0.07894736842105263,
+      "documented_display_mapping_count": 3,
+      "mapped_tokens_match_literal_script": true,
+      "raw_transcript_and_score_unchanged": true,
+      "scope": "Documented display mappings retain observed spans; raw ASR is unchanged. Not auditory approval.",
+      "outcome_anchor_check": {
+        "invalid_raw_token_span": [
+          34,
+          36
+        ],
+        "invalid_seconds": 15.7,
+        "later_valid_raw_token_index": 39,
+        "valid_seconds": 19.02,
+        "later_valid_not_prefix_split": true,
+        "raw_zero_duration_valid_word_retained": true
+      }
+    }
+  },
+  "source_layout": {
+    "status": "PASS",
+    "source_frame0_equal_cover": true,
+    "opening_headline_stable_samples": 61,
+    "opening_technical_unique_states": 54,
+    "first_technical_motion_seconds": 0.016666666666666666,
+    "headline_roi": [
+      100,
+      450,
+      990,
+      910
+    ],
+    "technical_roi": [
+      100,
+      930,
+      980,
+      1275
+    ],
+    "sampled_source_states": 217,
+    "unique_text_bounds": 115,
+    "unique_shape_bounds": 24,
+    "caption_layout_samples": 197,
+    "violations": [],
+    "scope": "Sampled critical scene/caption boundaries plus every0.25s; not every-frame human review."
+  },
+  "design_style": {
+    "headline_lines": [
+      "When Does",
+      "@PostConstruct",
+      "Actually Run?"
+    ],
+    "highlighted_phrase": "@PostConstruct",
+    "font_sizes": [
+      104,
+      100,
+      104
+    ],
+    "font_weight": 900,
+    "caption_font_size": 52,
+    "caption_font_weight": 700,
+    "opening_caption_matches_first_actual_cue": true,
+    "font_hashes_match": true,
+    "scope": "Actual exported parameters and font hashes; source bounds and root visual review independently check layout/readability."
+  },
+  "source_narration": {
+    "codec": "pcm_s24le",
+    "sample_rate": 48000,
+    "channels": 1,
+    "duration": 39.040416666666665,
+    "clipped_samples": 0,
+    "above_minus60db_onset_seconds": 0.0150625,
+    "scope": "Observed threshold onset and PCM metadata, not proof of digital silence or auditory naturalness."
+  },
+  "java": {
+    "tests": 3,
+    "context_tests": 2,
+    "plain_java_control_tests": 1,
+    "failures": 0,
+    "standalone_application_exit": 0,
+    "command_stderr": {
+      "compile-main": {
+        "bytes": 0,
+        "empty": true
+      },
+      "compile-test": {
+        "bytes": 0,
+        "empty": true
+      },
+      "junit": {
+        "bytes": 0,
+        "empty": true
+      },
+      "application": {
+        "bytes": 0,
+        "empty": true
+      }
+    },
+    "logging_policy": "JUnit process uses logging.properties to suppress the expected context-refresh warning; actual thrown exception and nested cause retained in full raw stacktrace. Standalone valid demo uses default logging.",
+    "junit_logging_policy_matches_command_and_file": true,
+    "tested_source_hashes_match": true,
+    "tested_source_count": 8,
+    "target_lifecycle_order": [
+      "constructed",
+      "injected",
+      "post-construct",
+      "validated",
+      "used"
+    ],
+    "states": [
+      {
+        "stage": "constructed",
+        "dependency_present": false,
+        "validated": false
+      },
+      {
+        "stage": "injected",
+        "dependency_present": true,
+        "validated": false
+      },
+      {
+        "stage": "post-construct",
+        "dependency_present": true,
+        "validated": false
+      },
+      {
+        "stage": "validated",
+        "dependency_present": true,
+        "validated": true
+      },
+      {
+        "stage": "used",
+        "dependency_present": true,
+        "validated": true
+      }
+    ],
+    "verified_semantics": {
+      "constructor_precedes_setter_injection": true,
+      "settings_absent_in_constructor": true,
+      "settings_available_during_post_construct": true,
+      "callback_validates_injected_configuration": true,
+      "same_ready_singleton_from_repeated_lookup": true,
+      "callback_runs_once_for_this_target": true,
+      "normal_use_follows_callback": true,
+      "invalid_configuration_throws_actual_startup_failure": true,
+      "unrelated_lazy_bean_not_created_during_target_callback": true,
+      "unrelated_lazy_bean_created_on_own_lookup": true,
+      "plain_new_does_not_trigger_setter_or_callback": true
+    },
+    "raw_proof_lines_retained": true,
+    "raw_application_trace_and_states_match": true,
+    "actual_invalid_configuration_stacktrace_hash_verified": true,
+    "actual_junit_xml_totals_pass": true,
+    "command_exit_and_stderr_records_match": true,
+    "framework_version": "6.2.11",
+    "jakarta_annotation_api": "2.1.1",
+    "annotation_namespace": "jakarta.annotation.PostConstruct",
+    "framework_source_files_hashed": 4,
+    "framework_source_jars_hashed": 2,
+    "framework_source_jar_checksum_pass": true,
+    "official_document_pages_hashed": 6,
+    "scope": "Normal Spring-managed component path for PaymentClient using setter-injected Settings. Trace is already constructor-supplied instrumentation, so this does not imply all dependency injection occurs after construction. jakarta.annotation.PostConstruct validates this bean after setter population and before normal use; it does not imply every application bean is ready. The unrelated lazy control shows that boundary. Callback is processed inside the before-initialization BPP phase, not after all BPPs. No transactional/AOP proxy advice during the callback is assumed or tested. Plain Java new does not automatically activate annotations. No benchmark, external payment or network access occurs."
+  },
+  "recap_hold": {
+    "frames": 120,
+    "duration": 2,
+    "max_mean_rgb_difference": 0.14151206612586975
+  },
+  "actual_scene_samples_seconds": [
+    0.5,
+    9.692708,
+    15.502167,
+    21.61775,
+    28.263375,
+    37.549667,
+    38.890417
+  ],
+  "transition_pairs": [
+    "qa/final-cut-1.png",
+    "qa/final-cut-2.png",
+    "qa/final-cut-3.png",
+    "qa/final-cut-4.png",
+    "qa/final-cut-5.png",
+    "qa/final-cut-6.png"
+  ],
+  "limitations": [
+    "No auditory naturalness/pronunciation/perceived-age acceptance is established by objective measurements.",
+    "No every-frame manual watch, browser playback, physical phone review or social upload was performed by this QA script.",
+    "SSIM allows normal H264 encoding differences and is not a pixel identity claim."
+  ]
+}

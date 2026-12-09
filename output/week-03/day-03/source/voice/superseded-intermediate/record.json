@@ -1,0 +1,15 @@
+{
+  "status": "Superseded intermediate39.105208333s; one0.91225s4wordcaption motivates wholeutterance5 revision. No rejected auditory performance is claimed.",
+  "duration_s": 39.10520833333333,
+  "wav_sha256": "7a8d772d520e767af27f9b9fc89f12aa1d81f853cc3637e9f0a9d8b373ad31fc",
+  "segment_sha256": {
+    "02.wav": "17fad13a8c7b4de5190341303e325918c8de91218c9d5fb6e7247c17126aaeff",
+    "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014",
+    "06.wav": "d83ce71756624b239b946732dfcbb1dfa9ded45c974eba5466f9eb99f2086de4",
+    "04.wav": "99cce12354d70f3aef4836d9c03157c6fa2bf499d23e3704b406aa68c8400a04",
+    "05.wav": "5b71deb71f20a1756edc140712f3084c01bae1446a45458b3b276a94d5e8ae2f",
+    "01.wav": "86319c694e3e0ed15dfcff10c71c8a080190a2723abe19bea741652948f9fcc8",
+    "03.wav": "11866f417c028864bf147478bb2675557f7b0d5830286b0109bd2ab4c504e864"
+  },
+  "audio_retention": "Intermediatewaveformnotduplicated; actualhash/inputs/commands/ASR retained. Finalothersegmentsretainfreshsame-lessonaudio."
+}

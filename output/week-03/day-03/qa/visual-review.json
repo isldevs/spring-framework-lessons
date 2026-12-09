@@ -1,0 +1,106 @@
+{
+  "status": "PASS bounded visual inspection; manual voice approval pending",
+  "reviewer": "root actual view_image inspection",
+  "reviewed_utc": "2026-12-09T15:11:22.779643+00:00",
+  "master_sha256": "fa3b40351287f99eefce8013c1e591530c8d8b96e25a00edc34d8fc12490113a",
+  "reviewed_images": [
+    {
+      "path": "cover.png",
+      "sha256": "51413875ab3dfaea178c0a0a8423c30309070461cba99e7bb0b1ee8bfa7ec793"
+    },
+    {
+      "path": "qa/mobile-preview.png",
+      "sha256": "e20a2c808a5d975f407dec2e81bd978c17dea750d9f98a38457f836ee408418f"
+    },
+    {
+      "path": "qa/final-cover-side-by-side.png",
+      "sha256": "a6e11e0af4fd18a6549eec106eef8312cc2308053a9e3829740a296f3b54587c"
+    },
+    {
+      "path": "qa/final-scene-contact.png",
+      "sha256": "8dd32426310d319b72b2ef2b4d40665878f5c9ea1e69b31dd3844980d5a4e9cc"
+    },
+    {
+      "path": "qa/final-last-frame.png",
+      "sha256": "ef802d5f7575b8297776b29191087fede1327c9d33824be40a4ecfe5361ba52b"
+    },
+    {
+      "path": "qa/final-transition-contact.png",
+      "sha256": "eee3be5364594ac35f3f9d5de3162adcd32784cabe442d2416a45b4f9a56d124"
+    },
+    {
+      "path": "qa/final-opening-transition-contact.png",
+      "sha256": "0e9040acc3c6320e1ddd8850a58a350fe9afa3caa171ed90c85b6b6f29371786"
+    },
+    {
+      "path": "qa/opening-0.5.png",
+      "sha256": "4e08823944f4718b2301ff2fdac13ba6e23840fcb3d16d8047c6ad51dbff38d0"
+    },
+    {
+      "path": "qa/opening-1.0.png",
+      "sha256": "c7aa4427e457efd0b175276b2b36190eec8ec120095ee2eff04be5dc2535393a"
+    },
+    {
+      "path": "qa/opening-2.0.png",
+      "sha256": "f9a69b4d5ad26115d131760d491121bbbae15dcdae29cc03db9319789772069b"
+    },
+    {
+      "path": "qa/native-constructor.png",
+      "sha256": "7b1f97e9e0eda3cde10ee1db5510f716b5502429a023a81632749f559fd4a220"
+    },
+    {
+      "path": "qa/native-setter.png",
+      "sha256": "3f96c65bcd92492441142b6b29be617cf123ad5ce7113b979e8a06ed94acf1fd"
+    },
+    {
+      "path": "qa/native-callback.png",
+      "sha256": "9cd789693aa4e31f43b0282771e1967159151be36fe4437ecd953d8e40a8cb4c"
+    },
+    {
+      "path": "qa/native-invalid.png",
+      "sha256": "a4b08c00f802375f99d7da8d3570a4e0a9bfcda62e1c33b6de4b62bd967d92dc"
+    },
+    {
+      "path": "qa/native-valid.png",
+      "sha256": "feaec1d7f4298c03ff0ce5b9f0004f5ba8e766ccd95e72b8b8f95c182c64a0ef"
+    },
+    {
+      "path": "qa/native-junit-proof.png",
+      "sha256": "33380ea6df88285be8cab62901757d1838cfcc2bf2bdcc44225c31294d3879b5"
+    },
+    {
+      "path": "qa/native-recap.png",
+      "sha256": "fad239db08ba88165e8ca36e8cc1e69e87a074d977b311445fd2d7e8cd5c5902"
+    },
+    {
+      "path": "qa/browser-mobile-player.png",
+      "sha256": "a34e834c4f26a1de6bafc16b90ab29170a82a1d496229bf998db9574c7891def"
+    },
+    {
+      "path": "qa/cover-feed.png",
+      "sha256": "470d6f60474fd9e59fc9bb13f6a63abde032683466bd95beda986559ebbdd35d"
+    },
+    {
+      "path": "qa/cover-profile-square.png",
+      "sha256": "5fe8ffb25b8d705874d86758945f3652fb91def335a74d3607b1534f724d20d2"
+    },
+    {
+      "path": "qa/cover-profile-portrait.png",
+      "sha256": "43f5001c91d4d0750361458a102244e1d7efe060c47056bdef64b8e80f4d4b97"
+    }
+  ],
+  "findings": [
+    "Complete requested white Inter900 headline and blue @PostConstruct highlight are visible in the source cover and decoded first-frame comparison. Feed200px and square/portrait crops retain headline readability.",
+    "Decoded0.5/1s retain the recognizable cover; encoded1.25/1.5/1.75/2s samples show the same constructor card moving into the explanation without a black frame or doubled headline. Separate hook caption remains clear.",
+    "Constructor/Settings-null state, setter-supplied reference/arrow, Jakarta annotation callback and injected endpoint access are legible. The construction scene explicitly limits its missing dependency to setter-injected Settings and identifies Trace as constructor instrumentation.",
+    "Invalid HTTP configuration shows actual IllegalStateException then BeanCreationException/context refresh failure. The successful HTTPS case is labeled as a separate tested context, with validated=true and ready for normal use; no failed-context continuation is implied.",
+    "The per-bean qualification/lazy control and Do not assume transactional proxy advice panel avoid a whole-application-ready or universal advice claim.",
+    "Actual3passed/0failed/result summary and the concrete AppConfig/register-refresh\u2192constructor\u2192setSettings\u2192PostConstruct.validate\u2192lookup/use recap are readable. Completed recap holds before a distinct Thanks ending.",
+    "Examined rounded caption panels remain clear of code/diagrams/headlines. All six scene cuts in the decoded contact sheet are purposeful clean changes. Native labels and390\u00d7844browser screenshot remain legible. Programmatic bounds independently passed."
+  ],
+  "limitations": [
+    "Bounded source and decoded snapshots only; no every-frame manual video watch or physical-phone acceptance.",
+    "No actual listening approval of naturalness, Java/Spring pronunciation, rhythm, subjective mix or perceived age. Audio input was omitted in this model view; manual voice approval pending.",
+    "Headless browser play/seek/download is a functional check, not a smoothness benchmark or auditory review."
+  ]
+}

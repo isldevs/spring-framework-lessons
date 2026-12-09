@@ -1,0 +1,12 @@
+{
+  "removed_path": "source/voice/models",
+  "removed_type": "temporary symlink only",
+  "cache_target": "/workspace/output/week-01/day-01/source/voice/models",
+  "cache_directory_preserved": true,
+  "kokoro_model_and_style_files_preserved": {
+    "kokoro-v1.0.onnx": true,
+    "voices-v1.0.bin": true
+  },
+  "no_model_environment_or_cache_bytes_deleted": true,
+  "recorded_utc": "2026-12-09T15:05:49.500941+00:00"
+}

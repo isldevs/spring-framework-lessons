@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-12-09T15:04:03.206749+00:00",
+  "scope": "Frozen synthesis/alignment artifacts; voice completion only audits/documents them.",
+  "sha256": {
+    "narration.wav": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+    "source/timing.json": "c1d2130d8f9bc71db437ac7365482eaf4fd126b11cb85b04a57474b57b8a5d53",
+    "source/script-input.json": "5c0e2160d8014615fcf30691c718e45e2dab9e1ba5e158607c78b51dcdbb4515",
+    "subtitles.srt": "5610e3601eb3e694ea24a57fcddd74302cb7eaf2d616b704c483e34f35920dbe"
+  }
+}

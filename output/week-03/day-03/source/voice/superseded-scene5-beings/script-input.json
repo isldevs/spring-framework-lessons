@@ -1,0 +1,16 @@
+{
+  "topic": "@PostConstruct",
+  "theme": "Bean Lifecycle",
+  "publication_date": "2026-12-02",
+  "proposed_time": "19:00 Asia/Phnom_Penh",
+  "phrases": [
+    "Your constructor and PostConstruct run at different times.",
+    "Here, the constructor runs before setter injection. Spring then supplies our configuration dependency.",
+    "Spring invokes the Jakarta PostConstruct callback to validate our injected configuration.",
+    "Invalid configuration fails initialization. Valid configuration lets startup continue.",
+    "Other beans may still be uninitialized. Transactional proxy advice is not guaranteed during this callback.",
+    "Real context tests verify the order and both outcomes. Construct, inject, validate, then use the bean.",
+    "Thanks for watching."
+  ],
+  "status": "Unaccepted superseded75word candidate: ASRrecognizedbeingsforbeans; no semantic display correction or auditory approval accepted."
+}

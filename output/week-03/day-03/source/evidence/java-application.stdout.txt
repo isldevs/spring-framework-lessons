@@ -1,0 +1,14 @@
+events before lookup: 4
+same bean on repeated lookup: true
+callback calls: 1
+dependency available in callback: true
+configuration validated: true
+unrelated lazy creations before use: 0
+use result: ready:payments.example.test
+trace: constructed > injected > post-construct > validated > used
+constructed | dependency=false | validated=false
+injected | dependency=true | validated=false
+post-construct | dependency=true | validated=false
+validated | dependency=true | validated=true
+used | dependency=true | validated=true
+unrelated lazy creations after lookup: 1

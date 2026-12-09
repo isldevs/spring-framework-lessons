@@ -1,0 +1,26 @@
+{
+  "checked_utc": "2026-12-09T06:03:14.179065+00:00",
+  "node_upstream_license_url": "https://raw.githubusercontent.com/nodejs/node/main/LICENSE",
+  "final_url": "https://raw.githubusercontent.com/nodejs/node/main/LICENSE",
+  "http_status": 200,
+  "version_scope": "Official unversioned main-branch Node license; not claimed to be an exact installed-release source snapshot. Node MIT and bundled third-party notices retained.",
+  "node_version": "v24.22.1",
+  "files": [
+    {
+      "path": "source/qa/licenses/Node-upstream-LICENSE.txt",
+      "bytes": 154602,
+      "sha256": "765258eabfa9de594cd78803ea2218d2802e34840bbe21c35ecdfcd5e2055db5"
+    },
+    {
+      "path": "source/qa/licenses/Playwright-APACHE-2.0.txt",
+      "bytes": 11601,
+      "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+    },
+    {
+      "path": "source/qa/licenses/Chromium-copyright.txt",
+      "bytes": 284783,
+      "sha256": "4d3870eb06ebaf12b49dee272ae4eea8e796a5352fb0c9fdaf37c0adcdc13ff2"
+    }
+  ],
+  "scope": "License provenance; runtime versions are measured separately by actual browser probe."
+}

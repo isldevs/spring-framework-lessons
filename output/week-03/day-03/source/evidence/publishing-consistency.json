@@ -1,0 +1,42 @@
+{
+  "five_fields_nonempty": true,
+  "field_lengths": {
+    "title": 39,
+    "description": 1419,
+    "tags": 232,
+    "pinned-comment": 414,
+    "facebook-caption": 695
+  },
+  "phone_txt_matches": true,
+  "phone_checks": {
+    "title": true,
+    "description": true,
+    "tags": true,
+    "pinned-comment": true,
+    "facebook-caption": true
+  },
+  "metadata_contains_exact_fields": true,
+  "metadata_checks": {
+    "title": true,
+    "description": true,
+    "tags": true,
+    "pinned-comment": true,
+    "facebook-caption": true
+  },
+  "approved_topic": "@PostConstruct",
+  "publication_date": "2026-12-02",
+  "proposed_publish_time": "19:00 Asia/Phnom_Penh",
+  "public_internal_numbering": false,
+  "actual_technical_verification": "3JUnit tests plus standalone PostConstructDemo; fresh source/evidence/java-*",
+  "listening_acceptance": "Not claimed; manual approval when actual listening unavailable",
+  "file_sha256": {
+    "youtube-metadata.md": "f7a7989bab57070732234f103f7462fcc1a1de6a3007e4d3a11bb83d7e1b8913",
+    "facebook-metadata.md": "92206b75c57b07a193e21c7b8c3e257a86c3df8bf2f836bc12aa87f295161fde",
+    "source/publishing-fields.json": "b6244ebf7fcd7d257a9924554cdd0f2a8e05d75b53d2737b4ea5b95b6dee0a72",
+    "source/publishing/youtube-tags.txt": "004636c46909003a37caf3276914c392fefc261e6150264c219d2877df07ca37",
+    "source/publishing/youtube-title.txt": "1845546341c487ce1af1f7ca65a9bb0dc7ae8001a712e08b1285cfaaeeee458e",
+    "source/publishing/facebook-caption.txt": "b3b6842373d2076adb2c3f869561bedea7b3e888684e7c5e02853921596e1768",
+    "source/publishing/youtube-pinned-comment.txt": "7f9f6025098356e228c1834eba948269cad3f3c46b89b7e247d22c6e1377615f",
+    "source/publishing/youtube-description.txt": "110d8e126e5860ace986a9438f6183ef22c695c3d645b5677e0fb12149354a9b"
+  }
+}

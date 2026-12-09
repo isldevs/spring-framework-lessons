@@ -1,0 +1,165 @@
+{
+  "tests_found": 3,
+  "tests_succeeded": 3,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "spring": "6.2.11",
+  "spring_test": "6.2.11",
+  "jakarta_annotation_api": "2.1.1",
+  "annotation_namespace": "jakarta.annotation.PostConstruct",
+  "junit": "5.12.2",
+  "junit_platform": "1.12.2",
+  "micrometer": "1.15.4",
+  "ecj": "3.40.0",
+  "class_target": "Java17",
+  "runtime": "openjdk version \"21.0.13\" 2026-10-20\nOpenJDK Runtime Environment (build 21.0.13+9-1-deb13u2-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13+9-1-deb13u2-Debian, mixed mode, sharing)",
+  "compiler_version": "Eclipse Compiler for Java(TM) v20241112-0530, 3.40.0, Copyright IBM Corp 2000, 2020. All rights reserved.",
+  "compile_exit": 0,
+  "junit_exit": 0,
+  "application_exit": 0,
+  "compile_stderr_empty": true,
+  "junit_stderr_empty": true,
+  "application_stderr_empty": true,
+  "runtime_classpath": "build/main:build/test:lib/ecj-3.40.0.jar:lib/jakarta.annotation-api-2.1.1.jar:lib/junit-platform-console-standalone-1.12.2.jar:lib/micrometer-commons-1.15.4.jar:lib/micrometer-observation-1.15.4.jar:lib/spring-aop-6.2.11.jar:lib/spring-beans-6.2.11.jar:lib/spring-context-6.2.11.jar:lib/spring-core-6.2.11.jar:lib/spring-expression-6.2.11.jar:lib/spring-jcl-6.2.11.jar:lib/spring-test-6.2.11.jar",
+  "reports": [
+    {
+      "file": "build/results/TEST-junit-jupiter.xml",
+      "name": "JUnit Jupiter",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.488",
+      "hostname": "d01385d9b654",
+      "timestamp": "2026-12-09T05:59:28"
+    },
+    {
+      "file": "build/results/TEST-junit-platform-suite.xml",
+      "name": "JUnit Platform Suite",
+      "tests": "0",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.002",
+      "hostname": "d01385d9b654",
+      "timestamp": "2026-12-09T05:59:27"
+    },
+    {
+      "file": "build/results/TEST-junit-vintage.xml",
+      "name": "JUnit Vintage",
+      "tests": "0",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.001",
+      "hostname": "d01385d9b654",
+      "timestamp": "2026-12-09T05:59:28"
+    }
+  ],
+  "source_sha256": {
+    "src/main/java/lesson/postconstruct/AppConfig.java": "691cb1ec83106e131df924cfc8715de286f66d07e3b1ae7815f5260f9651c637",
+    "src/main/java/lesson/postconstruct/InvalidConfig.java": "0be2d0db76d4d45b4db753c373a7890a8e84a413f401a521705e2668e3d18584",
+    "src/main/java/lesson/postconstruct/PaymentClient.java": "5420041a30a7cd238ca70a45a57b018b905216aadb8600d78658b22c2d99b8fd",
+    "src/main/java/lesson/postconstruct/PostConstructDemo.java": "ccd18b7a9a4b3303fe3ea939b3ad6d359825a88bf6503134003012d5b851e11d",
+    "src/main/java/lesson/postconstruct/Settings.java": "f5576aac5735e51422c9dd23ed2a5c58003086bb6b914e36e6218dc787c5457c",
+    "src/main/java/lesson/postconstruct/Trace.java": "a06f237d13a0e4034184e796be7cb090bf039a80f1a322026e5a17c13f2b6bfe",
+    "src/main/java/lesson/postconstruct/UnrelatedBean.java": "85351b088672d9dc8f8bb67c39bbd0368bbb1b2bc3b21a665c637efe3f040f8f",
+    "src/test/java/lesson/postconstruct/PostConstructTest.java": "b8599b5291714157671e2558b12f5a32494769cf701533b23914878df6e5d9a6"
+  },
+  "test_names": [
+    "validatesInjectedDependencyAfterConstructionAndBeforeUse",
+    "invalidConfigurationFailsDuringPostConstruct",
+    "plainNewDoesNotInjectOrInvokeAnnotatedCallback"
+  ],
+  "proof_lines": [
+    "lifecycle order: constructed > injected > post-construct > validated > used",
+    "constructor dependency present: false",
+    "callback dependency present: true",
+    "configuration validated: true",
+    "callback calls: 1",
+    "use result: ready:payments.example.test",
+    "unrelated lazy creations during target callback: 0",
+    "unrelated lazy creations after lookup: 1",
+    "invalid exception: BeanCreationException",
+    "invalid nested cause: IllegalStateException",
+    "invalid cause message: endpoint must use https and include a host",
+    "invalid context active: false",
+    "plain new dependency present: false",
+    "plain new callback calls: 0",
+    "plain new validated: false"
+  ],
+  "application_output_lines": [
+    "events before lookup: 4",
+    "same bean on repeated lookup: true",
+    "callback calls: 1",
+    "dependency available in callback: true",
+    "configuration validated: true",
+    "unrelated lazy creations before use: 0",
+    "use result: ready:payments.example.test",
+    "trace: constructed > injected > post-construct > validated > used",
+    "constructed | dependency=false | validated=false",
+    "injected | dependency=true | validated=false",
+    "post-construct | dependency=true | validated=false",
+    "validated | dependency=true | validated=true",
+    "used | dependency=true | validated=true",
+    "unrelated lazy creations after lookup: 1"
+  ],
+  "target_lifecycle_order": [
+    "constructed",
+    "injected",
+    "post-construct",
+    "validated",
+    "used"
+  ],
+  "states": [
+    {
+      "stage": "constructed",
+      "dependency_present": false,
+      "validated": false
+    },
+    {
+      "stage": "injected",
+      "dependency_present": true,
+      "validated": false
+    },
+    {
+      "stage": "post-construct",
+      "dependency_present": true,
+      "validated": false
+    },
+    {
+      "stage": "validated",
+      "dependency_present": true,
+      "validated": true
+    },
+    {
+      "stage": "used",
+      "dependency_present": true,
+      "validated": true
+    }
+  ],
+  "invalid_configuration": {
+    "exception": "org.springframework.beans.factory.BeanCreationException",
+    "root_cause": "java.lang.IllegalStateException",
+    "root_message": "endpoint must use https and include a host",
+    "context_active": false,
+    "stacktrace_file": "java-invalid-context-stacktrace.txt",
+    "stacktrace_sha256": "5614613189d08ee417cb8265962f4fc4b2d737c04852db2e26529936f770caa6",
+    "capture": "Actual caught exception.printStackTrace; no fabricated stack or error text"
+  },
+  "logging_policy": "JUnit process uses logging.properties to suppress the expected context-refresh warning; actual thrown exception and nested cause retained in full raw stacktrace. Standalone valid demo uses default logging.",
+  "verified_semantics": {
+    "constructor_precedes_setter_injection": true,
+    "settings_absent_in_constructor": true,
+    "settings_available_during_post_construct": true,
+    "callback_validates_injected_configuration": true,
+    "same_ready_singleton_from_repeated_lookup": true,
+    "callback_runs_once_for_this_target": true,
+    "normal_use_follows_callback": true,
+    "invalid_configuration_throws_actual_startup_failure": true,
+    "unrelated_lazy_bean_not_created_during_target_callback": true,
+    "unrelated_lazy_bean_created_on_own_lookup": true,
+    "plain_new_does_not_trigger_setter_or_callback": true
+  },
+  "scope": "Normal Spring-managed component path for PaymentClient using setter-injected Settings. Trace is already constructor-supplied instrumentation, so this does not imply all dependency injection occurs after construction. jakarta.annotation.PostConstruct validates this bean after setter population and before normal use; it does not imply every application bean is ready. The unrelated lazy control shows that boundary. Callback is processed inside the before-initialization BPP phase, not after all BPPs. No transactional/AOP proxy advice during the callback is assumed or tested. Plain Java new does not automatically activate annotations. No benchmark, external payment or network access occurs."
+}

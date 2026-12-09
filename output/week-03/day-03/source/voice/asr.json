@@ -1,0 +1,584 @@
+{
+  "model": "faster-whisper small.en int8",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.9,
+      "text": " Your constructor and post construct run at different times.",
+      "avg_logprob": -0.10886307107774836,
+      "words": [
+        {
+          "word": " Your",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.655464231967926
+        },
+        {
+          "word": " constructor",
+          "start": 0.16,
+          "end": 0.52,
+          "probability": 0.9515392184257507
+        },
+        {
+          "word": " and",
+          "start": 0.52,
+          "end": 0.88,
+          "probability": 0.9791683554649353
+        },
+        {
+          "word": " post",
+          "start": 0.88,
+          "end": 1.16,
+          "probability": 0.9255271553993225
+        },
+        {
+          "word": " construct",
+          "start": 1.16,
+          "end": 1.62,
+          "probability": 0.6322796940803528
+        },
+        {
+          "word": " run",
+          "start": 1.62,
+          "end": 1.98,
+          "probability": 0.9958270192146301
+        },
+        {
+          "word": " at",
+          "start": 1.98,
+          "end": 2.16,
+          "probability": 0.9957017302513123
+        },
+        {
+          "word": " different",
+          "start": 2.16,
+          "end": 2.4,
+          "probability": 0.9990068078041077
+        },
+        {
+          "word": " times.",
+          "start": 2.4,
+          "end": 2.9,
+          "probability": 0.9980916380882263
+        }
+      ]
+    },
+    {
+      "start": 3.5,
+      "end": 5.94,
+      "text": " Here, the constructor runs before setter injection.",
+      "avg_logprob": -0.10886307107774836,
+      "words": [
+        {
+          "word": " Here,",
+          "start": 3.5,
+          "end": 3.56,
+          "probability": 0.9768428802490234
+        },
+        {
+          "word": " the",
+          "start": 3.74,
+          "end": 3.8,
+          "probability": 0.9985041618347168
+        },
+        {
+          "word": " constructor",
+          "start": 3.8,
+          "end": 4.2,
+          "probability": 0.9957783222198486
+        },
+        {
+          "word": " runs",
+          "start": 4.2,
+          "end": 4.7,
+          "probability": 0.9966838955879211
+        },
+        {
+          "word": " before",
+          "start": 4.7,
+          "end": 5.12,
+          "probability": 0.9959142804145813
+        },
+        {
+          "word": " setter",
+          "start": 5.12,
+          "end": 5.52,
+          "probability": 0.8563501834869385
+        },
+        {
+          "word": " injection.",
+          "start": 5.52,
+          "end": 5.94,
+          "probability": 0.9570255875587463
+        }
+      ]
+    },
+    {
+      "start": 6.64,
+      "end": 9.16,
+      "text": " Spring then supplies our configuration dependency.",
+      "avg_logprob": -0.10886307107774836,
+      "words": [
+        {
+          "word": " Spring",
+          "start": 6.64,
+          "end": 6.66,
+          "probability": 0.9646779298782349
+        },
+        {
+          "word": " then",
+          "start": 6.66,
+          "end": 6.9,
+          "probability": 0.9872156381607056
+        },
+        {
+          "word": " supplies",
+          "start": 6.9,
+          "end": 7.4,
+          "probability": 0.9956977367401123
+        },
+        {
+          "word": " our",
+          "start": 7.4,
+          "end": 7.68,
+          "probability": 0.9948963522911072
+        },
+        {
+          "word": " configuration",
+          "start": 7.68,
+          "end": 8.36,
+          "probability": 0.9835800528526306
+        },
+        {
+          "word": " dependency.",
+          "start": 8.36,
+          "end": 9.16,
+          "probability": 0.9909141063690186
+        }
+      ]
+    },
+    {
+      "start": 10.06,
+      "end": 12.66,
+      "text": " Spring invokes the Jakarta post construct callback",
+      "avg_logprob": -0.10886307107774836,
+      "words": [
+        {
+          "word": " Spring",
+          "start": 10.06,
+          "end": 10.16,
+          "probability": 0.9940750598907471
+        },
+        {
+          "word": " invokes",
+          "start": 10.16,
+          "end": 10.66,
+          "probability": 0.9787301421165466
+        },
+        {
+          "word": " the",
+          "start": 10.66,
+          "end": 10.88,
+          "probability": 0.9947646856307983
+        },
+        {
+          "word": " Jakarta",
+          "start": 10.88,
+          "end": 11.26,
+          "probability": 0.7670073509216309
+        },
+        {
+          "word": " post",
+          "start": 11.26,
+          "end": 11.68,
+          "probability": 0.9050556421279907
+        },
+        {
+          "word": " construct",
+          "start": 11.68,
+          "end": 12.2,
+          "probability": 0.8869084715843201
+        },
+        {
+          "word": " callback",
+          "start": 12.2,
+          "end": 12.66,
+          "probability": 0.9934574961662292
+        }
+      ]
+    },
+    {
+      "start": 12.66,
+      "end": 15.06,
+      "text": " to validate our injected configuration.",
+      "avg_logprob": -0.10886307107774836,
+      "words": [
+        {
+          "word": " to",
+          "start": 12.66,
+          "end": 13.0,
+          "probability": 0.9906918406486511
+        },
+        {
+          "word": " validate",
+          "start": 13.0,
+          "end": 13.44,
+          "probability": 0.9987773299217224
+        },
+        {
+          "word": " our",
+          "start": 13.44,
+          "end": 13.74,
+          "probability": 0.9971970319747925
+        },
+        {
+          "word": " injected",
+          "start": 13.74,
+          "end": 14.22,
+          "probability": 0.9969749450683594
+        },
+        {
+          "word": " configuration.",
+          "start": 14.22,
+          "end": 15.06,
+          "probability": 0.9991142153739929
+        }
+      ]
+    },
+    {
+      "start": 15.7,
+      "end": 18.14,
+      "text": " In valid configuration fails initialization.",
+      "avg_logprob": -0.10886307107774836,
+      "words": [
+        {
+          "word": " In",
+          "start": 15.7,
+          "end": 15.78,
+          "probability": 0.4342334270477295
+        },
+        {
+          "word": " valid",
+          "start": 15.78,
+          "end": 16.06,
+          "probability": 0.936244785785675
+        },
+        {
+          "word": " configuration",
+          "start": 16.06,
+          "end": 16.78,
+          "probability": 0.9935097098350525
+        },
+        {
+          "word": " fails",
+          "start": 16.78,
+          "end": 17.36,
+          "probability": 0.9914052486419678
+        },
+        {
+          "word": " initialization.",
+          "start": 17.36,
+          "end": 18.14,
+          "probability": 0.9781991839408875
+        }
+      ]
+    },
+    {
+      "start": 19.02,
+      "end": 21.14,
+      "text": " Valid configuration lets startup continue.",
+      "avg_logprob": -0.10886307107774836,
+      "words": [
+        {
+          "word": " Valid",
+          "start": 19.02,
+          "end": 19.02,
+          "probability": 0.9221469759941101
+        },
+        {
+          "word": " configuration",
+          "start": 19.02,
+          "end": 19.76,
+          "probability": 0.9989004135131836
+        },
+        {
+          "word": " lets",
+          "start": 19.76,
+          "end": 20.14,
+          "probability": 0.7919967174530029
+        },
+        {
+          "word": " startup",
+          "start": 20.14,
+          "end": 20.58,
+          "probability": 0.9353489875793457
+        },
+        {
+          "word": " continue.",
+          "start": 20.58,
+          "end": 21.14,
+          "probability": 0.9987074136734009
+        }
+      ]
+    },
+    {
+      "start": 21.76,
+      "end": 23.76,
+      "text": " The whole application may not be ready.",
+      "avg_logprob": -0.10886307107774836,
+      "words": [
+        {
+          "word": " The",
+          "start": 21.76,
+          "end": 21.86,
+          "probability": 0.9965348243713379
+        },
+        {
+          "word": " whole",
+          "start": 21.86,
+          "end": 22.12,
+          "probability": 0.998569130897522
+        },
+        {
+          "word": " application",
+          "start": 22.12,
+          "end": 22.72,
+          "probability": 0.9987506866455078
+        },
+        {
+          "word": " may",
+          "start": 22.72,
+          "end": 23.02,
+          "probability": 0.998435914516449
+        },
+        {
+          "word": " not",
+          "start": 23.02,
+          "end": 23.28,
+          "probability": 0.9992048144340515
+        },
+        {
+          "word": " be",
+          "start": 23.28,
+          "end": 23.5,
+          "probability": 0.9993657469749451
+        },
+        {
+          "word": " ready.",
+          "start": 23.5,
+          "end": 23.76,
+          "probability": 0.9991902709007263
+        }
+      ]
+    },
+    {
+      "start": 24.38,
+      "end": 26.76,
+      "text": " Transactional proxy advice is not guaranteed",
+      "avg_logprob": -0.10886307107774836,
+      "words": [
+        {
+          "word": " Transactional",
+          "start": 24.38,
+          "end": 24.86,
+          "probability": 0.9067685206731161
+        },
+        {
+          "word": " proxy",
+          "start": 24.86,
+          "end": 25.12,
+          "probability": 0.9858765006065369
+        },
+        {
+          "word": " advice",
+          "start": 25.12,
+          "end": 25.64,
+          "probability": 0.9670818448066711
+        },
+        {
+          "word": " is",
+          "start": 25.64,
+          "end": 25.94,
+          "probability": 0.9980522394180298
+        },
+        {
+          "word": " not",
+          "start": 25.94,
+          "end": 26.24,
+          "probability": 0.9991957545280457
+        },
+        {
+          "word": " guaranteed",
+          "start": 26.24,
+          "end": 26.76,
+          "probability": 0.9963213205337524
+        }
+      ]
+    },
+    {
+      "start": 26.76,
+      "end": 27.82,
+      "text": " during this callback.",
+      "avg_logprob": -0.10886307107774836,
+      "words": [
+        {
+          "word": " during",
+          "start": 26.76,
+          "end": 27.14,
+          "probability": 0.9975461363792419
+        },
+        {
+          "word": " this",
+          "start": 27.14,
+          "end": 27.4,
+          "probability": 0.9989553689956665
+        },
+        {
+          "word": " callback.",
+          "start": 27.4,
+          "end": 27.82,
+          "probability": 0.9947564601898193
+        }
+      ]
+    },
+    {
+      "start": 28.42,
+      "end": 31.78,
+      "text": " Real context tests verify the order and both outcomes.",
+      "avg_logprob": -0.25670958403497934,
+      "words": [
+        {
+          "word": " Real",
+          "start": 28.32,
+          "end": 28.7,
+          "probability": 0.5266977548599243
+        },
+        {
+          "word": " context",
+          "start": 28.7,
+          "end": 29.18,
+          "probability": 0.8815839290618896
+        },
+        {
+          "word": " tests",
+          "start": 29.18,
+          "end": 29.66,
+          "probability": 0.9753289222717285
+        },
+        {
+          "word": " verify",
+          "start": 29.66,
+          "end": 30.02,
+          "probability": 0.9976435303688049
+        },
+        {
+          "word": " the",
+          "start": 30.02,
+          "end": 30.42,
+          "probability": 0.9979082345962524
+        },
+        {
+          "word": " order",
+          "start": 30.42,
+          "end": 30.7,
+          "probability": 0.9966511130332947
+        },
+        {
+          "word": " and",
+          "start": 30.7,
+          "end": 31.0,
+          "probability": 0.9218040704727173
+        },
+        {
+          "word": " both",
+          "start": 31.0,
+          "end": 31.22,
+          "probability": 0.9973703622817993
+        },
+        {
+          "word": " outcomes.",
+          "start": 31.22,
+          "end": 31.78,
+          "probability": 0.9960139989852905
+        }
+      ]
+    },
+    {
+      "start": 32.78,
+      "end": 35.12,
+      "text": " Construct, inject, validate, then use the bean.",
+      "avg_logprob": -0.25670958403497934,
+      "words": [
+        {
+          "word": " Construct,",
+          "start": 32.78,
+          "end": 32.78,
+          "probability": 0.9575173258781433
+        },
+        {
+          "word": " inject,",
+          "start": 33.16,
+          "end": 33.42,
+          "probability": 0.9636817574501038
+        },
+        {
+          "word": " validate,",
+          "start": 34.0,
+          "end": 34.04,
+          "probability": 0.9972418546676636
+        },
+        {
+          "word": " then",
+          "start": 34.42,
+          "end": 34.46,
+          "probability": 0.9900732040405273
+        },
+        {
+          "word": " use",
+          "start": 34.46,
+          "end": 34.72,
+          "probability": 0.9933207035064697
+        },
+        {
+          "word": " the",
+          "start": 34.72,
+          "end": 34.88,
+          "probability": 0.9978408813476562
+        },
+        {
+          "word": " bean.",
+          "start": 34.88,
+          "end": 35.12,
+          "probability": 0.47972333431243896
+        }
+      ]
+    },
+    {
+      "start": 37.7,
+      "end": 38.46,
+      "text": " Thanks for watching.",
+      "avg_logprob": -0.25670958403497934,
+      "words": [
+        {
+          "word": " Thanks",
+          "start": 37.48,
+          "end": 37.86,
+          "probability": 0.9803141355514526
+        },
+        {
+          "word": " for",
+          "start": 37.86,
+          "end": 38.04,
+          "probability": 0.9988314509391785
+        },
+        {
+          "word": " watching.",
+          "start": 38.04,
+          "end": 38.46,
+          "probability": 0.9978770017623901
+        }
+      ]
+    }
+  ]
+}

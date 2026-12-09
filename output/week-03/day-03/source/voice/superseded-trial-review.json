@@ -1,0 +1,35 @@
+{
+  "records": {
+    "superseded-trial": {
+      "file": "superseded-trial/record.json",
+      "sha256": "56998f07807224b893aee1897b299a090487c6bea66f63d0de99bc295b7e5c02",
+      "duration_s": 43.410291666666666,
+      "wav_sha256": "fa97f99ddc91b414a7b555bf892011c38f0d312ec9ff68b04f1c201b32ddeae2",
+      "status": "Superseded initial candidate. Actual43.410292s<45hardlimit but above preferred35\u201340; a concise whole-utterance revision is being considered, no ASR/listening acceptance claimed."
+    },
+    "superseded-intermediate": {
+      "file": "superseded-intermediate/record.json",
+      "sha256": "0de3f136ee516b1d49ec8831498c1b00a97c3a7f2d5581a2f8ab74dd80cef588",
+      "duration_s": 39.10520833333333,
+      "wav_sha256": "7a8d772d520e767af27f9b9fc89f12aa1d81f853cc3637e9f0a9d8b373ad31fc",
+      "status": "Superseded intermediate39.105208333s; one0.91225s4wordcaption motivates wholeutterance5 revision. No rejected auditory performance is claimed."
+    },
+    "superseded-scene5-beings": {
+      "file": "superseded-scene5-beings/record.json",
+      "sha256": "071304b1721e81dc69577e5a047089f0ce027e1436de32a921774576cadaee93",
+      "duration_s": 39.257041666666666,
+      "wav_sha256": "fcd65774a14941d14efd2caeb13a22340446be9d1dc233475224d11397cd8b98",
+      "status": "Unaccepted superseded75word candidate: ASRrecognizedbeingsforbeans; no semantic display correction or auditory approval accepted."
+    }
+  },
+  "cumulative_whole_scene_changes": [
+    3,
+    4,
+    5
+  ],
+  "only_latest_scene_changed": 5,
+  "other_four_initial_same_lesson_segments_unchanged": true,
+  "scene4_same_as_previously_correctly_recognized_input": true,
+  "semantic_beings_to_beans_mapping_accepted": false,
+  "scope": "Historical trials are superseded; no duplicate older WAV or old-lesson audio is delivered. ASR ambiguity motivated wording changes, not a claimed auditory review."
+}

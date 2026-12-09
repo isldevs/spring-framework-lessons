@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:01,620
+Your constructor and PostConstruct
+
+2
+00:00:01,620 --> 00:00:03,218
+run at different times.
+
+3
+00:00:03,298 --> 00:00:06,640
+Here, the constructor runs before setter injection.
+
+4
+00:00:06,640 --> 00:00:09,763
+Spring then supplies our configuration dependency.
+
+5
+00:00:09,843 --> 00:00:12,660
+Spring invokes the Jakarta PostConstruct callback
+
+6
+00:00:12,660 --> 00:00:15,572
+to validate our injected configuration.
+
+7
+00:00:15,652 --> 00:00:19,020
+Invalid configuration fails initialization.
+
+8
+00:00:19,020 --> 00:00:21,688
+Valid configuration lets startup continue.
+
+9
+00:00:21,768 --> 00:00:24,380
+The whole application may not be ready.
+
+10
+00:00:24,380 --> 00:00:26,760
+Transactional proxy advice is not guaranteed
+
+11
+00:00:26,760 --> 00:00:28,333
+during this callback.
+
+12
+00:00:28,413 --> 00:00:30,020
+Real context tests verify
+
+13
+00:00:30,020 --> 00:00:32,780
+the order and both outcomes.
+
+14
+00:00:32,780 --> 00:00:35,700
+Construct, inject, validate, then use the bean.
+
+15
+00:00:37,700 --> 00:00:38,790
+Thanks for watching.
+

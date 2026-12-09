@@ -1,0 +1,38 @@
+[
+  {
+    "time_seconds": 6.9,
+    "purpose": "Spring supplies Settings through setter injection",
+    "frequency_hz": 440,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 11.26,
+    "purpose": "Jakarta PostConstruct callback invoked",
+    "frequency_hz": 523.251,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 15.7,
+    "purpose": "Invalid configuration prevents initialization",
+    "frequency_hz": 220,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 19.02,
+    "purpose": "Separate valid context passes validation",
+    "frequency_hz": 659.255,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 29.18,
+    "purpose": "Actual JUnit proof revealed",
+    "frequency_hz": 698.456,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 35.17,
+    "purpose": "Completed configuration-to-use overview",
+    "frequency_hz": 783.991,
+    "duration_seconds": 0.22
+  }
+]

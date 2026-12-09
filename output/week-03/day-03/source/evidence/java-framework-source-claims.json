@@ -1,0 +1,883 @@
+{
+  "version": "6.2.11",
+  "license": "Apache-2.0; unmodified source headers and matching binary license/notices retained",
+  "snippets": [
+    {
+      "id": "constructor-before-population",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 561,
+      "line_end": 574,
+      "claim": "The selected doCreateBean path obtains an instance from createBeanInstance before later target population and initialization; constructor injection would occur during construction.",
+      "lines": [
+        {
+          "number": 561,
+          "text": "\t\t\tthrows BeanCreationException {"
+        },
+        {
+          "number": 562,
+          "text": ""
+        },
+        {
+          "number": 563,
+          "text": "\t\t// Instantiate the bean."
+        },
+        {
+          "number": 564,
+          "text": "\t\tBeanWrapper instanceWrapper = null;"
+        },
+        {
+          "number": 565,
+          "text": "\t\tif (mbd.isSingleton()) {"
+        },
+        {
+          "number": 566,
+          "text": "\t\t\tinstanceWrapper = this.factoryBeanInstanceCache.remove(beanName);"
+        },
+        {
+          "number": 567,
+          "text": "\t\t}"
+        },
+        {
+          "number": 568,
+          "text": "\t\tif (instanceWrapper == null) {"
+        },
+        {
+          "number": 569,
+          "text": "\t\t\tinstanceWrapper = createBeanInstance(beanName, mbd, args);"
+        },
+        {
+          "number": 570,
+          "text": "\t\t}"
+        },
+        {
+          "number": 571,
+          "text": "\t\tObject bean = instanceWrapper.getWrappedInstance();"
+        },
+        {
+          "number": 572,
+          "text": "\t\tClass<?> beanType = instanceWrapper.getWrappedClass();"
+        },
+        {
+          "number": 573,
+          "text": "\t\tif (beanType != NullBean.class) {"
+        },
+        {
+          "number": 574,
+          "text": "\t\t\tmbd.resolvedTargetType = beanType;"
+        }
+      ]
+    },
+    {
+      "id": "population-before-annotation-initialization",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 603,
+      "line_end": 608,
+      "claim": "populateBean precedes initializeBean on the selected normal creation path.",
+      "lines": [
+        {
+          "number": 603,
+          "text": "\t\t// Initialize the bean instance."
+        },
+        {
+          "number": 604,
+          "text": "\t\tObject exposedObject = bean;"
+        },
+        {
+          "number": 605,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 606,
+          "text": "\t\t\tpopulateBean(beanName, mbd, instanceWrapper);"
+        },
+        {
+          "number": 607,
+          "text": "\t\t\texposedObject = initializeBean(beanName, exposedObject, mbd);"
+        },
+        {
+          "number": 608,
+          "text": "\t\t}"
+        }
+      ]
+    },
+    {
+      "id": "before-initialization-chain",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 424,
+      "line_end": 436,
+      "claim": "The before-initialization processor chain dispatches each processor on the current object; the annotation processor participates in this chain.",
+      "lines": [
+        {
+          "number": 424,
+          "text": "\tpublic Object applyBeanPostProcessorsBeforeInitialization(Object existingBean, String beanName)"
+        },
+        {
+          "number": 425,
+          "text": "\t\t\tthrows BeansException {"
+        },
+        {
+          "number": 426,
+          "text": ""
+        },
+        {
+          "number": 427,
+          "text": "\t\tObject result = existingBean;"
+        },
+        {
+          "number": 428,
+          "text": "\t\tfor (BeanPostProcessor processor : getBeanPostProcessors()) {"
+        },
+        {
+          "number": 429,
+          "text": "\t\t\tObject current = processor.postProcessBeforeInitialization(result, beanName);"
+        },
+        {
+          "number": 430,
+          "text": "\t\t\tif (current == null) {"
+        },
+        {
+          "number": 431,
+          "text": "\t\t\t\treturn result;"
+        },
+        {
+          "number": 432,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 433,
+          "text": "\t\t\tresult = current;"
+        },
+        {
+          "number": 434,
+          "text": "\t\t}"
+        },
+        {
+          "number": 435,
+          "text": "\t\treturn result;"
+        },
+        {
+          "number": 436,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "remaining-initialization-phases",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 1813,
+      "line_end": 1833,
+      "claim": "After the before chain including PostConstruct, initializeBean invokes other configured init methods and after-initialization processing. The annotation callback is not the end of all post-processing.",
+      "lines": [
+        {
+          "number": 1813,
+          "text": "\tprotected Object initializeBean(String beanName, Object bean, @Nullable RootBeanDefinition mbd) {"
+        },
+        {
+          "number": 1814,
+          "text": "\t\tinvokeAwareMethods(beanName, bean);"
+        },
+        {
+          "number": 1815,
+          "text": ""
+        },
+        {
+          "number": 1816,
+          "text": "\t\tObject wrappedBean = bean;"
+        },
+        {
+          "number": 1817,
+          "text": "\t\tif (mbd == null || !mbd.isSynthetic()) {"
+        },
+        {
+          "number": 1818,
+          "text": "\t\t\twrappedBean = applyBeanPostProcessorsBeforeInitialization(wrappedBean, beanName);"
+        },
+        {
+          "number": 1819,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1820,
+          "text": ""
+        },
+        {
+          "number": 1821,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 1822,
+          "text": "\t\t\tinvokeInitMethods(beanName, wrappedBean, mbd);"
+        },
+        {
+          "number": 1823,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1824,
+          "text": "\t\tcatch (Throwable ex) {"
+        },
+        {
+          "number": 1825,
+          "text": "\t\t\tthrow new BeanCreationException("
+        },
+        {
+          "number": 1826,
+          "text": "\t\t\t\t\t(mbd != null ? mbd.getResourceDescription() : null), beanName, ex.getMessage(), ex);"
+        },
+        {
+          "number": 1827,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1828,
+          "text": "\t\tif (mbd == null || !mbd.isSynthetic()) {"
+        },
+        {
+          "number": 1829,
+          "text": "\t\t\twrappedBean = applyBeanPostProcessorsAfterInitialization(wrappedBean, beanName);"
+        },
+        {
+          "number": 1830,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1831,
+          "text": ""
+        },
+        {
+          "number": 1832,
+          "text": "\t\treturn wrappedBean;"
+        },
+        {
+          "number": 1833,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "other-init-methods",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 1865,
+      "line_end": 1885,
+      "claim": "InitializingBean.afterPropertiesSet and custom init methods are separate mechanisms considered after the before-initialization chain.",
+      "lines": [
+        {
+          "number": 1865,
+          "text": "\tprotected void invokeInitMethods(String beanName, Object bean, @Nullable RootBeanDefinition mbd)"
+        },
+        {
+          "number": 1866,
+          "text": "\t\t\tthrows Throwable {"
+        },
+        {
+          "number": 1867,
+          "text": ""
+        },
+        {
+          "number": 1868,
+          "text": "\t\tboolean isInitializingBean = (bean instanceof InitializingBean);"
+        },
+        {
+          "number": 1869,
+          "text": "\t\tif (isInitializingBean && (mbd == null || !mbd.hasAnyExternallyManagedInitMethod(\"afterPropertiesSet\"))) {"
+        },
+        {
+          "number": 1870,
+          "text": "\t\t\tif (logger.isTraceEnabled()) {"
+        },
+        {
+          "number": 1871,
+          "text": "\t\t\t\tlogger.trace(\"Invoking afterPropertiesSet() on bean with name '\" + beanName + \"'\");"
+        },
+        {
+          "number": 1872,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 1873,
+          "text": "\t\t\t((InitializingBean) bean).afterPropertiesSet();"
+        },
+        {
+          "number": 1874,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1875,
+          "text": ""
+        },
+        {
+          "number": 1876,
+          "text": "\t\tif (mbd != null && bean.getClass() != NullBean.class) {"
+        },
+        {
+          "number": 1877,
+          "text": "\t\t\tString[] initMethodNames = mbd.getInitMethodNames();"
+        },
+        {
+          "number": 1878,
+          "text": "\t\t\tif (initMethodNames != null) {"
+        },
+        {
+          "number": 1879,
+          "text": "\t\t\t\tfor (String initMethodName : initMethodNames) {"
+        },
+        {
+          "number": 1880,
+          "text": "\t\t\t\t\tif (StringUtils.hasLength(initMethodName) &&"
+        },
+        {
+          "number": 1881,
+          "text": "\t\t\t\t\t\t\t!(isInitializingBean && \"afterPropertiesSet\".equals(initMethodName)) &&"
+        },
+        {
+          "number": 1882,
+          "text": "\t\t\t\t\t\t\t!mbd.hasAnyExternallyManagedInitMethod(initMethodName)) {"
+        },
+        {
+          "number": 1883,
+          "text": "\t\t\t\t\t\tinvokeCustomInitMethod(beanName, bean, mbd, initMethodName);"
+        },
+        {
+          "number": 1884,
+          "text": "\t\t\t\t\t}"
+        },
+        {
+          "number": 1885,
+          "text": "\t\t\t\t}"
+        }
+      ]
+    },
+    {
+      "id": "common-processor-inheritance",
+      "source_file": "java-framework-source-CommonAnnotationBeanPostProcessor.java",
+      "jar_entry": "org/springframework/context/annotation/CommonAnnotationBeanPostProcessor.java",
+      "source_sha256": "72c0a03020da631bd153d45f9d383ab2dbcec6c6a236e627671d3e4384a8eaa3",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 145,
+      "line_end": 146,
+      "claim": "CommonAnnotationBeanPostProcessor inherits InitDestroyAnnotationBeanPostProcessor and implements additional annotation-aware interfaces.",
+      "lines": [
+        {
+          "number": 145,
+          "text": "public class CommonAnnotationBeanPostProcessor extends InitDestroyAnnotationBeanPostProcessor"
+        },
+        {
+          "number": 146,
+          "text": "\t\timplements InstantiationAwareBeanPostProcessor, BeanFactoryAware, Serializable {"
+        }
+      ]
+    },
+    {
+      "id": "jakarta-and-legacy-registration",
+      "source_file": "java-framework-source-CommonAnnotationBeanPostProcessor.java",
+      "jar_entry": "org/springframework/context/annotation/CommonAnnotationBeanPostProcessor.java",
+      "source_sha256": "72c0a03020da631bd153d45f9d383ab2dbcec6c6a236e627671d3e4384a8eaa3",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 204,
+      "line_end": 217,
+      "claim": "The constructor registers jakarta.annotation.PostConstruct as an init annotation and also tolerates legacy javax.annotation in6.2.11. This example deliberately uses Jakarta, not a claim legacy support is absent.",
+      "lines": [
+        {
+          "number": 204,
+          "text": "\t * with the init and destroy annotation types set to"
+        },
+        {
+          "number": 205,
+          "text": "\t * {@link jakarta.annotation.PostConstruct} and {@link jakarta.annotation.PreDestroy},"
+        },
+        {
+          "number": 206,
+          "text": "\t * respectively."
+        },
+        {
+          "number": 207,
+          "text": "\t */"
+        },
+        {
+          "number": 208,
+          "text": "\tpublic CommonAnnotationBeanPostProcessor() {"
+        },
+        {
+          "number": 209,
+          "text": "\t\tsetOrder(Ordered.LOWEST_PRECEDENCE - 3);"
+        },
+        {
+          "number": 210,
+          "text": ""
+        },
+        {
+          "number": 211,
+          "text": "\t\t// Jakarta EE 9 set of annotations in jakarta.annotation package"
+        },
+        {
+          "number": 212,
+          "text": "\t\taddInitAnnotationType(loadAnnotationType(\"jakarta.annotation.PostConstruct\"));"
+        },
+        {
+          "number": 213,
+          "text": "\t\taddDestroyAnnotationType(loadAnnotationType(\"jakarta.annotation.PreDestroy\"));"
+        },
+        {
+          "number": 214,
+          "text": ""
+        },
+        {
+          "number": 215,
+          "text": "\t\t// Tolerate legacy JSR-250 annotations in javax.annotation package"
+        },
+        {
+          "number": 216,
+          "text": "\t\taddInitAnnotationType(loadAnnotationType(\"javax.annotation.PostConstruct\"));"
+        },
+        {
+          "number": 217,
+          "text": "\t\taddDestroyAnnotationType(loadAnnotationType(\"javax.annotation.PreDestroy\"));"
+        }
+      ]
+    },
+    {
+      "id": "annotation-callback-invocation-and-cause",
+      "source_file": "java-framework-source-InitDestroyAnnotationBeanPostProcessor.java",
+      "jar_entry": "org/springframework/beans/factory/annotation/InitDestroyAnnotationBeanPostProcessor.java",
+      "source_sha256": "6bf7a8dc54e1fea89dc0bd703883637d5944f82736320e448bb635f1d612ce8c",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 215,
+      "line_end": 228,
+      "claim": "postProcessBeforeInitialization obtains lifecycle metadata and invokes init methods; InvocationTargetException becomes BeanCreationException retaining the target exception.",
+      "lines": [
+        {
+          "number": 215,
+          "text": "\t@Override"
+        },
+        {
+          "number": 216,
+          "text": "\tpublic Object postProcessBeforeInitialization(Object bean, String beanName) throws BeansException {"
+        },
+        {
+          "number": 217,
+          "text": "\t\tLifecycleMetadata metadata = findLifecycleMetadata(bean.getClass());"
+        },
+        {
+          "number": 218,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 219,
+          "text": "\t\t\tmetadata.invokeInitMethods(bean, beanName);"
+        },
+        {
+          "number": 220,
+          "text": "\t\t}"
+        },
+        {
+          "number": 221,
+          "text": "\t\tcatch (InvocationTargetException ex) {"
+        },
+        {
+          "number": 222,
+          "text": "\t\t\tthrow new BeanCreationException(beanName, \"Invocation of init method failed\", ex.getTargetException());"
+        },
+        {
+          "number": 223,
+          "text": "\t\t}"
+        },
+        {
+          "number": 224,
+          "text": "\t\tcatch (Throwable ex) {"
+        },
+        {
+          "number": 225,
+          "text": "\t\t\tthrow new BeanCreationException(beanName, \"Failed to invoke init method\", ex);"
+        },
+        {
+          "number": 226,
+          "text": "\t\t}"
+        },
+        {
+          "number": 227,
+          "text": "\t\treturn bean;"
+        },
+        {
+          "number": 228,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "annotation-method-discovery",
+      "source_file": "java-framework-source-InitDestroyAnnotationBeanPostProcessor.java",
+      "jar_entry": "org/springframework/beans/factory/annotation/InitDestroyAnnotationBeanPostProcessor.java",
+      "source_sha256": "6bf7a8dc54e1fea89dc0bd703883637d5944f82736320e448bb635f1d612ce8c",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 283,
+      "line_end": 303,
+      "claim": "Lifecycle metadata inspects locally declared methods for configured initialization annotation types.",
+      "lines": [
+        {
+          "number": 283,
+          "text": "\tprivate LifecycleMetadata buildLifecycleMetadata(final Class<?> beanClass) {"
+        },
+        {
+          "number": 284,
+          "text": "\t\tif (!AnnotationUtils.isCandidateClass(beanClass, this.initAnnotationTypes) &&"
+        },
+        {
+          "number": 285,
+          "text": "\t\t\t\t!AnnotationUtils.isCandidateClass(beanClass, this.destroyAnnotationTypes)) {"
+        },
+        {
+          "number": 286,
+          "text": "\t\t\treturn this.emptyLifecycleMetadata;"
+        },
+        {
+          "number": 287,
+          "text": "\t\t}"
+        },
+        {
+          "number": 288,
+          "text": ""
+        },
+        {
+          "number": 289,
+          "text": "\t\tList<LifecycleMethod> initMethods = new ArrayList<>();"
+        },
+        {
+          "number": 290,
+          "text": "\t\tList<LifecycleMethod> destroyMethods = new ArrayList<>();"
+        },
+        {
+          "number": 291,
+          "text": "\t\tClass<?> currentClass = beanClass;"
+        },
+        {
+          "number": 292,
+          "text": ""
+        },
+        {
+          "number": 293,
+          "text": "\t\tdo {"
+        },
+        {
+          "number": 294,
+          "text": "\t\t\tfinal List<LifecycleMethod> currInitMethods = new ArrayList<>();"
+        },
+        {
+          "number": 295,
+          "text": "\t\t\tfinal List<LifecycleMethod> currDestroyMethods = new ArrayList<>();"
+        },
+        {
+          "number": 296,
+          "text": ""
+        },
+        {
+          "number": 297,
+          "text": "\t\t\tReflectionUtils.doWithLocalMethods(currentClass, method -> {"
+        },
+        {
+          "number": 298,
+          "text": "\t\t\t\tfor (Class<? extends Annotation> initAnnotationType : this.initAnnotationTypes) {"
+        },
+        {
+          "number": 299,
+          "text": "\t\t\t\t\tif (initAnnotationType != null && method.isAnnotationPresent(initAnnotationType)) {"
+        },
+        {
+          "number": 300,
+          "text": "\t\t\t\t\t\tcurrInitMethods.add(new LifecycleMethod(method, beanClass));"
+        },
+        {
+          "number": 301,
+          "text": "\t\t\t\t\t\tif (logger.isTraceEnabled()) {"
+        },
+        {
+          "number": 302,
+          "text": "\t\t\t\t\t\t\tlogger.trace(\"Found init method on class [\" + beanClass.getName() + \"]: \" + method);"
+        },
+        {
+          "number": 303,
+          "text": "\t\t\t\t\t\t}"
+        }
+      ]
+    },
+    {
+      "id": "callback-loop",
+      "source_file": "java-framework-source-InitDestroyAnnotationBeanPostProcessor.java",
+      "jar_entry": "org/springframework/beans/factory/annotation/InitDestroyAnnotationBeanPostProcessor.java",
+      "source_sha256": "6bf7a8dc54e1fea89dc0bd703883637d5944f82736320e448bb635f1d612ce8c",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 392,
+      "line_end": 403,
+      "claim": "The lifecycle metadata loop invokes each checked initialization method on the target.",
+      "lines": [
+        {
+          "number": 392,
+          "text": "\t\tpublic void invokeInitMethods(Object target, String beanName) throws Throwable {"
+        },
+        {
+          "number": 393,
+          "text": "\t\t\tCollection<LifecycleMethod> checkedInitMethods = this.checkedInitMethods;"
+        },
+        {
+          "number": 394,
+          "text": "\t\t\tCollection<LifecycleMethod> initMethodsToIterate ="
+        },
+        {
+          "number": 395,
+          "text": "\t\t\t\t\t(checkedInitMethods != null ? checkedInitMethods : this.initMethods);"
+        },
+        {
+          "number": 396,
+          "text": "\t\t\tif (!initMethodsToIterate.isEmpty()) {"
+        },
+        {
+          "number": 397,
+          "text": "\t\t\t\tfor (LifecycleMethod lifecycleMethod : initMethodsToIterate) {"
+        },
+        {
+          "number": 398,
+          "text": "\t\t\t\t\tif (logger.isTraceEnabled()) {"
+        },
+        {
+          "number": 399,
+          "text": "\t\t\t\t\t\tlogger.trace(\"Invoking init method on bean '\" + beanName + \"': \" + lifecycleMethod.getMethod());"
+        },
+        {
+          "number": 400,
+          "text": "\t\t\t\t\t}"
+        },
+        {
+          "number": 401,
+          "text": "\t\t\t\t\tlifecycleMethod.invoke(target);"
+        },
+        {
+          "number": 402,
+          "text": "\t\t\t\t}"
+        },
+        {
+          "number": 403,
+          "text": "\t\t\t}"
+        }
+      ]
+    },
+    {
+      "id": "zero-argument-method-and-direct-reflection",
+      "source_file": "java-framework-source-InitDestroyAnnotationBeanPostProcessor.java",
+      "jar_entry": "org/springframework/beans/factory/annotation/InitDestroyAnnotationBeanPostProcessor.java",
+      "source_sha256": "6bf7a8dc54e1fea89dc0bd703883637d5944f82736320e448bb635f1d612ce8c",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 434,
+      "line_end": 458,
+      "claim": "A lifecycle method requires no arguments in this Spring path and is reflectively invoked on the target. This supports the raw-target path, not assumed transactional advice.",
+      "lines": [
+        {
+          "number": 434,
+          "text": "\t\tprivate final Method method;"
+        },
+        {
+          "number": 435,
+          "text": ""
+        },
+        {
+          "number": 436,
+          "text": "\t\tprivate final String identifier;"
+        },
+        {
+          "number": 437,
+          "text": ""
+        },
+        {
+          "number": 438,
+          "text": "\t\tpublic LifecycleMethod(Method method, Class<?> beanClass) {"
+        },
+        {
+          "number": 439,
+          "text": "\t\t\tif (method.getParameterCount() != 0) {"
+        },
+        {
+          "number": 440,
+          "text": "\t\t\t\tthrow new IllegalStateException(\"Lifecycle annotation requires a no-arg method: \" + method);"
+        },
+        {
+          "number": 441,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 442,
+          "text": "\t\t\tthis.method = method;"
+        },
+        {
+          "number": 443,
+          "text": "\t\t\tthis.identifier = (isPrivateOrNotVisible(method, beanClass) ?"
+        },
+        {
+          "number": 444,
+          "text": "\t\t\t\t\tClassUtils.getQualifiedMethodName(method) : method.getName());"
+        },
+        {
+          "number": 445,
+          "text": "\t\t}"
+        },
+        {
+          "number": 446,
+          "text": ""
+        },
+        {
+          "number": 447,
+          "text": "\t\tpublic Method getMethod() {"
+        },
+        {
+          "number": 448,
+          "text": "\t\t\treturn this.method;"
+        },
+        {
+          "number": 449,
+          "text": "\t\t}"
+        },
+        {
+          "number": 450,
+          "text": ""
+        },
+        {
+          "number": 451,
+          "text": "\t\tpublic String getIdentifier() {"
+        },
+        {
+          "number": 452,
+          "text": "\t\t\treturn this.identifier;"
+        },
+        {
+          "number": 453,
+          "text": "\t\t}"
+        },
+        {
+          "number": 454,
+          "text": ""
+        },
+        {
+          "number": 455,
+          "text": "\t\tpublic void invoke(Object target) throws Throwable {"
+        },
+        {
+          "number": 456,
+          "text": "\t\t\tReflectionUtils.makeAccessible(this.method);"
+        },
+        {
+          "number": 457,
+          "text": "\t\t\tthis.method.invoke(target);"
+        },
+        {
+          "number": 458,
+          "text": "\t\t}"
+        }
+      ]
+    },
+    {
+      "id": "standard-annotation-processor-registration",
+      "source_file": "java-framework-source-AnnotationConfigUtils.java",
+      "jar_entry": "org/springframework/context/annotation/AnnotationConfigUtils.java",
+      "source_sha256": "c95dffc8f12cc4b201523eacf03d1eedb841d24b67a95007d2f9cb9b0a405d26",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 161,
+      "line_end": 177,
+      "claim": "Default annotation configuration registers AutowiredAnnotationBeanPostProcessor, then CommonAnnotationBeanPostProcessor when Jakarta or legacy annotation support is present and no definition already exists.",
+      "lines": [
+        {
+          "number": 161,
+          "text": "\t\t\tdef.setSource(source);"
+        },
+        {
+          "number": 162,
+          "text": "\t\t\tbeanDefs.add(registerPostProcessor(registry, def, CONFIGURATION_ANNOTATION_PROCESSOR_BEAN_NAME));"
+        },
+        {
+          "number": 163,
+          "text": "\t\t}"
+        },
+        {
+          "number": 164,
+          "text": ""
+        },
+        {
+          "number": 165,
+          "text": "\t\tif (!registry.containsBeanDefinition(AUTOWIRED_ANNOTATION_PROCESSOR_BEAN_NAME)) {"
+        },
+        {
+          "number": 166,
+          "text": "\t\t\tRootBeanDefinition def = new RootBeanDefinition(AutowiredAnnotationBeanPostProcessor.class);"
+        },
+        {
+          "number": 167,
+          "text": "\t\t\tdef.setSource(source);"
+        },
+        {
+          "number": 168,
+          "text": "\t\t\tbeanDefs.add(registerPostProcessor(registry, def, AUTOWIRED_ANNOTATION_PROCESSOR_BEAN_NAME));"
+        },
+        {
+          "number": 169,
+          "text": "\t\t}"
+        },
+        {
+          "number": 170,
+          "text": ""
+        },
+        {
+          "number": 171,
+          "text": "\t\t// Check for Jakarta Annotations support, and if present add the CommonAnnotationBeanPostProcessor."
+        },
+        {
+          "number": 172,
+          "text": "\t\tif ((jakartaAnnotationsPresent || jsr250Present) &&"
+        },
+        {
+          "number": 173,
+          "text": "\t\t\t\t!registry.containsBeanDefinition(COMMON_ANNOTATION_PROCESSOR_BEAN_NAME)) {"
+        },
+        {
+          "number": 174,
+          "text": "\t\t\tRootBeanDefinition def = new RootBeanDefinition(CommonAnnotationBeanPostProcessor.class);"
+        },
+        {
+          "number": 175,
+          "text": "\t\t\tdef.setSource(source);"
+        },
+        {
+          "number": 176,
+          "text": "\t\t\tbeanDefs.add(registerPostProcessor(registry, def, COMMON_ANNOTATION_PROCESSOR_BEAN_NAME));"
+        },
+        {
+          "number": 177,
+          "text": "\t\t}"
+        }
+      ]
+    }
+  ],
+  "scope": "Relevant6.2.11 normal annotation initialization path only. Runtime tests separately establish this lesson's selected setter-injected target behavior. Constructor injection would take place during construction. No global all-beans-ready, proxy-advice, universal eager-creation or every-lifecycle-step claim. The validated flag belongs to the demo, not Spring internals. No timing/performance result."
+}

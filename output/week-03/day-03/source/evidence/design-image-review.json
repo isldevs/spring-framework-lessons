@@ -1,0 +1,73 @@
+{
+  "reviewed_utc": "2026-12-09T15:05:15.787072+00:00",
+  "status": "PASS source-design snapshot review; encoded-media review remains separate",
+  "reviewer": "postconstruct_finish_visual agent actual view_image inspection",
+  "source_narration_sha256": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+  "timing_sha256": "c1d2130d8f9bc71db437ac7365482eaf4fd126b11cb85b04a57474b57b8a5d53",
+  "reviewed_images": [
+    {
+      "path": "cover.png",
+      "sha256": "51413875ab3dfaea178c0a0a8423c30309070461cba99e7bb0b1ee8bfa7ec793"
+    },
+    {
+      "path": "qa/mobile-preview.png",
+      "sha256": "e20a2c808a5d975f407dec2e81bd978c17dea750d9f98a38457f836ee408418f"
+    },
+    {
+      "path": "qa/source-opening-contact.png",
+      "sha256": "dfc1241c519f66a0dd79c7fc9c012b53ba67083e7d6a4c9c55941af103479f36"
+    },
+    {
+      "path": "qa/cover-feed.png",
+      "sha256": "470d6f60474fd9e59fc9bb13f6a63abde032683466bd95beda986559ebbdd35d"
+    },
+    {
+      "path": "qa/cover-profile-square.png",
+      "sha256": "5fe8ffb25b8d705874d86758945f3652fb91def335a74d3607b1534f724d20d2"
+    },
+    {
+      "path": "qa/cover-profile-portrait.png",
+      "sha256": "43f5001c91d4d0750361458a102244e1d7efe060c47056bdef64b8e80f4d4b97"
+    },
+    {
+      "path": "qa/source-constructor.png",
+      "sha256": "b0ea5b1d535872a54b7979431cf0392dd58477eb5b387b09857204830530bd2a"
+    },
+    {
+      "path": "qa/source-setter.png",
+      "sha256": "655e220edd20d22df29ad4a1a3ceea8e0de988c24f779f4217f3a4717f16ce6d"
+    },
+    {
+      "path": "qa/source-callback.png",
+      "sha256": "d8220a34d92d6d6101780c8a192c7f0643579a177dc36b00eacc6919c95c093f"
+    },
+    {
+      "path": "qa/source-invalid.png",
+      "sha256": "57a8e552c02c78b676913e461574fb76ebab5952dfbd2373b5dbc9a479756e0c"
+    },
+    {
+      "path": "qa/source-valid.png",
+      "sha256": "cd0467bd9faaadf097628b110512e962aabb3e1e395a3ad6144ac9e53c8e4222"
+    },
+    {
+      "path": "qa/source-proof.png",
+      "sha256": "db671b358d62ac3447843f07af371b7891eb0794aabba394ab443a9032a13f5c"
+    },
+    {
+      "path": "qa/source-recap.png",
+      "sha256": "d0cba22d241a4cafd6c89ad30a0ca0a406574b83ac0358cd724cbf88d4ec407c"
+    }
+  ],
+  "findings": [
+    "Complete requested headline with only @PostConstruct highlighted blue is legible at200pxfeed and square/portrait crops; fits104/100/104pxInter900.",
+    "Exact first hook phrase sits below all diagrams in a separate caption region. Two-line phrase remains readable.",
+    "Opening retains headline through0\u20131s; original constructor card expands during1\u20132s while headlines leave/enter sequentially, with no doubled labels or black frame.",
+    "Native snippets visibly show null Settings before supply, injected Settings arrow, Jakarta callback, actual separate invalid/valid contexts, real3passed result and concrete AppConfig/refresh-to-use recap.",
+    "Transaction boundary says not to assume advice active, not universally off. Unrelated lazy control is explicitly observed during this target callback.",
+    "No clipped glyphs or crowded captions observed in these snapshots; independent programmatic preflight passes397states."
+  ],
+  "limitations": [
+    "Source snapshots, not actual encoded video or every-frame human review.",
+    "No audio naturalness/pronunciation/perceived-age acceptance or physical-phone playback test."
+  ]
+}

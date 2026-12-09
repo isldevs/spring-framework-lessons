@@ -1,0 +1,65 @@
+[
+  {
+    "command": [
+      "ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-f",
+      "f32le",
+      "-ar",
+      "48000",
+      "-ac",
+      "2",
+      "-i",
+      "pipe:0",
+      "-af",
+      "loudnorm=I=-14:TP=-1.8:LRA=7:print_format=json",
+      "-f",
+      "null",
+      "-"
+    ],
+    "exit_code": 0,
+    "stderr": "[aist#0:0/pcm_f32le @ 0x55851cbb9000] Guessed Channel Layout: stereo\nInput #0, f32le, from 'pipe:0':\n  Duration: N/A, bitrate: 3072 kb/s\n  Stream #0:0: Audio: pcm_f32le, 48000 Hz, stereo, flt, 3072 kb/s\nStream mapping:\n  Stream #0:0 -> #0:0 (pcm_f32le (native) -> pcm_s16le (native))\nOutput #0, null, to 'pipe:':\n  Metadata:\n    encoder         : Lavf61.7.103\n  Stream #0:0: Audio: pcm_s16le, 192000 Hz, stereo, s16, 6144 kb/s\n      Metadata:\n        encoder         : Lavc61.19.101 pcm_s16le\nsize=N/A time=00:00:10.60 bitrate=N/A speed=21.2x    \rsize=N/A time=00:00:27.40 bitrate=N/A speed=27.4x    \r[Parsed_loudnorm_0 @ 0x7f3f40002080] \n{\n\t\"input_i\" : \"-17.05\",\n\t\"input_tp\" : \"-1.47\",\n\t\"input_lra\" : \"3.70\",\n\t\"input_thresh\" : \"-27.81\",\n\t\"output_i\" : \"-14.58\",\n\t\"output_tp\" : \"-1.80\",\n\t\"output_lra\" : \"3.30\",\n\t\"output_thresh\" : \"-25.16\",\n\t\"normalization_type\" : \"dynamic\",\n\t\"target_offset\" : \"0.58\"\n}\n[out#0/null @ 0x55851cbb91c0] video:0KiB audio:29288KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:39.10 bitrate=N/A speed=29.8x    \n"
+  },
+  {
+    "command": [
+      "ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-f",
+      "f32le",
+      "-ar",
+      "48000",
+      "-ac",
+      "2",
+      "-i",
+      "pipe:0",
+      "-y",
+      "-af",
+      "loudnorm=I=-14:TP=-1.8:LRA=7:measured_I=-17.05:measured_TP=-1.47:measured_LRA=3.70:measured_thresh=-27.81:offset=0.58:linear=true:print_format=json",
+      "-ar",
+      "48000",
+      "-c:a",
+      "pcm_s16le",
+      "/workspace/spring-framework-lessons/output/week-03/day-03/mix.wav"
+    ],
+    "exit_code": 0,
+    "stderr": "[aist#0:0/pcm_f32le @ 0x556a0d352040] Guessed Channel Layout: stereo\nInput #0, f32le, from 'pipe:0':\n  Duration: N/A, bitrate: 3072 kb/s\n  Stream #0:0: Audio: pcm_f32le, 48000 Hz, stereo, flt, 3072 kb/s\nStream mapping:\n  Stream #0:0 -> #0:0 (pcm_f32le (native) -> pcm_s16le (native))\nOutput #0, wav, to '/workspace/spring-framework-lessons/output/week-03/day-03/mix.wav':\n  Metadata:\n    ISFT            : Lavf61.7.103\n  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s\n      Metadata:\n        encoder         : Lavc61.19.101 pcm_s16le\nsize=    2048KiB time=00:00:11.49 bitrate=1458.9kbits/s speed=  23x    \rsize=    5120KiB time=00:00:27.89 bitrate=1503.4kbits/s speed=27.9x    \r[Parsed_loudnorm_0 @ 0x7fc8b0002800] \n{\n\t\"input_i\" : \"-17.05\",\n\t\"input_tp\" : \"-1.47\",\n\t\"input_lra\" : \"3.70\",\n\t\"input_thresh\" : \"-27.81\",\n\t\"output_i\" : \"-14.14\",\n\t\"output_tp\" : \"-1.80\",\n\t\"output_lra\" : \"3.70\",\n\t\"output_thresh\" : \"-24.71\",\n\t\"normalization_type\" : \"dynamic\",\n\t\"target_offset\" : \"0.14\"\n}\n[out#0/wav @ 0x556a0d352200] video:0KiB audio:7322KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.001040%\nsize=    7322KiB time=00:00:39.10 bitrate=1534.1kbits/s speed=26.9x    \n"
+  },
+  {
+    "command": [
+      "ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/workspace/spring-framework-lessons/output/week-03/day-03/mix.wav",
+      "-af",
+      "loudnorm=I=-14:TP=-1:LRA=7:print_format=json",
+      "-f",
+      "null",
+      "-"
+    ],
+    "exit_code": 0,
+    "stderr": "[aist#0:0/pcm_s16le @ 0x555f3d181400] Guessed Channel Layout: stereo\nInput #0, wav, from '/workspace/spring-framework-lessons/output/week-03/day-03/mix.wav':\n  Metadata:\n    encoder         : Lavf61.7.103\n  Duration: 00:00:39.05, bitrate: 1536 kb/s\n  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s\nStream mapping:\n  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))\nOutput #0, null, to 'pipe:':\n  Metadata:\n    encoder         : Lavf61.7.103\n  Stream #0:0: Audio: pcm_s16le, 192000 Hz, stereo, s16, 6144 kb/s\n      Metadata:\n        encoder         : Lavc61.19.101 pcm_s16le\nsize=N/A time=00:00:16.00 bitrate=N/A speed=  32x    \rsize=N/A time=00:00:34.60 bitrate=N/A speed=34.6x    \r[Parsed_loudnorm_0 @ 0x7ff254002080] \n{\n\t\"input_i\" : \"-14.08\",\n\t\"input_tp\" : \"-1.79\",\n\t\"input_lra\" : \"3.70\",\n\t\"input_thresh\" : \"-24.82\",\n\t\"output_i\" : \"-14.08\",\n\t\"output_tp\" : \"-1.00\",\n\t\"output_lra\" : \"3.00\",\n\t\"output_thresh\" : \"-24.67\",\n\t\"normalization_type\" : \"dynamic\",\n\t\"target_offset\" : \"0.08\"\n}\n[out#0/null @ 0x555f3d1815c0] video:0KiB audio:29288KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:39.10 bitrate=N/A speed=35.9x    \n"
+  }
+]

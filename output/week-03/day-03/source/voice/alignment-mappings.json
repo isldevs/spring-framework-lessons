@@ -1,0 +1,44 @@
+[
+  {
+    "tag": "replace",
+    "expected": [
+      "postconstruct"
+    ],
+    "observed": [
+      "post",
+      "construct"
+    ],
+    "reference_token_start": 3,
+    "reference_token_end_exclusive": 4,
+    "observed_token_start": 3,
+    "observed_token_end_exclusive": 5
+  },
+  {
+    "tag": "replace",
+    "expected": [
+      "postconstruct"
+    ],
+    "observed": [
+      "post",
+      "construct"
+    ],
+    "reference_token_start": 25,
+    "reference_token_end_exclusive": 26,
+    "observed_token_start": 26,
+    "observed_token_end_exclusive": 28
+  },
+  {
+    "tag": "replace",
+    "expected": [
+      "invalid"
+    ],
+    "observed": [
+      "in",
+      "valid"
+    ],
+    "reference_token_start": 32,
+    "reference_token_end_exclusive": 33,
+    "observed_token_start": 34,
+    "observed_token_end_exclusive": 36
+  }
+]

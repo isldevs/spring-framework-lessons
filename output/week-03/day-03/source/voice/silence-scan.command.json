@@ -1,0 +1,18 @@
+{
+  "command": [
+    "ffmpeg",
+    "-hide_banner",
+    "-nostats",
+    "-i",
+    "/workspace/spring-framework-lessons/output/week-03/day-03/narration.wav",
+    "-af",
+    "silencedetect=noise=-45dB:d=0.15",
+    "-f",
+    "null",
+    "-"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-03/day-03",
+  "exit_code": 0,
+  "source_narration_sha256": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+  "recorded_utc": "2026-12-09T15:04:09.102863+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "/workspace/spring-framework-lessons/output/week-03/day-03/source/voice/verify-environment.py"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-03/day-03",
+  "exit_code": 0,
+  "source_narration_sha256": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+  "recorded_utc": "2026-12-09T15:04:08.507846+00:00"
+}

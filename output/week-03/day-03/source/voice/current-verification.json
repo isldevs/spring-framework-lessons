@@ -1,0 +1,241 @@
+{
+  "scope": "Current read-only source/WAV/ASR audit; no speech/timestamp mutation or subjective listening approval.",
+  "narration_sha256": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+  "waveform": {
+    "frames": 1873940,
+    "duration_s": 39.040416666666665,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_24"
+  },
+  "script": {
+    "whitespace_words": 76,
+    "normalized_words": 76,
+    "exact_literal_phrases_match_timing": true
+  },
+  "asr": {
+    "raw_transcript_matches_summary": true,
+    "reference_words": 76,
+    "hypothesis_words": 79,
+    "edit_distance": 6,
+    "normalized_wer": 0.07894736842105263,
+    "no_display_mappings": false,
+    "display_mappings": [
+      {
+        "tag": "replace",
+        "expected": [
+          "postconstruct"
+        ],
+        "observed": [
+          "post",
+          "construct"
+        ],
+        "reference_token_start": 3,
+        "reference_token_end_exclusive": 4,
+        "observed_token_start": 3,
+        "observed_token_end_exclusive": 5
+      },
+      {
+        "tag": "replace",
+        "expected": [
+          "postconstruct"
+        ],
+        "observed": [
+          "post",
+          "construct"
+        ],
+        "reference_token_start": 25,
+        "reference_token_end_exclusive": 26,
+        "observed_token_start": 26,
+        "observed_token_end_exclusive": 28
+      },
+      {
+        "tag": "replace",
+        "expected": [
+          "invalid"
+        ],
+        "observed": [
+          "in",
+          "valid"
+        ],
+        "reference_token_start": 32,
+        "reference_token_end_exclusive": 33,
+        "observed_token_start": 34,
+        "observed_token_end_exclusive": 36
+      }
+    ],
+    "raw_score_unchanged": true,
+    "indexed_spacing_maps_reconstruct_script": true,
+    "only_identical_letter_boundary_maps": true,
+    "valid_outcome_follows_actual_invalid_window": true,
+    "outcome_word_windows": [
+      {
+        "token": "invalid",
+        "word": "invalid",
+        "start": 15.7,
+        "end": 16.06,
+        "raw_token_indexes": [
+          34,
+          35
+        ]
+      },
+      {
+        "word": " Valid",
+        "start": 19.02,
+        "end": 19.02,
+        "probability": 0.9221469759941101,
+        "token": "valid",
+        "raw_token_index": 39
+      }
+    ],
+    "zero_duration_words": [
+      {
+        "word": " Valid",
+        "start": 19.02,
+        "end": 19.02
+      },
+      {
+        "word": " Construct,",
+        "start": 32.78,
+        "end": 32.78
+      }
+    ],
+    "raw_thanks": [
+      {
+        "word": " Thanks",
+        "start": 37.48,
+        "end": 37.86,
+        "probability": 0.9803141355514526
+      }
+    ],
+    "source_thanks_start": 37.699667
+  },
+  "alignment": {
+    "caption_count": 15,
+    "caption_whitespace_word_range": [
+      3,
+      7
+    ],
+    "minimum_caption_duration_s": 1.0907499999999999,
+    "caption_normalized_text_matches_script": true,
+    "captions_monotonic_and_source_edges_match_segment_frames": true,
+    "srt_matches_timing_after_millisecond_rounding": true,
+    "complete_reveal": 35.17,
+    "reading_hold": [
+      35.699667,
+      37.699667
+    ]
+  },
+  "segments": {
+    "actual_sha256": {
+      "01.wav": "86319c694e3e0ed15dfcff10c71c8a080190a2723abe19bea741652948f9fcc8",
+      "02.wav": "17fad13a8c7b4de5190341303e325918c8de91218c9d5fb6e7247c17126aaeff",
+      "03.wav": "11866f417c028864bf147478bb2675557f7b0d5830286b0109bd2ab4c504e864",
+      "04.wav": "99cce12354d70f3aef4836d9c03157c6fa2bf499d23e3704b406aa68c8400a04",
+      "05.wav": "29934121dcc2e314b43fae047bfb7f5a1ab9281fc79c0cc1fe705cea8d645ae7",
+      "06.wav": "d83ce71756624b239b946732dfcbb1dfa9ded45c974eba5466f9eb99f2086de4",
+      "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014"
+    },
+    "fresh_whole_utterances": 7,
+    "older_lesson_audio_copied": false,
+    "regeneration_needed": true,
+    "regenerated_whole_scenes": [
+      3,
+      4,
+      5
+    ]
+  },
+  "recomputed_waveform_metrics": {
+    "duration_s": 39.040416666666665,
+    "sample_rate": 48000,
+    "channels": 1,
+    "peak_dbfs": -1.514415166281326,
+    "rms_dbfs": -20.303135502457877,
+    "clipped_samples": 0,
+    "speech_above_minus60db_onset_s": 0.0150625,
+    "speech_above_minus60db_end_s": 38.7750625,
+    "endpoint_first_sample": 0.0,
+    "endpoint_last_sample": 0.0
+  },
+  "silence_detection": {
+    "narration_sha256": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+    "threshold": "-45dB",
+    "minimum_interval_s": 0.15,
+    "intervals": [
+      {
+        "start": 2.977583,
+        "end": 3.321875,
+        "duration": 0.344292
+      },
+      {
+        "start": 6.182604,
+        "end": 6.366042,
+        "duration": 0.183438
+      },
+      {
+        "start": 9.375083,
+        "end": 9.860958,
+        "duration": 0.485875
+      },
+      {
+        "start": 15.188292,
+        "end": 15.673083,
+        "duration": 0.484792
+      },
+      {
+        "start": 18.482688,
+        "end": 18.72775,
+        "duration": 0.245062
+      },
+      {
+        "start": 21.332958,
+        "end": 21.789188,
+        "duration": 0.456229
+      },
+      {
+        "start": 23.936583,
+        "end": 24.187021,
+        "duration": 0.250437
+      },
+      {
+        "start": 27.956875,
+        "end": 28.429417,
+        "duration": 0.472542
+      },
+      {
+        "start": 32.049563,
+        "end": 32.302375,
+        "duration": 0.252812
+      },
+      {
+        "start": 35.269083,
+        "end": 37.72175,
+        "duration": 2.452667
+      },
+      {
+        "start": 38.657167,
+        "end": 39.040417,
+        "duration": 0.38325
+      }
+    ],
+    "longest_prehold_quiet_interval_s": 0.485875,
+    "interpretation": "Threshold quiet intervals include natural phrase/consonant spaces. The completed-diagram2sreadinghold is intentional; threshold onset is not digital-silence duration or listening acceptance."
+  },
+  "evidence_sha256": {
+    "source/script-input.json": "5c0e2160d8014615fcf30691c718e45e2dab9e1ba5e158607c78b51dcdbb4515",
+    "source/timing.json": "c1d2130d8f9bc71db437ac7365482eaf4fd126b11cb85b04a57474b57b8a5d53",
+    "subtitles.srt": "5610e3601eb3e694ea24a57fcddd74302cb7eaf2d616b704c483e34f35920dbe",
+    "source/voice/asr.json": "fa7547f4cbee7e9822a5e83a29845a9c0352b07025f63b026205b36219fc66a3",
+    "source/voice/asr-summary.json": "c74cc438a5a183d4e45720a6f7dffe04077b88f0b6fa601c9c79928ba8e997f1",
+    "source/voice/qa-metrics.json": "c8b5ecf224f90bc0ead1e527a966877fdf2205e90f3314cdd123164796538fe4",
+    "source/voice/alignment-provenance.json": "2ba5c0f0f20f397d7b639f37278f256fe170adeba5cad086df9179ec543c0cba",
+    "source/voice/alignment-mappings.json": "ae64fda7a2634a637b6e35ca91bf26b305851545c183f8b868999224abb12e1d",
+    "source/voice/generation.command.json": "cc1da458cf3db98201e29d9dbd6f5dc60b39b86c24af1f895a2fc86df4b6fe83",
+    "source/voice/generation.log": "31589f86d0737fc99c7e2259d6db50e629ba23cc2713ea65dfeb500b5fab4d9c",
+    "source/voice/qa.command.json": "299dc3bebeaba2f73a0d8d4ec537668128fed14c8299c194088a5a04124329d3",
+    "source/voice/silence-scan.txt": "1435ea5865b3515de3d471578940979508107d240a309aee1518b888d0b29323",
+    "source/voice/silence-scan.command.json": "c4f49c6816fd264fbf99b92e59837738289a00fd1547f16135843bec83fc3110",
+    "source/voice/silence-summary.json": "a6445e7df6737190cb03c2be40b1326fdff1179af8b42c68181b234e3fcb1617"
+  },
+  "manual_listening": "Manual listening approval pending. Actual naturalness, terminology pronunciation, rhythm and perceived younger-to-middle-adult age are unverified; no auditory approval is claimed. Root audio-input probe record: [omitted 1 audio items ...]"
+}

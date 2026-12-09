@@ -1,0 +1,21 @@
+{
+  "source/animation/render.py": "50ea93ef9e7d659653e1e0749e6f6aa7311928327907635836780e8dfdb6f77e",
+  "source/animation/assets/Inter-Variable.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+  "source/timing.json": "c1d2130d8f9bc71db437ac7365482eaf4fd126b11cb85b04a57474b57b8a5d53",
+  "source/script-input.json": "5c0e2160d8014615fcf30691c718e45e2dab9e1ba5e158607c78b51dcdbb4515",
+  "narration.wav": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+  "subtitles.srt": "5610e3601eb3e694ea24a57fcddd74302cb7eaf2d616b704c483e34f35920dbe",
+  "cover.png": "51413875ab3dfaea178c0a0a8423c30309070461cba99e7bb0b1ee8bfa7ec793",
+  "thumbnail-style.json": "020b4a9465daff522962217b3862553b16c364e5536bb86a9dc6913fea4a90f2",
+  "subtitle-style.json": "7b0ad9f69a73f0f218a6ba9e2bbe5c63ea4d5f4177cd3042fbcc04724a5d6f4c",
+  "source/evidence/java-verification-result.json": "6f9ead3b595a2bd07dce088dc4e5e76332af8cc5f568dc09211f505fac6be226",
+  "source/evidence/java-source-hashes.sha256": "035a9d1bfb053da7eba61148104f5b6c4ccb2fd887c3b78163a1ad9c266f613d",
+  "source/java/src/main/java/lesson/postconstruct/AppConfig.java": "691cb1ec83106e131df924cfc8715de286f66d07e3b1ae7815f5260f9651c637",
+  "source/java/src/main/java/lesson/postconstruct/InvalidConfig.java": "0be2d0db76d4d45b4db753c373a7890a8e84a413f401a521705e2668e3d18584",
+  "source/java/src/main/java/lesson/postconstruct/PaymentClient.java": "5420041a30a7cd238ca70a45a57b018b905216aadb8600d78658b22c2d99b8fd",
+  "source/java/src/main/java/lesson/postconstruct/PostConstructDemo.java": "ccd18b7a9a4b3303fe3ea939b3ad6d359825a88bf6503134003012d5b851e11d",
+  "source/java/src/main/java/lesson/postconstruct/Settings.java": "f5576aac5735e51422c9dd23ed2a5c58003086bb6b914e36e6218dc787c5457c",
+  "source/java/src/main/java/lesson/postconstruct/Trace.java": "a06f237d13a0e4034184e796be7cb090bf039a80f1a322026e5a17c13f2b6bfe",
+  "source/java/src/main/java/lesson/postconstruct/UnrelatedBean.java": "85351b088672d9dc8f8bb67c39bbd0368bbb1b2bc3b21a665c637efe3f040f8f",
+  "source/java/src/test/java/lesson/postconstruct/PostConstructTest.java": "b8599b5291714157671e2558b12f5a32494769cf701533b23914878df6e5d9a6"
+}

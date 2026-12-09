@@ -1,0 +1,15 @@
+{
+  "status": "Superseded initial candidate. Actual43.410292s<45hardlimit but above preferred35\u201340; a concise whole-utterance revision is being considered, no ASR/listening acceptance claimed.",
+  "duration_s": 43.410291666666666,
+  "wav_sha256": "fa97f99ddc91b414a7b555bf892011c38f0d312ec9ff68b04f1c201b32ddeae2",
+  "segment_sha256": {
+    "02.wav": "17fad13a8c7b4de5190341303e325918c8de91218c9d5fb6e7247c17126aaeff",
+    "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014",
+    "06.wav": "d83ce71756624b239b946732dfcbb1dfa9ded45c974eba5466f9eb99f2086de4",
+    "04.wav": "f9437b4a73c06deae99cced93ec02ef0926006b3fbc76a9bf2bb06088621e031",
+    "05.wav": "5b71deb71f20a1756edc140712f3084c01bae1446a45458b3b276a94d5e8ae2f",
+    "01.wav": "86319c694e3e0ed15dfcff10c71c8a080190a2723abe19bea741652948f9fcc8",
+    "03.wav": "7e742594a5df1672c021565ea91f6631756205749b53cbad351a20cce8392b5c"
+  },
+  "audio_retention": "Only final waveform will be delivered; initialwavehash,exactinputs/commands/timing retained. Unchanged final segments may remain from this fresh same-lesson candidate, never older lessons."
+}

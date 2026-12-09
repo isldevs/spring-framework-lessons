@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "output/week-03/day-03/source/voice/finalize-voice.py"
+  ],
+  "cwd": "/workspace/spring-framework-lessons",
+  "exit_code": 0,
+  "source_narration_sha256": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+  "executed_script_sha256": "47e99174eb1843858a41e7772f83e70129a91b7d37778fb135514b599c603635",
+  "recorded_utc": "2026-12-09T15:05:49.499847+00:00",
+  "scope": "Actual second finalize invocation after adding index-aware orthographic mapping and superseded-trial audits; successful stdout is identical to retained first finalize stdout."
+}

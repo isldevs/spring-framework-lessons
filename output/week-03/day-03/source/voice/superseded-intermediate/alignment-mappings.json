@@ -1,0 +1,30 @@
+[
+  {
+    "tag": "replace",
+    "expected": [
+      "postconstruct"
+    ],
+    "observed": [
+      "post",
+      "construct"
+    ],
+    "reference_token_start": 3,
+    "reference_token_end_exclusive": 4,
+    "observed_token_start": 3,
+    "observed_token_end_exclusive": 5
+  },
+  {
+    "tag": "replace",
+    "expected": [
+      "postconstruct"
+    ],
+    "observed": [
+      "post",
+      "construct"
+    ],
+    "reference_token_start": 25,
+    "reference_token_end_exclusive": 26,
+    "observed_token_start": 26,
+    "observed_token_end_exclusive": 28
+  }
+]

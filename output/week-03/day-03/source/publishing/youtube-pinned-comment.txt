@@ -1,0 +1,3 @@
+@PostConstruct runs after dependency injection for this managed bean. Other beans can still be lazy or uninitialized, and transactional proxy advice should not be assumed during the callback.
+
+The example uses jakarta.annotation.PostConstruct and setter injection. Constructor injection supplies its arguments during construction. Plain new does not automatically perform Spring injection or invoke the annotation.

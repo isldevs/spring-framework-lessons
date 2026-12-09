@@ -1,0 +1,11 @@
+Constructed does not mean initialized. ☕
+
+Follow PaymentClient as Spring constructs it, injects Settings and invokes jakarta.annotation.PostConstruct. The callback validates the endpoint before the client is used.
+
+Three actual JUnit tests passed, covering callback order, invalid configuration and plain Java construction. The example returns ready:payments.example.test without sending a payment or network request.
+
+The timing concerns this managed bean. Other beans can still be uninitialized, and transactional proxy advice is not guaranteed inside the callback.
+
+Narration is AI-generated.
+
+#SpringFramework #PostConstruct #BeanLifecycle #Java #JavaDevelopers #DependencyInjection #iSLDevs

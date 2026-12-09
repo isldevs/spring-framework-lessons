@@ -1,0 +1,101 @@
+{
+  "changes": [
+    {
+      "tag": "replace",
+      "expected": [
+        "postconstruct"
+      ],
+      "observed": [
+        "post",
+        "construct"
+      ],
+      "reference_token_start": 3,
+      "reference_token_end_exclusive": 4,
+      "observed_token_start": 3,
+      "observed_token_end_exclusive": 5
+    },
+    {
+      "tag": "replace",
+      "expected": [
+        "postconstruct"
+      ],
+      "observed": [
+        "post",
+        "construct"
+      ],
+      "reference_token_start": 25,
+      "reference_token_end_exclusive": 26,
+      "observed_token_start": 26,
+      "observed_token_end_exclusive": 28
+    }
+  ],
+  "mapping_windows": [
+    {
+      "tag": "replace",
+      "expected": [
+        "postconstruct"
+      ],
+      "observed": [
+        "post",
+        "construct"
+      ],
+      "reference_token_start": 3,
+      "reference_token_end_exclusive": 4,
+      "observed_token_start": 3,
+      "observed_token_end_exclusive": 5,
+      "start": 0.88,
+      "end": 1.64,
+      "timing": "Union of actual observed Post/Construct windows; no estimated subword split."
+    },
+    {
+      "tag": "replace",
+      "expected": [
+        "postconstruct"
+      ],
+      "observed": [
+        "post",
+        "construct"
+      ],
+      "reference_token_start": 25,
+      "reference_token_end_exclusive": 26,
+      "observed_token_start": 26,
+      "observed_token_end_exclusive": 28,
+      "start": 11.26,
+      "end": 12.2,
+      "timing": "Union of actual observed Post/Construct windows; no estimated subword split."
+    }
+  ],
+  "mapping_index_semantics": "Token indexes in untouched normalized raw ASR and reference; apply replacements in reverse observed index order.",
+  "raw_asr_score_unchanged": true,
+  "narration_sha256": "7a8d772d520e767af27f9b9fc89f12aa1d81f853cc3637e9f0a9d8b373ad31fc",
+  "caption_count": 16,
+  "caption_word_range": [
+    3,
+    7
+  ],
+  "display_minimum_caption_duration_seconds": 0.9122500000000002,
+  "raw_zero_duration_words": [
+    {
+      "word": " Valid",
+      "start": 19.02,
+      "end": 19.02
+    },
+    {
+      "word": " Construct,",
+      "start": 32.86,
+      "end": 32.86
+    }
+  ],
+  "raw_thanks_word": [
+    {
+      "word": " Thanks",
+      "start": 37.550000000000004,
+      "end": 37.92,
+      "probability": 0.9798330068588257
+    }
+  ],
+  "actual_thanks_segment_start": 37.764458,
+  "sample_edge_clamping": "Outer caption/anchor bounds follow exact source segment sample edits. Raw ASR, including approximate outro onset, remains untouched.",
+  "anchor_semantics": "Observed speech word onsets/endings for constructor/setter supply, Jakarta callback invocation/validation, invalid/valid outcomes, all-beans/proxy boundary and actual tests/recap. These are edit cues, not Spring runtime measurements.",
+  "perceptual_acceptance": "Manual approval pending; no auditory acceptance performed."
+}

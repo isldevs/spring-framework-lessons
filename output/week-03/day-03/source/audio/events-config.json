@@ -1,0 +1,65 @@
+{
+  "narration_sha256": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+  "events": [
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "construction",
+        "supplies"
+      ],
+      "time_seconds": 6.9,
+      "purpose": "Spring supplies Settings through setter injection",
+      "frequency_hz": 440
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "callback",
+        "postconstruct"
+      ],
+      "time_seconds": 11.26,
+      "purpose": "Jakarta PostConstruct callback invoked",
+      "frequency_hz": 523.251
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "outcomes",
+        "invalid"
+      ],
+      "time_seconds": 15.7,
+      "purpose": "Invalid configuration prevents initialization",
+      "frequency_hz": 220
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "outcomes",
+        "valid"
+      ],
+      "time_seconds": 19.02,
+      "purpose": "Separate valid context passes validation",
+      "frequency_hz": 659.255
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "proof",
+        "tests"
+      ],
+      "time_seconds": 29.18,
+      "purpose": "Actual JUnit proof revealed",
+      "frequency_hz": 698.456
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "proof",
+        "complete"
+      ],
+      "time_seconds": 35.17,
+      "purpose": "Completed configuration-to-use overview",
+      "frequency_hz": 783.991
+    }
+  ]
+}

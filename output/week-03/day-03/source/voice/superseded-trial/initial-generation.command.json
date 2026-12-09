@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "/workspace/spring-framework-lessons/output/week-03/day-03/source/voice/generate.py",
+    "--speed",
+    "1.02",
+    "--hook-speed",
+    "1.02",
+    "--voice",
+    "am_puck80_fenrir20"
+  ],
+  "exit_code": 0,
+  "scope": "Fresh seven coherent full utterances after genuine Java gate; cached model only, no older audio."
+}

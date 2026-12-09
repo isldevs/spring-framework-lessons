@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "/workspace/spring-framework-lessons/output/week-03/day-03/source/voice/generate.py",
+    "--speed",
+    "1.02",
+    "--hook-speed",
+    "1.02",
+    "--voice",
+    "am_puck80_fenrir20",
+    "--regenerate-scenes",
+    "5"
+  ],
+  "exit_code": 0,
+  "scope": "Onlywholeutterance5 regenerated; earlierwhole3+4 remain. Allsourceaudiofreshthislesson; noolderaudio/wordsplices."
+}

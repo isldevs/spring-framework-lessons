@@ -1,0 +1,99 @@
+[
+  {
+    "name": "beans-overview",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-09T05:56:25.332247+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Mon, 30 Nov 2026 12:56:02 GMT"
+    },
+    "html_file": "java-doc-beans-overview.html",
+    "text_file": "java-doc-beans-overview.txt",
+    "html_sha256": "b38100ff6401e4664d693ab37e84f6e3fe893602305e15d70e6c630098e953c8",
+    "text_sha256": "e1d22ed967e9de85bdb99be0fbafcc0d729368a92b3aacceae0ac0798dccb3ad",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "postconstruct-reference",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/postconstruct-and-predestroy-annotations.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/postconstruct-and-predestroy-annotations.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-09T05:56:25.351654+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Mon, 30 Nov 2026 12:56:02 GMT"
+    },
+    "html_file": "java-doc-postconstruct-reference.html",
+    "text_file": "java-doc-postconstruct-reference.txt",
+    "html_sha256": "c9ef8cfa5f9d0231d763f024e66ac2f721724808d52921e51ce23685d714331a",
+    "text_sha256": "655c3b5bcce1389d5dae89f8c68198ed29066567678424068e5cc48fa1c870d4",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "common-annotation-api",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/CommonAnnotationBeanPostProcessor.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/annotation/CommonAnnotationBeanPostProcessor.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-09T05:56:25.350212+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Thu, 11 Sep 2025 07:03:06 GMT"
+    },
+    "html_file": "java-doc-common-annotation-api.html",
+    "text_file": "java-doc-common-annotation-api.txt",
+    "html_sha256": "6eca017a08e145c3e9f29b27ec12861a6bf6f8fe2d3ce9ea6ab8614fe4d85ced",
+    "text_sha256": "c13ea59bb50a0dd4eaad45b5838414df88a6dd5a4c56a5362d52cf297486570e",
+    "version_scope": "version-pinned 6.2.11 API"
+  },
+  {
+    "name": "lifecycle-reference",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-09T05:56:25.374071+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Mon, 30 Nov 2026 12:56:02 GMT"
+    },
+    "html_file": "java-doc-lifecycle-reference.html",
+    "text_file": "java-doc-lifecycle-reference.txt",
+    "html_sha256": "e008924a9dd2efe037323b9805ba8b1ddda0a1974d8f154fea08ee3292cb8818",
+    "text_sha256": "f2efa30f60a100d9a83cd56caba802d9c2bc18ca55ddc90de49c24c77f835079",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "transaction-reference",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-09T05:56:25.475716+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Mon, 30 Nov 2026 12:56:02 GMT"
+    },
+    "html_file": "java-doc-transaction-reference.html",
+    "text_file": "java-doc-transaction-reference.txt",
+    "html_sha256": "735b3cf6ec12b009fc476211114219f62907a025072c6ec0316f1b77ae6040a7",
+    "text_sha256": "9df4c2f478cd971e82b46d962db9ae16c009624f40d492370663b12cf07d6991",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "jakarta-postconstruct-api",
+    "requested_url": "https://jakarta.ee/specifications/annotations/2.1/apidocs/jakarta.annotation/jakarta/annotation/PostConstruct.html",
+    "final_url": "https://jakarta.ee/specifications/annotations/2.1/apidocs/jakarta.annotation/jakarta/annotation/PostConstruct.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-09T05:56:25.851898+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "ETag": "\"6b14e7db-256b\"",
+      "Last-Modified": "Sun, 06 Dec 2026 04:43:07 GMT"
+    },
+    "html_file": "java-doc-jakarta-postconstruct-api.html",
+    "text_file": "java-doc-jakarta-postconstruct-api.txt",
+    "html_sha256": "9a10efa729bc25ad93ba8b962c0fa468892e4e8b995760dcb673ec2965c1fab8",
+    "text_sha256": "7d37030c098234824a8ebc46a226c5ba1bc0a25a0b9ce1980de20888b8b874f5",
+    "version_scope": "version-pinned Jakarta Annotations2.1 API"
+  }
+]

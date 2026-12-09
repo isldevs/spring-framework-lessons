@@ -1,0 +1,14 @@
+Your constructor and @PostConstruct run at different times.
+
+In this setter-injection example, Spring constructs PaymentClient, supplies its Settings dependency, then invokes the Jakarta @PostConstruct callback. The callback validates the injected endpoint before ordinary use.
+
+Three real JUnit tests passed: lifecycle order with the dependency available, invalid configuration causing initialization failure, and plain Java construction without automatic injection or callback execution. A lazy-bean control also shows that this callback does not require every bean to be initialized. The standalone example returned ready:payments.example.test.
+
+Use jakarta.annotation.PostConstruct with modern Spring. This is a callback for the managed bean, not a signal that the entire application is ready. Do not assume transactional proxy advice is active during it. Constructor injection supplies arguments during construction; this animation illustrates setter injection.
+
+Verified with Spring Framework 6.2.11, Jakarta Annotation API 2.1.1 and JUnit 5.12.2. The reserved example.test endpoint is validation data; no payment or network request is sent. Narration is AI-generated.
+
+Official Spring reference:
+https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/postconstruct-and-predestroy-annotations.html
+
+#SpringFramework #PostConstruct #BeanLifecycle #Java #DependencyInjection #Shorts #iSLDevs

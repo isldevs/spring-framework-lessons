@@ -1,0 +1,8 @@
+{
+  "narration_sha256": "c4fcd7e44e8b838b10d025da326118481b08743277dc596fb19c9999587eace8",
+  "duration": 39.040416666666665,
+  "source_checks": "PASS",
+  "captions": 15,
+  "raw_wer": 0.07894736842105263,
+  "manual_listening": "PENDING"
+}

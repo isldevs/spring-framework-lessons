@@ -1,0 +1,25 @@
+{
+  "status": "Unaccepted superseded75word candidate: ASRrecognizedbeingsforbeans; no semantic display correction or auditory approval accepted.",
+  "duration_s": 39.257041666666666,
+  "wav_sha256": "fcd65774a14941d14efd2caeb13a22340446be9d1dc233475224d11397cd8b98",
+  "asr_summary": {
+    "model": "faster-whisper small.en int8",
+    "narration_sha256": "fcd65774a14941d14efd2caeb13a22340446be9d1dc233475224d11397cd8b98",
+    "reference_words": 75,
+    "asr_words": 77,
+    "edit_distance": 5,
+    "normalized_word_error_rate": 0.06666666666666667,
+    "transcript": "Your constructor and post construct run at different times. Here, the constructor runs before setter injection. Spring then supplies our configuration dependency. Spring invokes the Jakarta post construct callback to validate our injected configuration. Invalid configuration fails initialization. Valid configuration lets startup continue. Other beings may still be uninitialized. Transactional proxy advice is not guaranteed during this callback. Real context tests verify the order and both outcomes. Construct, inject, validate, then use the bean. Thanks for watching.",
+    "normalization": "lowercase, strip apostrophes, punctuation to word boundaries; no ASR prompt"
+  },
+  "segment_sha256": {
+    "02.wav": "17fad13a8c7b4de5190341303e325918c8de91218c9d5fb6e7247c17126aaeff",
+    "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014",
+    "06.wav": "d83ce71756624b239b946732dfcbb1dfa9ded45c974eba5466f9eb99f2086de4",
+    "04.wav": "99cce12354d70f3aef4836d9c03157c6fa2bf499d23e3704b406aa68c8400a04",
+    "05.wav": "7426b10680672e678ca074b3ab1bce00b16bfe044b8dbb6f9b1a08c69f0276d0",
+    "01.wav": "86319c694e3e0ed15dfcff10c71c8a080190a2723abe19bea741652948f9fcc8",
+    "03.wav": "11866f417c028864bf147478bb2675557f7b0d5830286b0109bd2ab4c504e864"
+  },
+  "audio_retention": "Only finalacceptedalignmentWAVwillbedelivered; thiscandidateinput/log/rawASR/hashretained, no duplicateWAV."
+}

@@ -1,0 +1,35 @@
+{
+  "font_files_and_notices": [
+    {
+      "file": "source/animation/assets/DejaVu-LICENSE.txt",
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "bytes": 3859,
+      "immutable_source": "output/week-03/day-02/source/animation/assets/DejaVu-LICENSE.txt"
+    },
+    {
+      "file": "source/animation/assets/DejaVuSansMono.ttf",
+      "sha256": "54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8",
+      "bytes": 343140,
+      "immutable_source": "output/week-03/day-02/source/animation/assets/DejaVuSansMono.ttf"
+    },
+    {
+      "file": "source/animation/assets/Inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "bytes": 4377,
+      "immutable_source": "output/week-03/day-02/source/animation/assets/Inter-OFL.txt"
+    },
+    {
+      "file": "source/animation/assets/Inter-Variable.ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "bytes": 876576,
+      "immutable_source": "output/week-03/day-02/source/animation/assets/Inter-Variable.ttf"
+    },
+    {
+      "file": "source/animation/assets/inter-provenance.json",
+      "sha256": "823762cd1fbd953bdf4dcaf4916ae804b1e878c472b23f58039c9826ce7bbd5b",
+      "bytes": 2246,
+      "immutable_source": "output/week-03/day-02/source/animation/assets/inter-provenance.json"
+    }
+  ],
+  "status": "PASS current copied font bytes equal retained immutable font/license/provenance source"
+}

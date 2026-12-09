@@ -1,0 +1,177 @@
+synth 0 Your constructor and PostConstruct run at different times. speed 1.02
+single scene batch; phonemes 63
+duration 3.2180416666666667 total 3.2980416666666668 phoneme timings 0
+synth 1 Here, the constructor runs before setter injection. Spring then supplies our configuration dependency. speed 1.02
+single scene batch; phonemes 109
+duration 6.464666666666667 total 9.842708333333334 phoneme timings 0
+synth 2 A Spring post-processor invokes the Jakarta PostConstruct callback. It validates configuration using the injected dependency. speed 1.02
+single scene batch; phonemes 144
+duration 8.655666666666667 total 18.578375 phoneme timings 0
+synth 3 Invalid configuration fails initialization. Valid configuration lets this bean become ready for normal use. speed 1.02
+single scene batch; phonemes 123
+duration 7.414458333333333 total 26.072833333333335 phoneme timings 0
+synth 4 That does not mean every bean is ready. Transactional proxy advice is not guaranteed during this callback. speed 1.02
+single scene batch; phonemes 114
+duration 6.630416666666667 total 32.78325 phoneme timings 0
+synth 5 Real context tests verify the order and both outcomes. Construct, inject, validate, then use the bean. speed 1.02
+single scene batch; phonemes 120
+duration 7.286291666666667 total 42.069541666666666 phoneme timings 0
+synth 6 Thanks for watching. speed 1.02
+single scene batch; phonemes 21
+duration 1.09075 total 43.410291666666666 phoneme timings 0
+{
+  "sample_rate": 48000,
+  "voice": "am_puck80_fenrir20",
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "delivery_target": "Younger to middle adult male; smooth, connected explanation. No pitch shifting. Perceived age and naturalness require listening acceptance.",
+  "speed": 1.02,
+  "hook_speed": 1.02,
+  "inference_speed_per_scene": {
+    "1": 1.02,
+    "2": 1.02,
+    "3": 1.02,
+    "4": 1.02,
+    "5": 1.02,
+    "6": 1.02,
+    "7": 1.02
+  },
+  "one_inference_batch_per_scene": true,
+  "regenerated_scene_only": null,
+  "regenerated_scenes": [],
+  "reused_scene_segments": [],
+  "recap_hold_seconds": 2.0,
+  "recap_hold_start": 40.069542,
+  "recap_hold_end": 42.069542,
+  "thanks_start": 42.069542,
+  "thanks_end": 43.410292,
+  "duration": 43.410291666666666,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 3.298042
+    },
+    {
+      "scene": 2,
+      "start": 3.298042,
+      "end": 9.842708
+    },
+    {
+      "scene": 3,
+      "start": 9.842708,
+      "end": 18.578375
+    },
+    {
+      "scene": 4,
+      "start": 18.578375,
+      "end": 26.072833
+    },
+    {
+      "scene": 5,
+      "start": 26.072833,
+      "end": 32.78325
+    },
+    {
+      "scene": 6,
+      "start": 32.78325,
+      "end": 42.069542
+    },
+    {
+      "scene": 7,
+      "start": 42.069542,
+      "end": 43.410292
+    }
+  ],
+  "phrases": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 3.218042,
+      "text": "Your constructor and PostConstruct run at different times."
+    },
+    {
+      "scene": 2,
+      "start": 3.298042,
+      "end": 9.762708,
+      "text": "Here, the constructor runs before setter injection. Spring then supplies our configuration dependency."
+    },
+    {
+      "scene": 3,
+      "start": 9.842708,
+      "end": 18.498375,
+      "text": "A Spring post-processor invokes the Jakarta PostConstruct callback. It validates configuration using the injected dependency."
+    },
+    {
+      "scene": 4,
+      "start": 18.578375,
+      "end": 25.992833,
+      "text": "Invalid configuration fails initialization. Valid configuration lets this bean become ready for normal use."
+    },
+    {
+      "scene": 5,
+      "start": 26.072833,
+      "end": 32.70325,
+      "text": "That does not mean every bean is ready. Transactional proxy advice is not guaranteed during this callback."
+    },
+    {
+      "scene": 6,
+      "start": 32.78325,
+      "end": 40.069542,
+      "text": "Real context tests verify the order and both outcomes. Construct, inject, validate, then use the bean."
+    },
+    {
+      "scene": 7,
+      "start": 42.069542,
+      "end": 43.160292,
+      "text": "Thanks for watching."
+    }
+  ],
+  "captions": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 3.218042,
+      "text": "Your constructor and PostConstruct run at different times."
+    },
+    {
+      "scene": 2,
+      "start": 3.298042,
+      "end": 9.762708,
+      "text": "Here, the constructor runs before setter injection. Spring then supplies our configuration dependency."
+    },
+    {
+      "scene": 3,
+      "start": 9.842708,
+      "end": 18.498375,
+      "text": "A Spring post-processor invokes the Jakarta PostConstruct callback. It validates configuration using the injected dependency."
+    },
+    {
+      "scene": 4,
+      "start": 18.578375,
+      "end": 25.992833,
+      "text": "Invalid configuration fails initialization. Valid configuration lets this bean become ready for normal use."
+    },
+    {
+      "scene": 5,
+      "start": 26.072833,
+      "end": 32.70325,
+      "text": "That does not mean every bean is ready. Transactional proxy advice is not guaranteed during this callback."
+    },
+    {
+      "scene": 6,
+      "start": 32.78325,
+      "end": 40.069542,
+      "text": "Real context tests verify the order and both outcomes. Construct, inject, validate, then use the bean."
+    },
+    {
+      "scene": 7,
+      "start": 42.069542,
+      "end": 43.160292,
+      "text": "Thanks for watching."
+    }
+  ],
+  "caption_method": "Scene utterance boundaries are exact synthesis edit points. Shorter display captions will use independent ASR word timing."
+}

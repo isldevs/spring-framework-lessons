@@ -1,0 +1,24 @@
+{
+  "samples": 397,
+  "unique_text_bounds": 136,
+  "violations": [],
+  "shape_violations": [],
+  "caption_region_overlaps": [],
+  "source_frame0_cover_exact": true,
+  "passed": true
+}
+0 2343
+300 2343
+600 2343
+900 2343
+1200 2343
+1500 2343
+1800 2343
+2100 2343
+{
+  "frames": 2343,
+  "fps": 60,
+  "duration": 39.05,
+  "bytes": 1269120,
+  "sha256": "8141d218ddf64c103c26cf81904e64805c2a426640a899228149fe3ac915dfba"
+}
