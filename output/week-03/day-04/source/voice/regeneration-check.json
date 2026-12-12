@@ -1,0 +1,16 @@
+{
+  "changed_from_initial": [
+    "03.wav"
+  ],
+  "current_segment_sha256": {
+    "01.wav": "ea005c54b02c256f181532faafd82d985bae54987201d2ae531717779605a995",
+    "02.wav": "cb128c8e1a50a98646328ca4558d84f2505b3a32983b542948dfe5b1ba7c7268",
+    "03.wav": "0854bb216ae7f9f3c999511d99ca0fcc7f0d132ff5348fcf2420742b56247853",
+    "04.wav": "9594dbd8760d0fb9745c906e94ff77a5ca76a5f74099e8adb5fcab4b7c2ffc81",
+    "05.wav": "19eb1e5c01e9719afaac5adef805fd0466c4c98908fe92dbd3191435285cc492",
+    "06.wav": "be05f081e75047181df92d8307d2d2f7b95d4c59f1c2aa2a69a24aa1bbcd4473",
+    "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014"
+  },
+  "other_six_same_lesson_segments_unchanged": true,
+  "only_whole_utterance_regenerated": 3
+}

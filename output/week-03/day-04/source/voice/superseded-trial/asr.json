@@ -1,0 +1,578 @@
+{
+  "model": "faster-whisper small.en int8",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.98,
+      "text": " One initialization exception can stop your entire app.",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " One",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.8559364080429077
+        },
+        {
+          "word": " initialization",
+          "start": 0.2,
+          "end": 0.74,
+          "probability": 0.9726477265357971
+        },
+        {
+          "word": " exception",
+          "start": 0.74,
+          "end": 1.34,
+          "probability": 0.9967603087425232
+        },
+        {
+          "word": " can",
+          "start": 1.34,
+          "end": 1.72,
+          "probability": 0.9934424161911011
+        },
+        {
+          "word": " stop",
+          "start": 1.72,
+          "end": 2.04,
+          "probability": 0.9970036149024963
+        },
+        {
+          "word": " your",
+          "start": 2.04,
+          "end": 2.24,
+          "probability": 0.9905063509941101
+        },
+        {
+          "word": " entire",
+          "start": 2.24,
+          "end": 2.6,
+          "probability": 0.9986028075218201
+        },
+        {
+          "word": " app.",
+          "start": 2.6,
+          "end": 2.98,
+          "probability": 0.9929268956184387
+        }
+      ]
+    },
+    {
+      "start": 3.56,
+      "end": 5.9,
+      "text": " During refresh, Spring creates our eager Singleton",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " During",
+          "start": 3.56,
+          "end": 3.56,
+          "probability": 0.9702814221382141
+        },
+        {
+          "word": " refresh,",
+          "start": 3.56,
+          "end": 3.98,
+          "probability": 0.9733684659004211
+        },
+        {
+          "word": " Spring",
+          "start": 4.44,
+          "end": 4.44,
+          "probability": 0.9158197641372681
+        },
+        {
+          "word": " creates",
+          "start": 4.44,
+          "end": 4.94,
+          "probability": 0.994384765625
+        },
+        {
+          "word": " our",
+          "start": 4.94,
+          "end": 5.14,
+          "probability": 0.9968519806861877
+        },
+        {
+          "word": " eager",
+          "start": 5.14,
+          "end": 5.42,
+          "probability": 0.9830758571624756
+        },
+        {
+          "word": " Singleton",
+          "start": 5.42,
+          "end": 5.9,
+          "probability": 0.7776136100292206
+        }
+      ]
+    },
+    {
+      "start": 5.9,
+      "end": 8.02,
+      "text": " and runs its configuration check.",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " and",
+          "start": 5.9,
+          "end": 6.3,
+          "probability": 0.9424499869346619
+        },
+        {
+          "word": " runs",
+          "start": 6.3,
+          "end": 6.62,
+          "probability": 0.9946839213371277
+        },
+        {
+          "word": " its",
+          "start": 6.62,
+          "end": 6.88,
+          "probability": 0.9738736748695374
+        },
+        {
+          "word": " configuration",
+          "start": 6.88,
+          "end": 7.48,
+          "probability": 0.9717812538146973
+        },
+        {
+          "word": " check.",
+          "start": 7.48,
+          "end": 8.02,
+          "probability": 0.9969304203987122
+        }
+      ]
+    },
+    {
+      "start": 8.56,
+      "end": 10.32,
+      "text": " In valid settings, throw an exception.",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " In",
+          "start": 8.56,
+          "end": 8.66,
+          "probability": 0.925416886806488
+        },
+        {
+          "word": " valid",
+          "start": 8.66,
+          "end": 8.9,
+          "probability": 0.9586910605430603
+        },
+        {
+          "word": " settings,",
+          "start": 8.9,
+          "end": 9.42,
+          "probability": 0.9937700629234314
+        },
+        {
+          "word": " throw",
+          "start": 9.56,
+          "end": 9.76,
+          "probability": 0.9297983050346375
+        },
+        {
+          "word": " an",
+          "start": 9.76,
+          "end": 9.92,
+          "probability": 0.9810945987701416
+        },
+        {
+          "word": " exception.",
+          "start": 9.92,
+          "end": 10.32,
+          "probability": 0.978188693523407
+        }
+      ]
+    },
+    {
+      "start": 10.94,
+      "end": 13.04,
+      "text": " Spring wraps it in a beam creation exception",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " Spring",
+          "start": 10.94,
+          "end": 11.1,
+          "probability": 0.9946120977401733
+        },
+        {
+          "word": " wraps",
+          "start": 11.1,
+          "end": 11.4,
+          "probability": 0.9959439635276794
+        },
+        {
+          "word": " it",
+          "start": 11.4,
+          "end": 11.66,
+          "probability": 0.9962357878684998
+        },
+        {
+          "word": " in",
+          "start": 11.66,
+          "end": 11.8,
+          "probability": 0.9948910474777222
+        },
+        {
+          "word": " a",
+          "start": 11.8,
+          "end": 11.9,
+          "probability": 0.993720531463623
+        },
+        {
+          "word": " beam",
+          "start": 11.9,
+          "end": 12.04,
+          "probability": 0.2922319769859314
+        },
+        {
+          "word": " creation",
+          "start": 12.04,
+          "end": 12.5,
+          "probability": 0.8840863108634949
+        },
+        {
+          "word": " exception",
+          "start": 12.5,
+          "end": 13.04,
+          "probability": 0.9966341853141785
+        }
+      ]
+    },
+    {
+      "start": 13.04,
+      "end": 14.24,
+      "text": " and refresh fails.",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " and",
+          "start": 13.04,
+          "end": 13.44,
+          "probability": 0.7075840830802917
+        },
+        {
+          "word": " refresh",
+          "start": 13.44,
+          "end": 13.76,
+          "probability": 0.9179713726043701
+        },
+        {
+          "word": " fails.",
+          "start": 13.76,
+          "end": 14.24,
+          "probability": 0.987618088722229
+        }
+      ]
+    },
+    {
+      "start": 15.02,
+      "end": 16.96,
+      "text": " Lazy initialization can fail later",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " Lazy",
+          "start": 15.02,
+          "end": 15.24,
+          "probability": 0.9812321662902832
+        },
+        {
+          "word": " initialization",
+          "start": 15.24,
+          "end": 15.86,
+          "probability": 0.9946095943450928
+        },
+        {
+          "word": " can",
+          "start": 15.86,
+          "end": 16.3,
+          "probability": 0.9981387853622437
+        },
+        {
+          "word": " fail",
+          "start": 16.3,
+          "end": 16.58,
+          "probability": 0.9974907636642456
+        },
+        {
+          "word": " later",
+          "start": 16.58,
+          "end": 16.96,
+          "probability": 0.9983230233192444
+        }
+      ]
+    },
+    {
+      "start": 16.96,
+      "end": 19.52,
+      "text": " while this running context remains active.",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " while",
+          "start": 16.96,
+          "end": 17.32,
+          "probability": 0.6483681797981262
+        },
+        {
+          "word": " this",
+          "start": 17.32,
+          "end": 17.54,
+          "probability": 0.9970899820327759
+        },
+        {
+          "word": " running",
+          "start": 17.54,
+          "end": 17.86,
+          "probability": 0.99104905128479
+        },
+        {
+          "word": " context",
+          "start": 17.86,
+          "end": 18.46,
+          "probability": 0.9961976408958435
+        },
+        {
+          "word": " remains",
+          "start": 18.46,
+          "end": 18.92,
+          "probability": 0.9981417655944824
+        },
+        {
+          "word": " active.",
+          "start": 18.92,
+          "end": 19.52,
+          "probability": 0.9989503026008606
+        }
+      ]
+    },
+    {
+      "start": 20.0,
+      "end": 22.54,
+      "text": " Correct the endpoint and refresh a new context.",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " Correct",
+          "start": 20.0,
+          "end": 20.24,
+          "probability": 0.9864596128463745
+        },
+        {
+          "word": " the",
+          "start": 20.24,
+          "end": 20.48,
+          "probability": 0.9981396198272705
+        },
+        {
+          "word": " endpoint",
+          "start": 20.48,
+          "end": 20.86,
+          "probability": 0.9253224730491638
+        },
+        {
+          "word": " and",
+          "start": 20.86,
+          "end": 21.18,
+          "probability": 0.9864541888237
+        },
+        {
+          "word": " refresh",
+          "start": 21.18,
+          "end": 21.6,
+          "probability": 0.9991862177848816
+        },
+        {
+          "word": " a",
+          "start": 21.6,
+          "end": 21.8,
+          "probability": 0.9955469369888306
+        },
+        {
+          "word": " new",
+          "start": 21.8,
+          "end": 21.96,
+          "probability": 0.9993071556091309
+        },
+        {
+          "word": " context.",
+          "start": 21.96,
+          "end": 22.54,
+          "probability": 0.996908962726593
+        }
+      ]
+    },
+    {
+      "start": 23.0,
+      "end": 24.72,
+      "text": " The Singleton now initializes.",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " The",
+          "start": 23.0,
+          "end": 23.08,
+          "probability": 0.9933624267578125
+        },
+        {
+          "word": " Singleton",
+          "start": 23.08,
+          "end": 23.5,
+          "probability": 0.9708558022975922
+        },
+        {
+          "word": " now",
+          "start": 23.5,
+          "end": 23.92,
+          "probability": 0.9965795874595642
+        },
+        {
+          "word": " initializes.",
+          "start": 23.92,
+          "end": 24.72,
+          "probability": 0.9929029941558838
+        }
+      ]
+    },
+    {
+      "start": 25.46,
+      "end": 27.6,
+      "text": " Real tests verify all three cases.",
+      "avg_logprob": -0.0849015864615257,
+      "words": [
+        {
+          "word": " Real",
+          "start": 25.46,
+          "end": 25.6,
+          "probability": 0.8527849912643433
+        },
+        {
+          "word": " tests",
+          "start": 25.6,
+          "end": 25.96,
+          "probability": 0.973887026309967
+        },
+        {
+          "word": " verify",
+          "start": 25.96,
+          "end": 26.32,
+          "probability": 0.9974391460418701
+        },
+        {
+          "word": " all",
+          "start": 26.32,
+          "end": 26.84,
+          "probability": 0.999144434928894
+        },
+        {
+          "word": " three",
+          "start": 26.84,
+          "end": 27.12,
+          "probability": 0.9606014490127563
+        },
+        {
+          "word": " cases.",
+          "start": 27.12,
+          "end": 27.6,
+          "probability": 0.9987226128578186
+        }
+      ]
+    },
+    {
+      "start": 27.6,
+      "end": 31.4,
+      "text": " Read the root cause, fix configuration, then retry startup.",
+      "avg_logprob": -0.3234870054505088,
+      "words": [
+        {
+          "word": " Read",
+          "start": 27.6,
+          "end": 28.2,
+          "probability": 0.6893872022628784
+        },
+        {
+          "word": " the",
+          "start": 28.2,
+          "end": 28.36,
+          "probability": 0.9583960771560669
+        },
+        {
+          "word": " root",
+          "start": 28.36,
+          "end": 28.5,
+          "probability": 0.9590736627578735
+        },
+        {
+          "word": " cause,",
+          "start": 28.5,
+          "end": 28.9,
+          "probability": 0.8830890655517578
+        },
+        {
+          "word": " fix",
+          "start": 29.22,
+          "end": 29.3,
+          "probability": 0.9645789861679077
+        },
+        {
+          "word": " configuration,",
+          "start": 29.3,
+          "end": 29.94,
+          "probability": 0.9927049279212952
+        },
+        {
+          "word": " then",
+          "start": 30.42,
+          "end": 30.5,
+          "probability": 0.9834480285644531
+        },
+        {
+          "word": " retry",
+          "start": 30.5,
+          "end": 30.96,
+          "probability": 0.9827625155448914
+        },
+        {
+          "word": " startup.",
+          "start": 30.96,
+          "end": 31.4,
+          "probability": 0.883719265460968
+        }
+      ]
+    },
+    {
+      "start": 33.54,
+      "end": 34.74,
+      "text": " Thanks for watching.",
+      "avg_logprob": -0.3234870054505088,
+      "words": [
+        {
+          "word": " Thanks",
+          "start": 33.54,
+          "end": 34.12,
+          "probability": 0.9823233485221863
+        },
+        {
+          "word": " for",
+          "start": 34.12,
+          "end": 34.3,
+          "probability": 0.9989504814147949
+        },
+        {
+          "word": " watching.",
+          "start": 34.3,
+          "end": 34.74,
+          "probability": 0.998808741569519
+        }
+      ]
+    }
+  ]
+}

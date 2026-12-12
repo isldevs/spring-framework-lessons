@@ -1,0 +1,34 @@
+{
+  "record_date": "2026-12-11",
+  "requested_filename": "78_WEEK_OVERVIEW.md",
+  "remote_repository": "isldevs/spring-framework-lessons",
+  "remote_ref": "master",
+  "remote_tree_sha": "81b884e752821174f7cdee820e5de8577b397f18",
+  "remote_tree_entries": 7621,
+  "remote_tree_truncated": false,
+  "remote_curriculum_matches": [],
+  "broad_search_candidates": [
+    "output/week-03/day-01/source/evidence/curriculum-local-check.json",
+    "output/week-03/day-01/source/evidence/curriculum-remote-check.json",
+    "output/week-03/day-01/source/evidence/java-doc-beans-overview.html",
+    "output/week-03/day-01/source/evidence/java-doc-beans-overview.txt",
+    "output/week-03/day-02/source/evidence/curriculum-local-check.json",
+    "output/week-03/day-02/source/evidence/curriculum-remote-check.json",
+    "output/week-03/day-02/source/evidence/java-doc-beans-overview.html",
+    "output/week-03/day-02/source/evidence/java-doc-beans-overview.txt",
+    "output/week-03/day-03/source/evidence/curriculum-local-check.json",
+    "output/week-03/day-03/source/evidence/curriculum-remote-check.json",
+    "output/week-03/day-03/source/evidence/java-doc-beans-overview.html",
+    "output/week-03/day-03/source/evidence/java-doc-beans-overview.txt"
+  ],
+  "fetch_file_result": {
+    "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+    "error_code": "NOT_FOUND",
+    "error_data": {
+      "message": "Not Found",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "404"
+    }
+  },
+  "preservation": "No curriculum document created, changed, renamed or replaced. Supplied locked Initialization failure topic,2026-12-03date and proposed19:00Asia/Phnom_Penh time govern this production. Original overview unavailability remains a curriculum-verification limitation."
+}

@@ -1,0 +1,113 @@
+{
+  "version": "6.2.11",
+  "artifacts": [
+    {
+      "artifact": "spring-beans",
+      "version": "6.2.11",
+      "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "artifact_http_status_this_run": null,
+      "retrieval_mode": "cached pinned artifact bytes; freshly verified published checksum",
+      "origin_cache_or_download_file": "/workspace/spring-framework-lessons/output/week-03/day-03/source/evidence/java-framework-source-spring-beans-6.2.11-sources.jar",
+      "jar_file": "java-framework-source-spring-beans-6.2.11-sources.jar",
+      "jar_sha256": "f5fcf8046c9f5e0ef7cd183d2ac6b0e5d23cd7f27c174234243c71a5e6399c75",
+      "jar_bytes": 741000,
+      "published_sha1": "ae16c166c03cd2663012a2270c5cd95e01fcd59e",
+      "published_sha1_verified": true,
+      "published_checksum_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar.sha1",
+      "published_checksum_final_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar.sha1",
+      "published_checksum_http_status": 200,
+      "checksum_file": "java-framework-source-spring-beans-6.2.11-sources.jar.sha1",
+      "checked_utc": "2026-12-11T02:07:18.131260+00:00",
+      "license": "Apache-2.0; original source headers retained; license and notices retained from matching binary release",
+      "sources": [
+        {
+          "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+          "local_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+          "sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+          "bytes": 80847
+        },
+        {
+          "jar_entry": "org/springframework/beans/factory/support/AbstractBeanFactory.java",
+          "local_file": "java-framework-source-AbstractBeanFactory.java",
+          "sha256": "3abfe00adc90fe08447fc8e762c88a946ccdc0bc2a44d301de7092c957fe9571",
+          "bytes": 80112
+        },
+        {
+          "jar_entry": "org/springframework/beans/factory/support/DefaultListableBeanFactory.java",
+          "local_file": "java-framework-source-DefaultListableBeanFactory.java",
+          "sha256": "478406aa60324c84a7dbd5099e5d518ad2f38f66d029485bf6d858fc56576722",
+          "bytes": 103191
+        }
+      ],
+      "license_provenance": {
+        "binary_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11.jar",
+        "binary_sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+        "published_sha1": "8d92eb837b70094d7316f6a07770eefd360bc53c",
+        "published_sha1_verified": true,
+        "published_checksum_http_status": 200,
+        "files": [
+          {
+            "jar_entry": "META-INF/license.txt",
+            "local_file": "java-framework-source-spring-beans-license.txt",
+            "sha256": "3826b6af06dd7f9a82fa25a4359569a71b444f8489813abbc9803e7eb17fde8b",
+            "bytes": 15694
+          },
+          {
+            "jar_entry": "META-INF/notice.txt",
+            "local_file": "java-framework-source-spring-beans-notice.txt",
+            "sha256": "cc00a811828235903e7549f1d6a87bb2b1b2efaa21022316cb28d9b80f5ff337",
+            "bytes": 477
+          }
+        ]
+      }
+    },
+    {
+      "artifact": "spring-context",
+      "version": "6.2.11",
+      "url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "artifact_http_status_this_run": null,
+      "retrieval_mode": "cached pinned artifact bytes; freshly verified published checksum",
+      "origin_cache_or_download_file": "/workspace/spring-framework-lessons/output/week-03/day-03/source/evidence/java-framework-source-spring-context-6.2.11-sources.jar",
+      "jar_file": "java-framework-source-spring-context-6.2.11-sources.jar",
+      "jar_sha256": "1ec25d5a55ddbff9d31c8f2e4f3f3425b1314ef15a23b64ae5b7c5a3f58d4bd3",
+      "jar_bytes": 1107624,
+      "published_sha1": "77ad939d2d216f53b3627fc50c37c27fb04fcb6f",
+      "published_sha1_verified": true,
+      "published_checksum_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar.sha1",
+      "published_checksum_final_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar.sha1",
+      "published_checksum_http_status": 200,
+      "checksum_file": "java-framework-source-spring-context-6.2.11-sources.jar.sha1",
+      "checked_utc": "2026-12-11T02:07:18.376518+00:00",
+      "license": "Apache-2.0; original source headers retained; license and notices retained from matching binary release",
+      "sources": [
+        {
+          "jar_entry": "org/springframework/context/support/AbstractApplicationContext.java",
+          "local_file": "java-framework-source-AbstractApplicationContext.java",
+          "sha256": "79db2aff205f86d73e8ec10fd101303b0093c0ca66cd2c78ceca3105963645b5",
+          "bytes": 60070
+        }
+      ],
+      "license_provenance": {
+        "binary_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11.jar",
+        "binary_sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+        "published_sha1": "bbfb4d55385b2b65ecaf04937d209cf467eaba2f",
+        "published_sha1_verified": true,
+        "published_checksum_http_status": 200,
+        "files": [
+          {
+            "jar_entry": "META-INF/license.txt",
+            "local_file": "java-framework-source-spring-context-license.txt",
+            "sha256": "3826b6af06dd7f9a82fa25a4359569a71b444f8489813abbc9803e7eb17fde8b",
+            "bytes": 15694
+          },
+          {
+            "jar_entry": "META-INF/notice.txt",
+            "local_file": "java-framework-source-spring-context-notice.txt",
+            "sha256": "cc00a811828235903e7549f1d6a87bb2b1b2efaa21022316cb28d9b80f5ff337",
+            "bytes": 477
+          }
+        ]
+      }
+    }
+  ]
+}

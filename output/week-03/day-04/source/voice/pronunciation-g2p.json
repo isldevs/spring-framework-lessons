@@ -1,0 +1,58 @@
+{
+  "word_distinctions": {
+    "Spring": "spɹˈɪŋ",
+    "bean creation exception": "bˈiːn kɹiːˈeɪʃən ɛksˈɛpʃən",
+    "initialization": "ɪnˌɪʃəlᵻzˈeɪʃən",
+    "eager singleton": "ˈiːɡɚ sˈɪŋɡəltən",
+    "configuration": "kənfˌɪɡjɚɹˈeɪʃən",
+    "refresh": "ɹᵻfɹˈɛʃ",
+    "lazy initialization": "lˈeɪzi ɪnˌɪʃəlᵻzˈeɪʃən",
+    "root cause": "ɹˈuːt kˈɔːz",
+    "endpoint": "ɛndpˈɔɪnt",
+    "Thanks for watching.": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ."
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "text": "One initialization exception can stop your entire app.",
+      "phonemes": "wˈʌn ɪnˌɪʃəlᵻzˈeɪʃən ɛksˈɛpʃən kæn stˈɑːp jʊɹ ɛntˈaɪɚɹ ˈæp.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 2,
+      "text": "During refresh, Spring creates our eager singleton and runs its configuration check.",
+      "phonemes": "dˈʊɹɹɪŋ ɹᵻfɹˈɛʃ, spɹˈɪŋ kɹiːˈeɪts ˌaʊɚɹ ˈiːɡɚ sˈɪŋɡəltən ænd ɹˈʌnz ɪts kənfˌɪɡjɚɹˈeɪʃən tʃˈɛk.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 3,
+      "text": "Invalid settings throw an exception. Spring wraps the root cause, so the context cannot finish starting.",
+      "phonemes": "ɪnvˈælɪd sˈɛɾɪŋz θɹˈoʊ ɐn ɛksˈɛpʃən. spɹˈɪŋ ɹˈæps ðə ɹˈuːt kˈɔːz, sˌoʊ ðə kˈɑːntɛkst kænˈɑːt fˈɪnɪʃ stˈɑːɹɾɪŋ.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 4,
+      "text": "Lazy initialization can fail later, while this running context remains active.",
+      "phonemes": "lˈeɪzi ɪnˌɪʃəlᵻzˈeɪʃən kæn fˈeɪl lˈeɪɾɚ, wˌaɪl ðɪs ɹˈʌnɪŋ kˈɑːntɛkst ɹᵻmˈeɪnz ˈæktɪv.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 5,
+      "text": "Correct the endpoint and refresh a new context. The singleton now initializes.",
+      "phonemes": "kɚɹˈɛkt ðɪ ɛndpˈɔɪnt ænd ɹᵻfɹˈɛʃ ɐ nˈuː kˈɑːntɛkst. ðə sˈɪŋɡəltən nˈaʊ ɪnˈɪʃəlˌaɪzᵻz.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 6,
+      "text": "Real tests verify all three cases. Read the root cause, fix configuration, then retry startup.",
+      "phonemes": "ɹˈiːəl tˈɛsts vˈɛɹᵻfˌaɪ ˈɔːl θɹˈiː kˈeɪsᵻz. ɹˈiːd ðə ɹˈuːt kˈɔːz, fˈɪks kənfˌɪɡjɚɹˈeɪʃən, ðˈɛn ɹˈiːtɹaɪ stˈɑːɹɾʌp.",
+      "inference_batches": 1
+    },
+    {
+      "scene": 7,
+      "text": "Thanks for watching.",
+      "phonemes": "θˈæŋks fɔːɹ wˈɑːtʃɪŋ.",
+      "inference_batches": 1
+    }
+  ]
+}

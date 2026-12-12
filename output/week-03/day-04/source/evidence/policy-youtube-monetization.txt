@@ -1,0 +1,8 @@
+YouTube channel monetization policies - YouTube Help
+https://support.google.com/youtube/answer/1311392?hl=en
+HTTP 200
+ResponseSHA256 434ce64098e0994a4d8ec9250d8fe9b986ccae245def5f9c7a3655cb86192f79
+
+Exact excerpt (<=25words):
+We are also renaming this policy from “repetitious content” to “inauthentic content.” This type of content has always been ineligible for monetization under our existing
+

@@ -1,0 +1,16 @@
+{
+  "topic": "Initialization failure",
+  "theme": "Bean Lifecycle",
+  "publication_date": "2026-12-03",
+  "proposed_time": "19:00 Asia/Phnom_Penh",
+  "phrases": [
+    "One initialization exception can stop your entire app.",
+    "During refresh, Spring creates our eager singleton and runs its configuration check.",
+    "Invalid settings throw an exception. Spring wraps it in a bean creation exception, and refresh fails.",
+    "Lazy initialization can fail later, while this running context remains active.",
+    "Correct the endpoint and refresh a new context. The singleton now initializes.",
+    "Real tests verify all three cases. Read the root cause, fix configuration, then retry startup.",
+    "Thanks for watching."
+  ],
+  "status": "Historical original synthesis inputs reconstructed literally from its retained exact timing; later source script was already revised."
+}

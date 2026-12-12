@@ -1,0 +1,270 @@
+{
+  "changes": [
+    {
+      "tag": "replace",
+      "expected": [
+        "invalid"
+      ],
+      "observed": [
+        "in",
+        "valid"
+      ],
+      "reference_token_start": 20,
+      "reference_token_end_exclusive": 21,
+      "observed_token_start": 20,
+      "observed_token_end_exclusive": 22
+    }
+  ],
+  "mapping_windows": [
+    {
+      "tag": "replace",
+      "expected": [
+        "invalid"
+      ],
+      "observed": [
+        "in",
+        "valid"
+      ],
+      "reference_token_start": 20,
+      "reference_token_end_exclusive": 21,
+      "observed_token_start": 20,
+      "observed_token_end_exclusive": 22,
+      "start": 8.56,
+      "end": 8.9,
+      "timing": "Union of actual observed windows for identical-letter orthographic boundary; no estimated subword split."
+    }
+  ],
+  "mapping_index_semantics": "Token indexes in untouched normalized raw ASR and reference; apply replacements in reverse observed index order.",
+  "orthographic_scope": "Joining inspected observed token letters yields the exact intended token; no semantic substitutions accepted.",
+  "anchor_word_windows": {
+    "create": {
+      "refresh": {
+        "word": " refresh,",
+        "start": 3.56,
+        "end": 4.0,
+        "probability": 0.970377504825592,
+        "token": "refresh",
+        "raw_token_index": 9
+      },
+      "creates": {
+        "word": " creates",
+        "start": 4.44,
+        "end": 4.94,
+        "probability": 0.9947354197502136,
+        "token": "creates",
+        "raw_token_index": 11
+      },
+      "eager": {
+        "word": " eager",
+        "start": 5.14,
+        "end": 5.42,
+        "probability": 0.9849745035171509,
+        "token": "eager",
+        "raw_token_index": 13
+      },
+      "check": {
+        "word": " check.",
+        "start": 7.48,
+        "end": 8.02,
+        "probability": 0.996545135974884,
+        "token": "check",
+        "raw_token_index": 19
+      }
+    },
+    "failure": {
+      "invalid": {
+        "token": "invalid",
+        "word": "invalid",
+        "start": 8.56,
+        "end": 8.9,
+        "raw_token_indexes": [
+          20,
+          21
+        ]
+      },
+      "throw": {
+        "word": " throw",
+        "start": 9.56,
+        "end": 9.76,
+        "probability": 0.929264485836029,
+        "token": "throw",
+        "raw_token_index": 23
+      },
+      "wrap": {
+        "word": " wraps",
+        "start": 11.12,
+        "end": 11.46,
+        "probability": 0.992234468460083,
+        "token": "wraps",
+        "raw_token_index": 27
+      },
+      "rootcause": {
+        "word": " root",
+        "start": 11.7,
+        "end": 11.88,
+        "probability": 0.9718055725097656,
+        "token": "root",
+        "raw_token_index": 29
+      },
+      "context": {
+        "word": " context",
+        "start": 12.7,
+        "end": 13.14,
+        "probability": 0.9916844367980957,
+        "token": "context",
+        "raw_token_index": 33
+      },
+      "cannot": {
+        "word": " cannot",
+        "start": 13.14,
+        "end": 13.58,
+        "probability": 0.9683788418769836,
+        "token": "cannot",
+        "raw_token_index": 34
+      },
+      "finish": {
+        "word": " finish",
+        "start": 13.58,
+        "end": 13.92,
+        "probability": 0.9973152279853821,
+        "token": "finish",
+        "raw_token_index": 35
+      },
+      "starting": {
+        "word": " starting.",
+        "start": 13.92,
+        "end": 14.44,
+        "probability": 0.9898570775985718,
+        "token": "starting",
+        "raw_token_index": 36
+      }
+    },
+    "lazy": {
+      "later": {
+        "word": " later",
+        "start": 16.68,
+        "end": 17.08,
+        "probability": 0.9983782768249512,
+        "token": "later",
+        "raw_token_index": 41
+      },
+      "running": {
+        "word": " running",
+        "start": 17.64,
+        "end": 17.96,
+        "probability": 0.9923455119132996,
+        "token": "running",
+        "raw_token_index": 44
+      },
+      "active": {
+        "word": " active.",
+        "start": 19.04,
+        "end": 19.58,
+        "probability": 0.9990047812461853,
+        "token": "active",
+        "raw_token_index": 47
+      }
+    },
+    "corrected": {
+      "endpoint": {
+        "word": " endpoint",
+        "start": 20.58,
+        "end": 20.96,
+        "probability": 0.9355310797691345,
+        "token": "endpoint",
+        "raw_token_index": 50
+      },
+      "new": {
+        "word": " new",
+        "start": 21.9,
+        "end": 22.08,
+        "probability": 0.9994096755981445,
+        "token": "new",
+        "raw_token_index": 54
+      },
+      "initializes": {
+        "word": " initializes.",
+        "start": 24.04,
+        "end": 24.8,
+        "probability": 0.9919781684875488,
+        "token": "initializes",
+        "raw_token_index": 59
+      }
+    },
+    "proof": {
+      "tests": {
+        "word": " tests",
+        "start": 25.72,
+        "end": 26.06,
+        "probability": 0.9657421112060547,
+        "token": "tests",
+        "raw_token_index": 61
+      },
+      "three": {
+        "word": " three",
+        "start": 26.94,
+        "end": 27.22,
+        "probability": 0.9631739258766174,
+        "token": "three",
+        "raw_token_index": 64
+      },
+      "rootcause": {
+        "word": " root",
+        "start": 28.46,
+        "end": 28.62,
+        "probability": 0.9630304574966431,
+        "token": "root",
+        "raw_token_index": 68
+      },
+      "fix": {
+        "word": " fix",
+        "start": 29.34,
+        "end": 29.4,
+        "probability": 0.9619957804679871,
+        "token": "fix",
+        "raw_token_index": 70
+      },
+      "retry": {
+        "word": " retry",
+        "start": 30.6,
+        "end": 31.08,
+        "probability": 0.9818392693996429,
+        "token": "retry",
+        "raw_token_index": 73
+      }
+    }
+  },
+  "raw_asr_score_unchanged": true,
+  "narration_sha256": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+  "caption_count": 16,
+  "caption_word_range": [
+    3,
+    7
+  ],
+  "display_minimum_caption_duration_seconds": 1.0907499999999999,
+  "raw_zero_duration_words": [
+    {
+      "word": " During",
+      "start": 3.56,
+      "end": 3.56
+    },
+    {
+      "word": " Spring",
+      "start": 4.44,
+      "end": 4.44
+    }
+  ],
+  "raw_thanks_word": [
+    {
+      "word": " Thanks",
+      "start": 33.72,
+      "end": 34.22,
+      "probability": 0.9814432859420776
+    }
+  ],
+  "actual_thanks_segment_start": 34.065792,
+  "sample_edge_clamping": "Outer caption/anchor bounds follow exact source segment sample edits. Raw ASR, including approximate outro onset, remains untouched.",
+  "anchor_semantics": "Observed speech word onsets/endings for eager singleton creation/configuration check, callback throw/wrapping/refresh abort, later lazy failure with active context, corrected fresh context and actual tests/recap. Narrative edit cues, not Spring runtime measurements.",
+  "perceptual_acceptance": "Manual approval pending; no auditory acceptance performed.",
+  "anchor_provenance_correction": "Select matching canonical token and exact observed/clamped onset, not first raw word sharing the timestamp. No cue, source WAV, caption, raw ASR or timing changed."
+}

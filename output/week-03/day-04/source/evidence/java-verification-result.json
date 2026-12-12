@@ -1,0 +1,206 @@
+{
+  "tests_found": 3,
+  "tests_succeeded": 3,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "spring": "6.2.11",
+  "spring_test": "6.2.11",
+  "initialization_callback": "org.springframework.beans.factory.InitializingBean.afterPropertiesSet",
+  "junit": "5.12.2",
+  "junit_platform": "1.12.2",
+  "micrometer": "1.15.4",
+  "ecj": "3.40.0",
+  "class_target": "Java17",
+  "runtime": "openjdk version \"21.0.13\" 2026-10-20\nOpenJDK Runtime Environment (build 21.0.13+9-1-deb13u2-Debian)\nOpenJDK 64-Bit Server VM (build 21.0.13+9-1-deb13u2-Debian, mixed mode, sharing)",
+  "compiler_version": "Eclipse Compiler for Java(TM) v20241112-0530, 3.40.0, Copyright IBM Corp 2000, 2020. All rights reserved.",
+  "compile_exit": 0,
+  "junit_exit": 0,
+  "application_exit": 0,
+  "compile_stderr_empty": true,
+  "junit_stderr_empty": true,
+  "application_stderr_empty": true,
+  "runtime_classpath": "build/main:build/test:lib/ecj-3.40.0.jar:lib/junit-platform-console-standalone-1.12.2.jar:lib/micrometer-commons-1.15.4.jar:lib/micrometer-observation-1.15.4.jar:lib/spring-aop-6.2.11.jar:lib/spring-beans-6.2.11.jar:lib/spring-context-6.2.11.jar:lib/spring-core-6.2.11.jar:lib/spring-expression-6.2.11.jar:lib/spring-jcl-6.2.11.jar:lib/spring-test-6.2.11.jar",
+  "reports": [
+    {
+      "file": "build/results/TEST-junit-jupiter.xml",
+      "name": "JUnit Jupiter",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.469",
+      "hostname": "83229815ca03",
+      "timestamp": "2026-12-11T02:10:35"
+    },
+    {
+      "file": "build/results/TEST-junit-platform-suite.xml",
+      "name": "JUnit Platform Suite",
+      "tests": "0",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.004",
+      "hostname": "83229815ca03",
+      "timestamp": "2026-12-11T02:10:34"
+    },
+    {
+      "file": "build/results/TEST-junit-vintage.xml",
+      "name": "JUnit Vintage",
+      "tests": "0",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0",
+      "time": "0.003",
+      "hostname": "83229815ca03",
+      "timestamp": "2026-12-11T02:10:35"
+    }
+  ],
+  "source_sha256": {
+    "src/main/java/lesson/initfailure/ConfigValidator.java": "614c47cd1260f13531a7a50e9a143095df132c856da713e2c3d8e8cccab75ddb",
+    "src/main/java/lesson/initfailure/Contexts.java": "ae8f86f18e9761df0eef887d556e040b1fed5f5db64f2a0f9a00af6896edc988",
+    "src/main/java/lesson/initfailure/DemoConfigs.java": "c3da3dea50dab5f70b314ea65e649f767ec011ba656219c2814e2180073ff283",
+    "src/main/java/lesson/initfailure/HealthyBean.java": "2349b0871f7a02859e492658921a18bd70c5ce2600db268722cb60a73a0de1e1",
+    "src/main/java/lesson/initfailure/InitializationFailureDemo.java": "39728e51b57548b4126809a59895d48210680f6e7be0abbbf32579875300c6b5",
+    "src/main/java/lesson/initfailure/Settings.java": "8773822cffe6a0a8aba4de20b162e47081357d2b79e7062323ca4aa373b2c2c9",
+    "src/main/java/lesson/initfailure/Trace.java": "98d377cb01aeda9fcd92210d1cbea09fd0022347ec8afa79a4a93203571d3ea4",
+    "src/test/java/lesson/initfailure/InitializationFailureTest.java": "fcd0092584f6743c178cbf4356186d95088405f64acbec5f589e1c50555b764e"
+  },
+  "test_names": [
+    "eagerInitializationFailureAbortsContextRefresh",
+    "correctedConfigurationInitializesInAFreshContext",
+    "lazyLookupFailureDoesNotDeactivateAlreadyRunningContext"
+  ],
+  "proof_lines": [
+    "eager refresh failed: true",
+    "eager exception: BeanCreationException",
+    "eager root cause: IllegalStateException",
+    "eager root message: endpoint must use https and include a host",
+    "eager context active: false",
+    "eager trace: constructed > initializing > rejected",
+    "corrected refresh passed: true",
+    "corrected context active: true",
+    "corrected result: ready:api.example.test",
+    "corrected callback calls: 1",
+    "corrected trace: constructed > initializing > initialized > used",
+    "lazy refresh passed: true",
+    "lazy callback calls after refresh: 0",
+    "lazy lookup failed: true",
+    "lazy context active after failure: true",
+    "healthy bean result after failure: healthy",
+    "lazy trace: constructed > initializing > rejected"
+  ],
+  "application_output_lines": [
+    "eager refresh: failed",
+    "eager exception: BeanCreationException",
+    "eager root cause: IllegalStateException",
+    "eager root message: endpoint must use https and include a host",
+    "eager context active: false",
+    "eager trace: constructed > initializing > rejected",
+    "corrected refresh: passed",
+    "corrected context active: true",
+    "corrected result: ready:api.example.test",
+    "corrected callback calls: 1",
+    "corrected trace: constructed > initializing > initialized > used",
+    "lazy refresh: passed",
+    "lazy events after refresh: 0",
+    "lazy lookup: failed",
+    "lazy exception: BeanCreationException",
+    "lazy root cause: IllegalStateException",
+    "lazy context active after failure: true",
+    "healthy bean result after failure: healthy",
+    "lazy trace: constructed > initializing > rejected"
+  ],
+  "failure_lifecycle_order": [
+    "constructed",
+    "initializing",
+    "rejected"
+  ],
+  "success_lifecycle_order": [
+    "constructed",
+    "initializing",
+    "initialized",
+    "used"
+  ],
+  "cases": {
+    "eager_invalid": {
+      "singleton": true,
+      "lazy": false,
+      "refresh_passed": false,
+      "context_active_after_failure": false,
+      "callback_calls": 1,
+      "trace": [
+        "constructed",
+        "initializing",
+        "rejected"
+      ]
+    },
+    "corrected_valid": {
+      "separate_fresh_context": true,
+      "singleton": true,
+      "lazy": false,
+      "refresh_passed": true,
+      "context_active": true,
+      "initialized": true,
+      "callback_calls": 1,
+      "same_ready_bean_on_repeated_lookup": true,
+      "result": "ready:api.example.test",
+      "trace": [
+        "constructed",
+        "initializing",
+        "initialized",
+        "used"
+      ]
+    },
+    "lazy_invalid": {
+      "singleton": true,
+      "lazy": true,
+      "refresh_passed": true,
+      "callback_calls_after_refresh": 0,
+      "events_after_refresh": 0,
+      "later_lookup_passed": false,
+      "context_active_after_lookup_failure": true,
+      "failed_bean_in_singleton_cache": false,
+      "same_healthy_bean_after_failure": true,
+      "healthy_result_after_failure": "healthy",
+      "callback_calls_after_lookup": 1,
+      "trace": [
+        "constructed",
+        "initializing",
+        "rejected"
+      ]
+    }
+  },
+  "stacktraces": {
+    "eager_invalid": {
+      "file": "java-eager-refresh-stacktrace.txt",
+      "sha256": "7105bba00b1ebc22c94bed76ea3f9290662dabb10b338f85d961dbd614f01076",
+      "exception": "org.springframework.beans.factory.BeanCreationException",
+      "root_cause": "java.lang.IllegalStateException",
+      "root_message": "endpoint must use https and include a host",
+      "capture": "Actual caught exception.printStackTrace; no fabricated stack or error text"
+    },
+    "lazy_invalid": {
+      "file": "java-lazy-lookup-stacktrace.txt",
+      "sha256": "e11a9b094774b4c5c95af588aa1c7194a3ae67b390d2f5d0f4221129e06cdd40",
+      "exception": "org.springframework.beans.factory.BeanCreationException",
+      "root_cause": "java.lang.IllegalStateException",
+      "root_message": "endpoint must use https and include a host",
+      "capture": "Actual caught exception.printStackTrace; no fabricated stack or error text"
+    }
+  },
+  "logging_policy": "JUnit and standalone demo use logging.properties SEVERE to suppress expected invalid-refresh warnings. Actual thrown eager/lazy exceptions and nested causes are retained in full raw stacktraces; this does not imply Spring never logs warnings.",
+  "verified_semantics": {
+    "non_lazy_singleton_is_initialized_during_refresh": true,
+    "callback_rejects_actual_invalid_required_configuration": true,
+    "actual_bean_creation_exception_root_cause_captured": true,
+    "eager_initialization_failure_aborts_refresh": true,
+    "eager_failed_context_inactive": true,
+    "corrected_configuration_uses_separate_fresh_context": true,
+    "corrected_context_active_and_bean_ready": true,
+    "lazy_bad_bean_not_initialized_during_refresh": true,
+    "lazy_initialization_failure_occurs_on_later_lookup": true,
+    "lazy_failure_does_not_deactivate_this_running_context": true,
+    "another_healthy_bean_still_usable_after_lazy_failure": true
+  },
+  "scope": "Actual normal singleton lifecycle using InitializingBean.afterPropertiesSet. Settings and Trace are constructor supplied; Trace is pre-created observation instrumentation registered by supplier. The eager invalid and corrected cases use separate fresh contexts. Lazy behavior is demonstrated with no eager dependent forcing initialization; getBean failure leaves this context active and HealthyBean usable. This does not imply every runtime bean failure shuts down an already running application, nor guarantee that application code will always recover. Normal refresh source cleans up already-created singletons; no universal external-side-effect rollback or partially-created failed-bean destruction claim is made. URI validation uses reserved example.test data without any network request or payment. No benchmark, servlet server, JVM termination or transaction/proxy behavior is asserted."
+}

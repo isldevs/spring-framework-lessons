@@ -1,0 +1,12 @@
+{
+  "files": {
+    "narration.wav": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+    "source/timing.json": "d788d2f79a93bdde339b1858c634a86436e44eaf5dad17383d3ee6f206c1e537",
+    "source/script-input.json": "ea0369666c705ce19f93231a4934e90b51d5825437ec7c05e07c7221f1301c4c",
+    "subtitles.srt": "35afd171fb1c28994f106407410d428d12dbfe1ab1722f2a15eab1e82e6917ba",
+    "source/voice/asr.json": "389907619173338071ca47f43c95297869f8bbaee8fac8bf5782101047dd9fff",
+    "source/voice/asr-summary.json": "933dd60d9c7521db12a7603c72e8aa0db2ffcb2cebc1008dbed553237b09f652"
+  },
+  "unchanged_after_final_audit": true,
+  "scope": "Current data immutable; finalization only writes truthful current provenance/docs."
+}

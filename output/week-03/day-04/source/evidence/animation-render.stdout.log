@@ -1,0 +1,24 @@
+{
+  "samples": 382,
+  "unique_text_bounds": 128,
+  "violations": [],
+  "shape_violations": [],
+  "caption_region_overlaps": [],
+  "source_frame0_cover_exact": true,
+  "passed": true
+}
+0 2125
+300 2125
+600 2125
+900 2125
+1200 2125
+1500 2125
+1800 2125
+2100 2125
+{
+  "frames": 2125,
+  "fps": 60,
+  "duration": 35.416666666666664,
+  "bytes": 1316218,
+  "sha256": "33dbf43b45d209a25d2b08bbcd1960cf049f1ffc7e76ac3ca7b93f7328a55c5f"
+}

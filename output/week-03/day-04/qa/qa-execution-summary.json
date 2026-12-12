@@ -1,0 +1,29 @@
+{
+  "checked_utc": "2026-12-12T08:37:45.483233+00:00",
+  "master_sha256": "6ab235deb18f93cf61767eec7a38f99cb5ad9b345d79d8e23d7c3710bebce24f",
+  "full_media_qa": "PASS, qa-summary.json",
+  "browser_functional": "PASS, browser-player-check.json",
+  "extra_encoded_snapshots": "PASS, native-frame-extractions.json",
+  "wrapper_commands_exit_zero": [
+    "verify.py",
+    "mobile-preview/build.py",
+    "browser-player.mjs",
+    "extra-samples.py"
+  ],
+  "wrapper_stderr_empty": true,
+  "script_sha256": {
+    "source/qa/verify.py": "b710bab20073ff40188b2aaf9d9d13d8d020a647b9904b3d30f793018bac6ae7",
+    "source/mobile-preview/build.py": "60827a2d33c586f8118004c508dbb50ded422601a1d08a4be8208953637b3e3a",
+    "source/qa/browser-player.mjs": "599f691a7f9f20e8bdfc138daf59a430b4bdbdb364e08cbfafb72f1c811ac406",
+    "source/qa/extra-samples.py": "8f56ee6a7a47bb2ff0b1bed298e1880043825a5c641651dce1a51e81fb80988f"
+  },
+  "source_inputs_still_match_full_qa_freeze": true,
+  "native_samples": 8,
+  "opening_transition_samples": 3,
+  "server_closed_check": {
+    "port": 8767,
+    "ss_exit": 0,
+    "listener_lines": []
+  },
+  "scope": "Actual measurements and functional headless playback only. No auditory, physical-phone, every-frame manual or smoothness-benchmark acceptance."
+}

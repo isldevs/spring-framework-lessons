@@ -1,0 +1,82 @@
+{
+  "checked_utc": "2026-12-12T08:34:37.813973+00:00",
+  "before_create": {
+    "refresh": {
+      "word": " During",
+      "start": 3.56,
+      "end": 3.56,
+      "probability": 0.9733297228813171,
+      "token": "during",
+      "raw_token_index": 8
+    },
+    "creates": {
+      "word": " Spring",
+      "start": 4.44,
+      "end": 4.44,
+      "probability": 0.9263095855712891,
+      "token": "spring",
+      "raw_token_index": 10
+    },
+    "eager": {
+      "word": " eager",
+      "start": 5.14,
+      "end": 5.42,
+      "probability": 0.9849745035171509,
+      "token": "eager",
+      "raw_token_index": 13
+    },
+    "check": {
+      "word": " check.",
+      "start": 7.48,
+      "end": 8.02,
+      "probability": 0.996545135974884,
+      "token": "check",
+      "raw_token_index": 19
+    }
+  },
+  "after_create": {
+    "refresh": {
+      "word": " refresh,",
+      "start": 3.56,
+      "end": 4.0,
+      "probability": 0.970377504825592,
+      "token": "refresh",
+      "raw_token_index": 9
+    },
+    "creates": {
+      "word": " creates",
+      "start": 4.44,
+      "end": 4.94,
+      "probability": 0.9947354197502136,
+      "token": "creates",
+      "raw_token_index": 11
+    },
+    "eager": {
+      "word": " eager",
+      "start": 5.14,
+      "end": 5.42,
+      "probability": 0.9849745035171509,
+      "token": "eager",
+      "raw_token_index": 13
+    },
+    "check": {
+      "word": " check.",
+      "start": 7.48,
+      "end": 8.02,
+      "probability": 0.996545135974884,
+      "token": "check",
+      "raw_token_index": 19
+    }
+  },
+  "source_files_unchanged": {
+    "narration.wav": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+    "source/timing.json": "d788d2f79a93bdde339b1858c634a86436e44eaf5dad17383d3ee6f206c1e537",
+    "subtitles.srt": "35afd171fb1c28994f106407410d428d12dbfe1ab1722f2a15eab1e82e6917ba",
+    "source/script-input.json": "ea0369666c705ce19f93231a4934e90b51d5825437ec7c05e07c7221f1301c4c",
+    "source/voice/asr.json": "389907619173338071ca47f43c95297869f8bbaee8fac8bf5782101047dd9fff",
+    "source/voice/asr-summary.json": "933dd60d9c7521db12a7603c72e8aa0db2ffcb2cebc1008dbed553237b09f652"
+  },
+  "caption_and_cue_values_unchanged": true,
+  "finalize_exit": 0,
+  "scope": "Provenance label repair only; no re-synthesis, re-alignment, ASR alteration or media input mutation."
+}

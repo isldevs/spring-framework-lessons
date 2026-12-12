@@ -1,0 +1,93 @@
+{
+  "claims": [
+    {
+      "id": "default-eager-singletons",
+      "claim": "ApplicationContext eagerly pre-instantiates ordinary non-lazy singleton beans by default; this selected target is non-lazy.",
+      "source": "lazy-reference",
+      "excerpt": "eagerly create and configure all singleton beans as part of the initialization process.",
+      "source_url": "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-lazy-init.html",
+      "source_html_sha256": "ab3ff844a89eb32fb32ad6540ab61df06ba794df1d4ac27f9649a4f276e61505",
+      "source_text_sha256": "ebb17e2ba7511b8b93e4c6e92be2de3a2f6b0d30f7f42e9f0157ec61be3fba75",
+      "version_scope": "official current reference; unversioned",
+      "excerpt_words": 13
+    },
+    {
+      "id": "lazy-later-request",
+      "claim": "A lazy bean can defer creation until requested; the lesson avoids eager dependents that would force its initialization.",
+      "source": "lazy-reference",
+      "excerpt": "when it is first requested, rather than at startup.",
+      "source_url": "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-lazy-init.html",
+      "source_html_sha256": "ab3ff844a89eb32fb32ad6540ab61df06ba794df1d4ac27f9649a4f276e61505",
+      "source_text_sha256": "ebb17e2ba7511b8b93e4c6e92be2de3a2f6b0d30f7f42e9f0157ec61be3fba75",
+      "version_scope": "official current reference; unversioned",
+      "excerpt_words": 9
+    },
+    {
+      "id": "properties-before-initialization",
+      "claim": "InitializingBean.afterPropertiesSet is called after the containing BeanFactory sets bean properties.",
+      "source": "initializing-bean-api",
+      "excerpt": "after it has set all bean properties",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/InitializingBean.html",
+      "source_html_sha256": "aa13fc5c9007d98f4fd59dff1dd4a41467c6c1f6f3556de9c71b7e6d4d2273d9",
+      "source_text_sha256": "2a8fedb93e58ae00edfbf1b5816a2bd0b162789a80901feed7630406bbbdf59c",
+      "version_scope": "version-pinned 6.2.11 API",
+      "excerpt_words": 7
+    },
+    {
+      "id": "misconfiguration-can-throw",
+      "claim": "The callback contract permits throwing an exception for misconfiguration or other initialization failure.",
+      "source": "initializing-bean-api",
+      "excerpt": "in the event of misconfiguration",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/InitializingBean.html",
+      "source_html_sha256": "aa13fc5c9007d98f4fd59dff1dd4a41467c6c1f6f3556de9c71b7e6d4d2273d9",
+      "source_text_sha256": "2a8fedb93e58ae00edfbf1b5816a2bd0b162789a80901feed7630406bbbdf59c",
+      "version_scope": "version-pinned 6.2.11 API",
+      "excerpt_words": 5
+    },
+    {
+      "id": "validation-is-local-init-work",
+      "claim": "Small configuration validation is a suitable initialization example; this does not perform network or cross-bean startup work.",
+      "source": "lifecycle-reference",
+      "excerpt": "only meant for validating the configuration state",
+      "source_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html",
+      "source_html_sha256": "e008924a9dd2efe037323b9805ba8b1ddda0a1974d8f154fea08ee3292cb8818",
+      "source_text_sha256": "f2efa30f60a100d9a83cd56caba802d9c2bc18ca55ddc90de49c24c77f835079",
+      "version_scope": "official current reference; unversioned",
+      "excerpt_words": 7
+    },
+    {
+      "id": "bean-creation-wrapper",
+      "claim": "BeanCreationException identifies failure while a factory creates a bean; actual tests inspect the root cause.",
+      "source": "bean-creation-exception-api",
+      "excerpt": "error when attempting to create a bean from a bean definition.",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/BeanCreationException.html",
+      "source_html_sha256": "29bb7ed94b2102d7f730021cea1daad8e30a8e54455d568e17926cca51ed4d19",
+      "source_text_sha256": "ec263423cc7b5a3e7b8d6df98af19ed327d78f356aa9ea805700c094fb09bc72",
+      "version_scope": "version-pinned 6.2.11 API",
+      "excerpt_words": 11
+    },
+    {
+      "id": "refresh-failure-cleanup",
+      "claim": "A failing startup refresh should destroy already-created singletons to avoid dangling resources.",
+      "source": "context-refresh-api",
+      "excerpt": "it should destroy already created singletons if it fails",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/ConfigurableApplicationContext.html",
+      "source_html_sha256": "6f49ef18c3a28f3a101d8a926f1983d195c9c7655e03b0ee299cf539e477ba18",
+      "source_text_sha256": "214cf33c42e7aa59675436684bc87f1a4b0fe1b13c73bc786a26578d1cdf5869",
+      "version_scope": "version-pinned 6.2.11 API",
+      "excerpt_words": 9
+    },
+    {
+      "id": "refresh-failure-contract",
+      "claim": "refresh documents a BeansException when its bean factory cannot initialize.",
+      "source": "context-refresh-api",
+      "excerpt": "if the bean factory could not be initialized",
+      "source_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/ConfigurableApplicationContext.html",
+      "source_html_sha256": "6f49ef18c3a28f3a101d8a926f1983d195c9c7655e03b0ee299cf539e477ba18",
+      "source_text_sha256": "214cf33c42e7aa59675436684bc87f1a4b0fe1b13c73bc786a26578d1cdf5869",
+      "version_scope": "version-pinned 6.2.11 API",
+      "excerpt_words": 8
+    }
+  ],
+  "scope": "Eight bounded claims validated against six fresh official Spring pages. API/source is pinned6.2.11; current unversioned references are identified separately. Eager-refresh failure and later lazy lookup failure are separate paths. Runtime tests separately establish the observed context activity and cause; no every-runtime-error global shutdown or uptime guarantee is implied."
+}

@@ -1,0 +1,49 @@
+{
+  "checked_utc": "2026-12-12T08:41:14.650421+00:00",
+  "reviewer": "initfailure_final_audit sub-agent, read-only evidence inspection",
+  "status": "PASS factual pre-package audit",
+  "master_sha256": "6ab235deb18f93cf61767eec7a38f99cb5ad9b345d79d8e23d7c3710bebce24f",
+  "checks": {
+    "master_hash_binding": true,
+    "all_qa_frozen_hashes_current": true,
+    "all_review_images_current": true,
+    "current_voice_hash_binding": true,
+    "voice_evidence_hashes_current": true,
+    "java_source_hashes_current": true,
+    "publishing_hashes_current": true,
+    "five_phone_fields_exact": true,
+    "status_actual_specs": true,
+    "report_actual_numbers": true,
+    "report_current_voice_numbers": true,
+    "report_dates": true,
+    "manual_approval_bounded": true,
+    "repaired_anchor_words": true,
+    "three_actual_context_cases": true,
+    "new_video_capability_scope_bounded": true,
+    "fresh_hook_and_mock_transport_distinguished": true
+  },
+  "measured": {
+    "duration": 35.416667,
+    "video_frames": 2125,
+    "audio_packets": 1662,
+    "cover_ssim": 0.994835,
+    "aac_lufs": "-14.29",
+    "aac_true_peak_dbtp": "-1.82",
+    "raw_asr_wer": 0.025974025974025976,
+    "caption_count": 16,
+    "reviewed_image_records": 22
+  },
+  "scope": "Read-only factual audit of actual evidence and report; not a subjective listening review or independent every-frame video watch. Packaging and public remote delivery remain to be executed by parent.",
+  "file_sha256": {
+    "verification-report.md": "b1078d37bcee50a78ea1e22ad1e0b221d6529df34900ecc8fd936b62c379bc2e",
+    "production-status.json": "97d0900a41d0915a536d2a46055b8c321907ff00ee076dbcf429b0f50963cedd",
+    "qa/qa-summary.json": "e206f3faa40db568087a25bef77e01427f86c2109463e5f7d912b52f0a0aa13d",
+    "qa/browser-player-check.json": "695d4768217404a9ac198dd22b5409845324230adfbbb57fa97c932a47221511",
+    "qa/visual-review.json": "50c42f3215c075f97b7e536017469339e2d43ff19a30476611fac1bdb058b336",
+    "source/timing.json": "d788d2f79a93bdde339b1858c634a86436e44eaf5dad17383d3ee6f206c1e537",
+    "source/voice/current-verification.json": "2aab99924f7aae263a4b50b8ca47389a71c29416ca72d82bfbc6b389242de975",
+    "source/voice/voice-provenance.json": "3ba32f969d94e427ac9894b0d952fd03ce4b9e58d6244aff7a83dc950b874aa9",
+    "source/evidence/java-verification-result.json": "4b7d93ec824f49dcb1df83e2a403e395061179fad34c191b5e4a0f8bdbc28654",
+    "source/evidence/publishing-consistency.json": "8eadc15d31de6471f0864053144611064de0cb4b8502659bf81810488d04abbf"
+  }
+}

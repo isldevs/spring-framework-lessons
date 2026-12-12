@@ -1,0 +1,17 @@
+{
+  "command": [
+    "ffmpeg",
+    "-hide_banner",
+    "-nostats",
+    "-i",
+    "output/week-03/day-04/narration.wav",
+    "-af",
+    "silencedetect=noise=-45dB:d=0.15",
+    "-f",
+    "null",
+    "-"
+  ],
+  "exit_code": 0,
+  "narration_sha256": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+  "actual_output": "silence-scan.txt"
+}

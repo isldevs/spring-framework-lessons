@@ -1,0 +1,219 @@
+{
+  "topic": "Initialization failure",
+  "publication_date": "2026-12-03",
+  "record_date": "2026-12-12",
+  "model": "Kokoro82Mv1.0ONNX",
+  "model_hashes": [
+    {
+      "path": "models/kokoro-v1.0.onnx",
+      "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+      "pass": true
+    },
+    {
+      "path": "models/voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "pass": true
+    }
+  ],
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "style_vector_hashes": {
+    "am_puck_sha256": "fcf73c989033e9233e0b98713eca600c8c74dcc1614b37009d5450ff4a2274a0",
+    "am_fenrir_sha256": "c27989f741f7ee34d273a39d8a595cc0837d35f5ced9a29b7cc162614616df43",
+    "blend_style_sha256": "97047472a8b5f59178cef0f8980da547b87222c1375c3ddbca7a31d3d93d8931",
+    "weights": {
+      "am_puck": 0.8,
+      "am_fenrir": 0.2
+    }
+  },
+  "actual_versions": {
+    "kokoro-onnx": "0.6.1",
+    "onnxruntime": "1.31.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "faster-whisper": "1.2.1",
+    "librosa": "1.0.1",
+    "huggingface-hub": "2.4.0"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "inference_speed": 1.02,
+  "utterances": 7,
+  "batches_per_utterance": 1,
+  "fresh_whole_utterances": 7,
+  "regenerated_whole_scenes": [
+    3
+  ],
+  "older_lesson_audio_copied": false,
+  "ordinary_joins_s": 0.08,
+  "recap_hold_s": 2,
+  "closing_tail_s": 0.25,
+  "sample_rate": 48000,
+  "channels": 1,
+  "subtype": "PCM_24",
+  "duration_s": 35.40654166666667,
+  "script_whitespace_words": 77,
+  "narration_sha256": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+  "sample_frames": 1699514,
+  "asr": "Independent unprompted faster-whisper small.en int8/beam5/noVAD/wordtimestamps",
+  "asr_pin_file": "asr-model.json",
+  "asr_summary": {
+    "model": "faster-whisper small.en int8",
+    "narration_sha256": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+    "reference_words": 77,
+    "asr_words": 78,
+    "edit_distance": 2,
+    "normalized_word_error_rate": 0.025974025974025976,
+    "transcript": "One initialization exception can stop your entire app. During refresh, Spring creates our eager Singleton and runs its configuration check. In valid settings, throw an exception. Spring wraps the root cause so the context cannot finish starting. Lazy initialization can fail later while this running context remains active. Correct the endpoint and refresh a new context. The Singleton now initializes. Real tests verify all three cases. Read the root cause, fix configuration, then retry startup. Thanks for watching.",
+    "normalization": "lowercase, strip apostrophes, punctuation to word boundaries; no ASR prompt"
+  },
+  "model_cache": "Existing verified shared model/style/ASR cache and environment reused through temporary models symlink. No duplicate model downloads; symlink excluded and removed after verification.",
+  "license": "Kokoro model/styles Apache2.0 per retained cards/distribution; kokoro-onnx/Whisper/faster-whisperMIT. Current versions, locks, model hashes and notices retained.",
+  "perceptual_review": "Manual listening approval pending. Actual naturalness, terminology pronunciation, rhythm and perceived younger-to-middle-adult age are unverified; no auditory approval is claimed. Actual root audio-input model view: [omitted 1 audio items ...]. No unsupported-error cause or auditory acceptance is inferred; see audio-input-probe.json.",
+  "current_environment_verification": {
+    "file": "current-environment-check.json",
+    "sha256": "07f9ea1eaa8179a43e57f425f3f4216390562ac10025fd55fcf5ea6b735e5bb7",
+    "model_and_style_bank_checks_passed": true,
+    "asr_cached_snapshot_checks_passed": true,
+    "license_file_checks_passed": true,
+    "actual_environment_freeze_matches_retained_lock": true
+  },
+  "current_source_verification": {
+    "file": "current-verification.json",
+    "sha256": "2aab99924f7aae263a4b50b8ca47389a71c29416ca72d82bfbc6b389242de975",
+    "checks_passed": true,
+    "waveform_asr_summary_and_alignment_share_current_sha256": true,
+    "caption_text_and_srt_match_current_timing": true,
+    "waveform_metric_fields_recomputed_and_match": true
+  },
+  "caption_alignment": {
+    "caption_count": 16,
+    "caption_whitespace_word_range": [
+      3,
+      7
+    ],
+    "minimum_caption_duration_s": 1.0907499999999999,
+    "caption_normalized_text_matches_script": true,
+    "captions_monotonic_and_source_edges_match_segment_frames": true,
+    "srt_matches_timing_after_millisecond_rounding": true,
+    "complete_reveal": 31.55,
+    "reading_hold": [
+      32.065792,
+      34.065792
+    ]
+  },
+  "raw_asr_timing_notes": {
+    "zero_duration_words": [
+      {
+        "word": " During",
+        "start": 3.56,
+        "end": 3.56
+      },
+      {
+        "word": " Spring",
+        "start": 4.44,
+        "end": 4.44
+      }
+    ],
+    "raw_thanks_onset_s": 33.72,
+    "source_thanks_start_s": 34.065792,
+    "caption_edge_rule": "Raw ASR remains untouched. Canonical technical spellings use documented observed windows; caption outer edges follow exact source segment samples."
+  },
+  "signal_metrics": {
+    "duration_s": 35.40654166666667,
+    "sample_rate": 48000,
+    "channels": 1,
+    "peak_dbfs": -1.514415166281326,
+    "rms_dbfs": -20.354806743533153,
+    "clipped_samples": 0,
+    "speech_above_minus60db_onset_s": 0.0150625,
+    "speech_above_minus60db_end_s": 35.1411875,
+    "endpoint_first_sample": 0.0,
+    "endpoint_last_sample": 0.0
+  },
+  "silence_detection": {
+    "narration_sha256": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+    "threshold": "-45dB",
+    "minimum_interval_s": 0.15,
+    "intervals": [
+      {
+        "start": 3.046333,
+        "end": 3.328583,
+        "duration": 0.28225
+      },
+      {
+        "start": 8.11475,
+        "end": 8.542708,
+        "duration": 0.427958
+      },
+      {
+        "start": 10.608771,
+        "end": 10.780188,
+        "duration": 0.171417
+      },
+      {
+        "start": 14.530833,
+        "end": 15.016604,
+        "duration": 0.485771
+      },
+      {
+        "start": 19.705208,
+        "end": 20.096708,
+        "duration": 0.3915
+      },
+      {
+        "start": 22.820271,
+        "end": 23.099229,
+        "duration": 0.278958
+      },
+      {
+        "start": 25.036687,
+        "end": 25.425333,
+        "duration": 0.388646
+      },
+      {
+        "start": 27.908687,
+        "end": 28.132521,
+        "duration": 0.223833
+      },
+      {
+        "start": 31.687687,
+        "end": 34.087875,
+        "duration": 2.400187
+      },
+      {
+        "start": 35.023292,
+        "end": 35.406542,
+        "duration": 0.38325
+      }
+    ],
+    "longest_prehold_quiet_interval_s": 0.485771,
+    "interpretation": "Threshold quiet intervals include natural phrase/consonant spaces. The completed-diagram2sreadinghold is intentional; threshold onset is not digital-silence duration or listening acceptance."
+  },
+  "superseded_trial_review": {
+    "file": "superseded-trial-review.json",
+    "sha256": "fb1d8ebf11a232b2d26c9480e36b42634530f6dfc84cff7eea479a80c4423067",
+    "details": {
+      "records": {
+        "superseded-trial": {
+          "file": "superseded-trial/record.json",
+          "sha256": "9c466cf69cf54a0d55e873b1e28b0ea1d1684d079f872ce1fd331746dfdd44b7",
+          "duration_s": 35.30045833333333,
+          "wav_sha256": "134e92ac80243aef44f47db7825bc978410f70d59e595a6c5ba79ea10310aa05",
+          "status": "SUPERSEDED / NOT ACCEPTED: raw ASR recognized beam instead of intended bean; semantic substitution was not mapped. Only whole utterance3 may be regenerated."
+        }
+      },
+      "regenerated_whole_scenes": [
+        3
+      ],
+      "actual_changed_initial_segment_files": [
+        "03.wav"
+      ],
+      "other_initial_same_lesson_segments_unchanged": true,
+      "semantic_display_substitutions_accepted": false,
+      "scope": "Actual retained superseded records only; initial raw beam\u2192bean semantic substitution was rejected rather than mapped. Only whole revised utterances changed; no older-lesson audio is delivered and no auditory quality approval is inferred."
+    }
+  }
+}

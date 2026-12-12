@@ -1,0 +1,133 @@
+{
+  "status": "PASS prepared Java evidence assertions",
+  "scope": "Actual current raw logs/XML/source/JAR/document/stack hashes and case assertions; no Java rerun, media verification or listening review.",
+  "verifier_sha256": "d7d0316c504b3cdf2ff1d58ee6391b71fb608e77d4e0dbb084e4010555337204",
+  "java": {
+    "tests": 3,
+    "context_tests": 3,
+    "failures": 0,
+    "standalone_application_exit": 0,
+    "command_stderr": {
+      "compile-main": {
+        "bytes": 0,
+        "empty": true
+      },
+      "compile-test": {
+        "bytes": 0,
+        "empty": true
+      },
+      "junit": {
+        "bytes": 0,
+        "empty": true
+      },
+      "application": {
+        "bytes": 0,
+        "empty": true
+      }
+    },
+    "logging_policy": "JUnit and standalone demo use logging.properties SEVERE to suppress expected invalid-refresh warnings. Actual thrown eager/lazy exceptions and nested causes are retained in full raw stacktraces; this does not imply Spring never logs warnings.",
+    "logging_policy_matches_commands_and_file": {
+      "junit": true,
+      "application": true
+    },
+    "tested_source_hashes_match": true,
+    "tested_source_count": 8,
+    "failure_lifecycle_order": [
+      "constructed",
+      "initializing",
+      "rejected"
+    ],
+    "success_lifecycle_order": [
+      "constructed",
+      "initializing",
+      "initialized",
+      "used"
+    ],
+    "cases": {
+      "eager_invalid": {
+        "singleton": true,
+        "lazy": false,
+        "refresh_passed": false,
+        "context_active_after_failure": false,
+        "callback_calls": 1,
+        "trace": [
+          "constructed",
+          "initializing",
+          "rejected"
+        ]
+      },
+      "corrected_valid": {
+        "separate_fresh_context": true,
+        "singleton": true,
+        "lazy": false,
+        "refresh_passed": true,
+        "context_active": true,
+        "initialized": true,
+        "callback_calls": 1,
+        "same_ready_bean_on_repeated_lookup": true,
+        "result": "ready:api.example.test",
+        "trace": [
+          "constructed",
+          "initializing",
+          "initialized",
+          "used"
+        ]
+      },
+      "lazy_invalid": {
+        "singleton": true,
+        "lazy": true,
+        "refresh_passed": true,
+        "callback_calls_after_refresh": 0,
+        "events_after_refresh": 0,
+        "later_lookup_passed": false,
+        "context_active_after_lookup_failure": true,
+        "failed_bean_in_singleton_cache": false,
+        "same_healthy_bean_after_failure": true,
+        "healthy_result_after_failure": "healthy",
+        "callback_calls_after_lookup": 1,
+        "trace": [
+          "constructed",
+          "initializing",
+          "rejected"
+        ]
+      }
+    },
+    "verified_semantics": {
+      "non_lazy_singleton_is_initialized_during_refresh": true,
+      "callback_rejects_actual_invalid_required_configuration": true,
+      "actual_bean_creation_exception_root_cause_captured": true,
+      "eager_initialization_failure_aborts_refresh": true,
+      "eager_failed_context_inactive": true,
+      "corrected_configuration_uses_separate_fresh_context": true,
+      "corrected_context_active_and_bean_ready": true,
+      "lazy_bad_bean_not_initialized_during_refresh": true,
+      "lazy_initialization_failure_occurs_on_later_lookup": true,
+      "lazy_failure_does_not_deactivate_this_running_context": true,
+      "another_healthy_bean_still_usable_after_lazy_failure": true
+    },
+    "raw_proof_lines_retained": true,
+    "raw_application_traces_match": true,
+    "actual_eager_and_lazy_stacktraces": {
+      "eager_invalid": {
+        "path": "source/evidence/java-eager-refresh-stacktrace.txt",
+        "sha256": "7105bba00b1ebc22c94bed76ea3f9290662dabb10b338f85d961dbd614f01076",
+        "actual_root_cause_verified": true
+      },
+      "lazy_invalid": {
+        "path": "source/evidence/java-lazy-lookup-stacktrace.txt",
+        "sha256": "e11a9b094774b4c5c95af588aa1c7194a3ae67b390d2f5d0f4221129e06cdd40",
+        "actual_root_cause_verified": true
+      }
+    },
+    "actual_junit_xml_totals_pass": true,
+    "command_exit_and_stderr_records_match": true,
+    "framework_version": "6.2.11",
+    "initialization_callback": "org.springframework.beans.factory.InitializingBean.afterPropertiesSet",
+    "framework_source_files_hashed": 4,
+    "framework_source_jars_hashed": 2,
+    "framework_source_jar_checksum_pass": true,
+    "published_binary_dependency_hashes_verified": 11,
+    "official_document_pages_hashed": 6,
+    "scope": "Actual normal singleton lifecycle using InitializingBean.afterPropertiesSet. Settings and Trace are constructor supplied; Trace is pre-created observation instrumentation registered by supplier. The eager invalid and corrected cases use separate fresh contexts. Lazy behavior is demonstrated with no eager dependent forcing initialization; getBean failure leaves this context active and HealthyBean usable. This does not imply every runtime bean failure shuts down an already running application, nor guarantee that application code will always recover. Normal refresh source cleans up already-created singletons; no universal external-side-effect rollback or partially-created failed-bean destruction claim is made. URI validation uses reserved example.test data without any network request or payment. No benchmark, servlet server, JVM termination or transaction/proxy behavior is asserted."
+  }
+}

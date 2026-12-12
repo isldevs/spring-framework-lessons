@@ -1,0 +1,7 @@
+{
+  "name": "isldevs-local-media-qa",
+  "private": true,
+  "type": "module",
+  "dependencies": {"playwright": "1.62.1"},
+  "engines": {"node": ">=24"}
+}

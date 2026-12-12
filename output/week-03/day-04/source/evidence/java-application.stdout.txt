@@ -1,0 +1,19 @@
+eager refresh: failed
+eager exception: BeanCreationException
+eager root cause: IllegalStateException
+eager root message: endpoint must use https and include a host
+eager context active: false
+eager trace: constructed > initializing > rejected
+corrected refresh: passed
+corrected context active: true
+corrected result: ready:api.example.test
+corrected callback calls: 1
+corrected trace: constructed > initializing > initialized > used
+lazy refresh: passed
+lazy events after refresh: 0
+lazy lookup: failed
+lazy exception: BeanCreationException
+lazy root cause: IllegalStateException
+lazy context active after failure: true
+healthy bean result after failure: healthy
+lazy trace: constructed > initializing > rejected

@@ -1,0 +1,27 @@
+{
+  "checked_utc": "2026-12-11T02:13:28.572845+00:00",
+  "node_upstream_license_url": "https://raw.githubusercontent.com/nodejs/node/main/LICENSE",
+  "final_url": "https://raw.githubusercontent.com/nodejs/node/main/LICENSE",
+  "http_status": 200,
+  "version_scope": "Official unversioned main-branch Node license; not claimed to be exact installed-release source. Installed Playwright/Chromium notices retained. Runtime versions measured separately by browser probe.",
+  "node_version": "v24.22.1",
+  "playwright_installed_license_source": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/LICENSE",
+  "chromium_installed_copyright_source": "/usr/share/doc/chromium/copyright",
+  "files": [
+    {
+      "path": "source/qa/licenses/Node-upstream-LICENSE.txt",
+      "bytes": 155835,
+      "sha256": "a4909fb7028359c1a3b9a5a12b17ec37fe0298c65a64375e05a6922d1ff0b689"
+    },
+    {
+      "path": "source/qa/licenses/Playwright-APACHE-2.0.txt",
+      "bytes": 11601,
+      "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+    },
+    {
+      "path": "source/qa/licenses/Chromium-copyright.txt",
+      "bytes": 284783,
+      "sha256": "4d3870eb06ebaf12b49dee272ae4eea8e796a5352fb0c9fdaf37c0adcdc13ff2"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "samples": 382,
+  "unique_text_bounds": 128,
+  "violations": [],
+  "shape_violations": [],
+  "caption_region_overlaps": [],
+  "source_frame0_cover_exact": true,
+  "passed": true
+}

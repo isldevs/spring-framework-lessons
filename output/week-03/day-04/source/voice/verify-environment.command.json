@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "output/week-03/day-04/source/voice/verify-environment.py"
+  ],
+  "exit_code": 0,
+  "stdout_file": "verify-environment.stdout.txt",
+  "stderr_file": "verify-environment.stderr.txt",
+  "scope": "Actual fresh local cache/license/freeze check; synthesis not yet run."
+}

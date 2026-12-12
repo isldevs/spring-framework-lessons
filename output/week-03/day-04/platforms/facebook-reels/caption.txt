@@ -1,0 +1,11 @@
+Spring startup can fail after the object has already been constructed. ☕
+
+Follow invalid configuration into an eager singleton's initialization callback, through IllegalStateException and BeanCreationException, until context refresh aborts. Then a separate context with corrected configuration starts successfully.
+
+Three real JUnit context tests passed. The valid case returns ready:api.example.test without making an external request.
+
+Lazy initialization can defer the failure until getBean. In our lazy test, the context stays active and a healthy bean still works after that failed lookup.
+
+Narration is AI-generated.
+
+#SpringFramework #BeanLifecycle #BeanCreationException #Java #JavaDevelopers #DependencyInjection #iSLDevs

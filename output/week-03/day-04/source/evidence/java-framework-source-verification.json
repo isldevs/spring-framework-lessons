@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-11T02:08:33.329725+00:00",
+  "version": "6.2.11",
+  "verified_source_files": 4,
+  "exact_line_snippets": 12,
+  "source_artifacts": 2,
+  "all_source_files_equal_jar_entries": true,
+  "all_published_checksums_match": true,
+  "all_source_hashes_match": true,
+  "all_retained_license_notice_hashes_match": true,
+  "claim_file_sha256": "590a85d19c1c1aba3a1760c2b2d8d22e5a24f0702b5a9d48e8646fe5cbc5d350"
+}

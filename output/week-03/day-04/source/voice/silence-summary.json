@@ -1,0 +1,59 @@
+{
+  "narration_sha256": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+  "threshold": "-45dB",
+  "minimum_interval_s": 0.15,
+  "intervals": [
+    {
+      "start": 3.046333,
+      "end": 3.328583,
+      "duration": 0.28225
+    },
+    {
+      "start": 8.11475,
+      "end": 8.542708,
+      "duration": 0.427958
+    },
+    {
+      "start": 10.608771,
+      "end": 10.780188,
+      "duration": 0.171417
+    },
+    {
+      "start": 14.530833,
+      "end": 15.016604,
+      "duration": 0.485771
+    },
+    {
+      "start": 19.705208,
+      "end": 20.096708,
+      "duration": 0.3915
+    },
+    {
+      "start": 22.820271,
+      "end": 23.099229,
+      "duration": 0.278958
+    },
+    {
+      "start": 25.036687,
+      "end": 25.425333,
+      "duration": 0.388646
+    },
+    {
+      "start": 27.908687,
+      "end": 28.132521,
+      "duration": 0.223833
+    },
+    {
+      "start": 31.687687,
+      "end": 34.087875,
+      "duration": 2.400187
+    },
+    {
+      "start": 35.023292,
+      "end": 35.406542,
+      "duration": 0.38325
+    }
+  ],
+  "longest_prehold_quiet_interval_s": 0.485771,
+  "interpretation": "Threshold quiet intervals include natural phrase/consonant spaces. The completed-diagram2sreadinghold is intentional; threshold onset is not digital-silence duration or listening acceptance."
+}

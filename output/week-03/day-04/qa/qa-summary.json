@@ -1,0 +1,415 @@
+{
+  "status": "PASS objective encoded-media and source checks; auditory approval pending manual listening",
+  "video_sha256": "6ab235deb18f93cf61767eec7a38f99cb5ad9b345d79d8e23d7c3710bebce24f",
+  "video_bytes": 2203347,
+  "validated_file_sha256": {
+    "source/timing.json": "d788d2f79a93bdde339b1858c634a86436e44eaf5dad17383d3ee6f206c1e537",
+    "source/script-input.json": "ea0369666c705ce19f93231a4934e90b51d5825437ec7c05e07c7221f1301c4c",
+    "source/animation/render.py": "bf5d107dd7da1bd53747de8bd4291942a900b6067f1657afdd1134b17e2a2cc0",
+    "subtitles.srt": "35afd171fb1c28994f106407410d428d12dbfe1ab1722f2a15eab1e82e6917ba",
+    "narration.wav": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+    "cover.png": "35a8fc3af12b6dba4995c52645e848e47e7a31275ee8c9ed3a645e976e8380e8",
+    "source/voice/asr-summary.json": "933dd60d9c7521db12a7603c72e8aa0db2ffcb2cebc1008dbed553237b09f652",
+    "source/voice/asr.json": "389907619173338071ca47f43c95297869f8bbaee8fac8bf5782101047dd9fff",
+    "source/voice/alignment-mappings.json": "07d739b27d03961aedc958e35db225d4c72921531f6cd40bb777c5f124074257",
+    "source/voice/alignment-provenance.json": "65e51c5134a28c17477d57676b0d16c967a9ad25121a960579be644f574f1d68",
+    "source/voice/qa-metrics.json": "58a940a5703637173e993fff89a1833c2d1e2b004dc62a757c2923cb42c35388",
+    "thumbnail-style.json": "588f7762c6f65d20041ea5439c4ccc73827b8b8a651c887ffeeb685ae37589c3",
+    "subtitle-style.json": "7b0ad9f69a73f0f218a6ba9e2bbe5c63ea4d5f4177cd3042fbcc04724a5d6f4c",
+    "source/animation/assets/Inter-Variable.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+    "source/animation/assets/DejaVuSansMono.ttf": "54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8",
+    "source/evidence/java-verification-result.json": "4b7d93ec824f49dcb1df83e2a403e395061179fad34c191b5e4a0f8bdbc28654",
+    "source/evidence/java-source-hashes.sha256": "eac36ceea237f6916e1650060dc96d883f24cc67cdb73e0afe086185774f2a59",
+    "source/evidence/java-junit.stdout.txt": "657363cc1aae0c17d4bd1d7ba3f4c0af8eb052ff64ead0881f3469ac301d4854",
+    "source/evidence/java-application.stdout.txt": "9c91c031487d4be770408e4333a423c4a0af2afa38ea046c97ac5719fc3ddeed",
+    "source/evidence/java-framework-source-provenance.json": "1e0c791d236148ba5adf2e56fd78bdbe56b7e631f71915657aa82f39d9fe5db9",
+    "source/evidence/java-doc-official-documentation.json": "a3ffc0056b2d884f84128dffa69925f1a5e3c689dfd71986b8308628f64c71e8",
+    "source/evidence/java-eager-refresh-stacktrace.txt": "7105bba00b1ebc22c94bed76ea3f9290662dabb10b338f85d961dbd614f01076",
+    "source/evidence/java-lazy-lookup-stacktrace.txt": "e11a9b094774b4c5c95af588aa1c7194a3ae67b390d2f5d0f4221129e06cdd40",
+    "source/evidence/java-junit.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/evidence/java-application.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/qa/verify.py": "b710bab20073ff40188b2aaf9d9d13d8d020a647b9904b3d30f793018bac6ae7",
+    "source/java/logging.properties": "1517a0cacc306f52f696e92e282e5a47ac03a4d4f5e5431998ce678844674205",
+    "source/evidence/java-junit.command.json": "763c0c1c49656c3ecba8cdabb879481ff75efe0656ad618b0860dc5eece56a5a",
+    "source/evidence/java-application.command.json": "60a55f1565c26b50b1cb588d349b71bd5e0a19cd01f37ca5e3c219f9ac60c6e6",
+    "source/evidence/java-published-checksums.json": "b1bbc0582896082b57f51baf83e58113157824c31c2b5a1b44d406eb6f3de0ee",
+    "source/java/dependencies.sha256": "421443285c9c17781261f954e60d422e312cd50b7079e86057fd58ac256e83ca",
+    "video.mp4": "6ab235deb18f93cf61767eec7a38f99cb5ad9b345d79d8e23d7c3710bebce24f",
+    "first-frame.png": "002c56da2ef81db0be9d0384b96617f3877b5d61cfae3da7d0acc499a036b87f"
+  },
+  "duration": 35.416667,
+  "video_stream": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "width": 1080,
+    "height": 1920,
+    "coded_width": 1080,
+    "coded_height": 1920,
+    "closed_captions": 0,
+    "film_grain": 0,
+    "has_b_frames": 2,
+    "pix_fmt": "yuv420p",
+    "level": 42,
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 1,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 544000,
+    "duration": "35.416667",
+    "bit_rate": "291380",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "2125",
+    "extradata_size": 50,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "vendor_id": "[0][0][0][0]",
+      "encoder": "Lavc61.19.101 libx264"
+    }
+  },
+  "audio_stream": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bits_per_sample": 0,
+    "initial_padding": 0,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 1699968,
+    "duration": "35.416000",
+    "bit_rate": "193120",
+    "nb_frames": "1662",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler",
+      "vendor_id": "[0][0][0][0]"
+    }
+  },
+  "frames": 2125,
+  "frame_timestamps_checked": 2125,
+  "audio_packet_timestamps_checked": 1662,
+  "maximum_audio_packet_step_error_seconds": 6.666666697401069e-07,
+  "maximum_frame_step_error_seconds": 6.666666694833678e-07,
+  "full_decode_exit": 0,
+  "full_decode_errors": "",
+  "black_intervals": 0,
+  "silence_evidence": "qa/final-evidence/silencedetect.stderr.txt",
+  "loudness": {
+    "input_i": "-14.29",
+    "input_tp": "-1.82",
+    "input_lra": "3.40",
+    "input_thresh": "-25.08",
+    "output_i": "-14.02",
+    "output_tp": "-1.00",
+    "output_lra": "3.20",
+    "output_thresh": "-24.62",
+    "normalization_type": "dynamic",
+    "target_offset": "0.02"
+  },
+  "cover_first_frame_ssim": 0.994835,
+  "faststart": true,
+  "captions": {
+    "cues": 16,
+    "exact_script_tokens": true,
+    "actual_word_alignment_and_sample_edges": "source/timing.json and source/voice final ASR evidence; no uniformly estimated division",
+    "srt_timing_tolerance_seconds": 0.0011,
+    "no_overlaps": true,
+    "alignment_provenance_check": {
+      "source_wav_hash_matches": true,
+      "raw_asr_model": "faster-whisper small.en int8",
+      "raw_reference_words": 77,
+      "raw_observed_words": 78,
+      "raw_edit_distance": 2,
+      "raw_normalized_wer": 0.025974025974025976,
+      "documented_display_mapping_count": 1,
+      "mapped_tokens_match_literal_script": true,
+      "raw_transcript_and_score_unchanged": true,
+      "scope": "Documented display mappings retain observed spans; raw ASR is unchanged. Not auditory approval.",
+      "narrative_anchors": {
+        "observed_word_windows_checked": 23,
+        "current_cues_match_observed_starts": true,
+        "recap_complete_matches_observed_startup_end_plus_50ms": true,
+        "scope": "Speech/edit cues, not Java runtime timings; raw ASR is unchanged."
+      }
+    }
+  },
+  "source_layout": {
+    "status": "PASS",
+    "source_frame0_equal_cover": true,
+    "opening_headline_stable_samples": 61,
+    "opening_technical_unique_states": 61,
+    "first_technical_motion_seconds": 0.016666666666666666,
+    "headline_roi": [
+      100,
+      450,
+      990,
+      910
+    ],
+    "technical_roi": [
+      100,
+      930,
+      980,
+      1275
+    ],
+    "sampled_source_states": 205,
+    "unique_text_bounds": 108,
+    "unique_shape_bounds": 27,
+    "caption_layout_samples": 184,
+    "violations": [],
+    "scope": "Sampled critical scene/caption boundaries plus every0.25s; not every-frame human review."
+  },
+  "design_style": {
+    "headline_lines": [
+      "One Failed Bean",
+      "Can Stop",
+      "Spring Startup"
+    ],
+    "highlighted_phrase": "Spring Startup",
+    "font_sizes": [
+      104,
+      104,
+      104
+    ],
+    "font_weight": 900,
+    "caption_font_size": 52,
+    "caption_font_weight": 700,
+    "opening_caption_matches_first_actual_cue": true,
+    "font_hashes_match": true,
+    "scope": "Actual exported parameters and font hashes; source bounds and root visual review independently check layout/readability."
+  },
+  "source_narration": {
+    "codec": "pcm_s24le",
+    "sample_rate": 48000,
+    "channels": 1,
+    "duration": 35.40654166666667,
+    "clipped_samples": 0,
+    "above_minus60db_onset_seconds": 0.0150625,
+    "scope": "Observed threshold onset and PCM metadata, not proof of digital silence or auditory naturalness."
+  },
+  "java": {
+    "tests": 3,
+    "context_tests": 3,
+    "failures": 0,
+    "standalone_application_exit": 0,
+    "command_stderr": {
+      "compile-main": {
+        "bytes": 0,
+        "empty": true
+      },
+      "compile-test": {
+        "bytes": 0,
+        "empty": true
+      },
+      "junit": {
+        "bytes": 0,
+        "empty": true
+      },
+      "application": {
+        "bytes": 0,
+        "empty": true
+      }
+    },
+    "logging_policy": "JUnit and standalone demo use logging.properties SEVERE to suppress expected invalid-refresh warnings. Actual thrown eager/lazy exceptions and nested causes are retained in full raw stacktraces; this does not imply Spring never logs warnings.",
+    "logging_policy_matches_commands_and_file": {
+      "junit": true,
+      "application": true
+    },
+    "tested_source_hashes_match": true,
+    "tested_source_count": 8,
+    "failure_lifecycle_order": [
+      "constructed",
+      "initializing",
+      "rejected"
+    ],
+    "success_lifecycle_order": [
+      "constructed",
+      "initializing",
+      "initialized",
+      "used"
+    ],
+    "cases": {
+      "eager_invalid": {
+        "singleton": true,
+        "lazy": false,
+        "refresh_passed": false,
+        "context_active_after_failure": false,
+        "callback_calls": 1,
+        "trace": [
+          "constructed",
+          "initializing",
+          "rejected"
+        ]
+      },
+      "corrected_valid": {
+        "separate_fresh_context": true,
+        "singleton": true,
+        "lazy": false,
+        "refresh_passed": true,
+        "context_active": true,
+        "initialized": true,
+        "callback_calls": 1,
+        "same_ready_bean_on_repeated_lookup": true,
+        "result": "ready:api.example.test",
+        "trace": [
+          "constructed",
+          "initializing",
+          "initialized",
+          "used"
+        ]
+      },
+      "lazy_invalid": {
+        "singleton": true,
+        "lazy": true,
+        "refresh_passed": true,
+        "callback_calls_after_refresh": 0,
+        "events_after_refresh": 0,
+        "later_lookup_passed": false,
+        "context_active_after_lookup_failure": true,
+        "failed_bean_in_singleton_cache": false,
+        "same_healthy_bean_after_failure": true,
+        "healthy_result_after_failure": "healthy",
+        "callback_calls_after_lookup": 1,
+        "trace": [
+          "constructed",
+          "initializing",
+          "rejected"
+        ]
+      }
+    },
+    "verified_semantics": {
+      "non_lazy_singleton_is_initialized_during_refresh": true,
+      "callback_rejects_actual_invalid_required_configuration": true,
+      "actual_bean_creation_exception_root_cause_captured": true,
+      "eager_initialization_failure_aborts_refresh": true,
+      "eager_failed_context_inactive": true,
+      "corrected_configuration_uses_separate_fresh_context": true,
+      "corrected_context_active_and_bean_ready": true,
+      "lazy_bad_bean_not_initialized_during_refresh": true,
+      "lazy_initialization_failure_occurs_on_later_lookup": true,
+      "lazy_failure_does_not_deactivate_this_running_context": true,
+      "another_healthy_bean_still_usable_after_lazy_failure": true
+    },
+    "raw_proof_lines_retained": true,
+    "raw_application_traces_match": true,
+    "actual_eager_and_lazy_stacktraces": {
+      "eager_invalid": {
+        "path": "source/evidence/java-eager-refresh-stacktrace.txt",
+        "sha256": "7105bba00b1ebc22c94bed76ea3f9290662dabb10b338f85d961dbd614f01076",
+        "actual_root_cause_verified": true
+      },
+      "lazy_invalid": {
+        "path": "source/evidence/java-lazy-lookup-stacktrace.txt",
+        "sha256": "e11a9b094774b4c5c95af588aa1c7194a3ae67b390d2f5d0f4221129e06cdd40",
+        "actual_root_cause_verified": true
+      }
+    },
+    "actual_junit_xml_totals_pass": true,
+    "command_exit_and_stderr_records_match": true,
+    "framework_version": "6.2.11",
+    "initialization_callback": "org.springframework.beans.factory.InitializingBean.afterPropertiesSet",
+    "framework_source_files_hashed": 4,
+    "framework_source_jars_hashed": 2,
+    "framework_source_jar_checksum_pass": true,
+    "published_binary_dependency_hashes_verified": 11,
+    "official_document_pages_hashed": 6,
+    "scope": "Actual normal singleton lifecycle using InitializingBean.afterPropertiesSet. Settings and Trace are constructor supplied; Trace is pre-created observation instrumentation registered by supplier. The eager invalid and corrected cases use separate fresh contexts. Lazy behavior is demonstrated with no eager dependent forcing initialization; getBean failure leaves this context active and HealthyBean usable. This does not imply every runtime bean failure shuts down an already running application, nor guarantee that application code will always recover. Normal refresh source cleans up already-created singletons; no universal external-side-effect rollback or partially-created failed-bean destruction claim is made. URI validation uses reserved example.test data without any network request or payment. No benchmark, servlet server, JVM termination or transaction/proxy behavior is asserted."
+  },
+  "recap_hold": {
+    "frames": 120,
+    "duration": 2,
+    "max_mean_rgb_difference": 0.1700216382741928
+  },
+  "actual_scene_samples_seconds": [
+    0.5,
+    8.373624999999999,
+    14.845374999999999,
+    19.927125,
+    25.253042,
+    33.915792,
+    35.256542
+  ],
+  "transition_pairs": [
+    "qa/final-cut-1.png",
+    "qa/final-cut-2.png",
+    "qa/final-cut-3.png",
+    "qa/final-cut-4.png",
+    "qa/final-cut-5.png",
+    "qa/final-cut-6.png"
+  ],
+  "limitations": [
+    "No auditory naturalness/pronunciation/perceived-age acceptance is established by objective measurements.",
+    "No every-frame manual watch, browser playback, physical phone review or social upload was performed by this QA script.",
+    "SSIM allows normal H264 encoding differences and is not a pixel identity claim."
+  ]
+}

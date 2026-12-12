@@ -1,0 +1,189 @@
+synth 0 One initialization exception can stop your entire app. speed 1.02
+single scene batch; phonemes 59
+duration 3.2291666666666665 total 3.3091666666666666 phoneme timings 0
+synth 1 During refresh, Spring creates our eager singleton and runs its configuration check. speed 1.02
+single scene batch; phonemes 94
+duration 5.134458333333333 total 8.523625 phoneme timings 0
+synth 2 Invalid settings throw an exception. Spring wraps the root cause, so the context cannot finish starting. speed 1.02
+single scene batch; phonemes 110
+duration 6.39175 total 14.995375 phoneme timings 0
+synth 3 Lazy initialization can fail later, while this running context remains active. speed 1.02
+single scene batch; phonemes 85
+duration 5.00175 total 20.077125 phoneme timings 0
+synth 4 Correct the endpoint and refresh a new context. The singleton now initializes. speed 1.02
+single scene batch; phonemes 85
+duration 5.245916666666667 total 25.403041666666667 phoneme timings 0
+synth 5 Real tests verify all three cases. Read the root cause, fix configuration, then retry startup. speed 1.02
+single scene batch; phonemes 114
+duration 6.66275 total 34.06579166666667 phoneme timings 0
+synth 6 Thanks for watching. speed 1.02
+single scene batch; phonemes 21
+duration 1.09075 total 35.40654166666667 phoneme timings 0
+{
+  "sample_rate": 48000,
+  "voice": "am_puck80_fenrir20",
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "delivery_target": "Younger to middle adult male; smooth, connected explanation. No pitch shifting. Perceived age and naturalness require listening acceptance.",
+  "speed": 1.02,
+  "hook_speed": 1.02,
+  "inference_speed_per_scene": {
+    "1": 1.02,
+    "2": 1.02,
+    "3": 1.02,
+    "4": 1.02,
+    "5": 1.02,
+    "6": 1.02,
+    "7": 1.02
+  },
+  "one_inference_batch_per_scene": true,
+  "regenerated_scene_only": 3,
+  "regenerated_scenes": [
+    3
+  ],
+  "latest_regenerated_scenes": [
+    3
+  ],
+  "reused_scene_segments": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "recap_hold_seconds": 2.0,
+  "recap_hold_start": 32.065792,
+  "recap_hold_end": 34.065792,
+  "thanks_start": 34.065792,
+  "thanks_end": 35.406542,
+  "duration": 35.40654166666667,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 3.309167
+    },
+    {
+      "scene": 2,
+      "start": 3.309167,
+      "end": 8.523625
+    },
+    {
+      "scene": 3,
+      "start": 8.523625,
+      "end": 14.995375
+    },
+    {
+      "scene": 4,
+      "start": 14.995375,
+      "end": 20.077125
+    },
+    {
+      "scene": 5,
+      "start": 20.077125,
+      "end": 25.403042
+    },
+    {
+      "scene": 6,
+      "start": 25.403042,
+      "end": 34.065792
+    },
+    {
+      "scene": 7,
+      "start": 34.065792,
+      "end": 35.406542
+    }
+  ],
+  "phrases": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 3.229167,
+      "text": "One initialization exception can stop your entire app."
+    },
+    {
+      "scene": 2,
+      "start": 3.309167,
+      "end": 8.443625,
+      "text": "During refresh, Spring creates our eager singleton and runs its configuration check."
+    },
+    {
+      "scene": 3,
+      "start": 8.523625,
+      "end": 14.915375,
+      "text": "Invalid settings throw an exception. Spring wraps the root cause, so the context cannot finish starting."
+    },
+    {
+      "scene": 4,
+      "start": 14.995375,
+      "end": 19.997125,
+      "text": "Lazy initialization can fail later, while this running context remains active."
+    },
+    {
+      "scene": 5,
+      "start": 20.077125,
+      "end": 25.323042,
+      "text": "Correct the endpoint and refresh a new context. The singleton now initializes."
+    },
+    {
+      "scene": 6,
+      "start": 25.403042,
+      "end": 32.065792,
+      "text": "Real tests verify all three cases. Read the root cause, fix configuration, then retry startup."
+    },
+    {
+      "scene": 7,
+      "start": 34.065792,
+      "end": 35.156542,
+      "text": "Thanks for watching."
+    }
+  ],
+  "captions": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 3.229167,
+      "text": "One initialization exception can stop your entire app."
+    },
+    {
+      "scene": 2,
+      "start": 3.309167,
+      "end": 8.443625,
+      "text": "During refresh, Spring creates our eager singleton and runs its configuration check."
+    },
+    {
+      "scene": 3,
+      "start": 8.523625,
+      "end": 14.915375,
+      "text": "Invalid settings throw an exception. Spring wraps the root cause, so the context cannot finish starting."
+    },
+    {
+      "scene": 4,
+      "start": 14.995375,
+      "end": 19.997125,
+      "text": "Lazy initialization can fail later, while this running context remains active."
+    },
+    {
+      "scene": 5,
+      "start": 20.077125,
+      "end": 25.323042,
+      "text": "Correct the endpoint and refresh a new context. The singleton now initializes."
+    },
+    {
+      "scene": 6,
+      "start": 25.403042,
+      "end": 32.065792,
+      "text": "Real tests verify all three cases. Read the root cause, fix configuration, then retry startup."
+    },
+    {
+      "scene": 7,
+      "start": 34.065792,
+      "end": 35.156542,
+      "text": "Thanks for watching."
+    }
+  ],
+  "caption_method": "Scene utterance boundaries are exact synthesis edit points. Shorter display captions will use independent ASR word timing."
+}

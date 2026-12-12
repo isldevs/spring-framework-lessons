@@ -1,0 +1,20 @@
+{
+  "records": {
+    "superseded-trial": {
+      "file": "superseded-trial/record.json",
+      "sha256": "9c466cf69cf54a0d55e873b1e28b0ea1d1684d079f872ce1fd331746dfdd44b7",
+      "duration_s": 35.30045833333333,
+      "wav_sha256": "134e92ac80243aef44f47db7825bc978410f70d59e595a6c5ba79ea10310aa05",
+      "status": "SUPERSEDED / NOT ACCEPTED: raw ASR recognized beam instead of intended bean; semantic substitution was not mapped. Only whole utterance3 may be regenerated."
+    }
+  },
+  "regenerated_whole_scenes": [
+    3
+  ],
+  "actual_changed_initial_segment_files": [
+    "03.wav"
+  ],
+  "other_initial_same_lesson_segments_unchanged": true,
+  "semantic_display_substitutions_accepted": false,
+  "scope": "Actual retained superseded records only; initial raw beam\u2192bean semantic substitution was rejected rather than mapped. Only whole revised utterances changed; no older-lesson audio is delivered and no auditory quality approval is inferred."
+}

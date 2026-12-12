@@ -1,0 +1,1 @@
+Spring Framework, initialization failure, BeanCreationException, InitializingBean, afterPropertiesSet, bean lifecycle, eager singleton, lazy initialization, ApplicationContext, context refresh, Java, configuration validation, iSLDevs

@@ -1,0 +1,20 @@
+[
+  {
+    "software": "Pillow",
+    "version": "13.0.0",
+    "license": "MIT-CMU",
+    "installed_source": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pillow-13.0.0.dist-info/licenses/LICENSE",
+    "retained_file": "source/evidence/production-licenses/Pillow-LICENSE.txt",
+    "sha256": "dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce",
+    "bytes": 70307
+  },
+  {
+    "software": "Python",
+    "version": "3.12.14",
+    "license": "PSF-2.0 and retained historical license notices",
+    "installed_source": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/LICENSE.txt",
+    "retained_file": "source/evidence/production-licenses/Python-LICENSE.txt",
+    "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+    "bytes": 13936
+  }
+]

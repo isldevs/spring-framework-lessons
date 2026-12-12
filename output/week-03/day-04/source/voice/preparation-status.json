@@ -1,0 +1,17 @@
+{
+  "topic": "Initialization failure",
+  "publication_date": "2026-12-03",
+  "fresh_generation": "PASS: seven fresh coherent whole utterances at1.02; no older-lesson audio, slowdown, pitchshift or isolated-word splice.",
+  "source_narration_sha256": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+  "duration_s": 35.40654166666667,
+  "asr": "77reference/78observed tokens,2edits,2.597403%rawWER, unchanged.",
+  "alignment": "PASS:16observed-window3\u20137wordcues; exactscript/SRT and sampleedges; 1documented mappings.",
+  "listening_acceptance": "Manual listening approval pending. Actual naturalness, terminology pronunciation, rhythm and perceived younger-to-middle-adult age are unverified; no auditory approval is claimed. Actual root audio-input model view: [omitted 1 audio items ...]. No unsupported-error cause or auditory acceptance is inferred; see audio-input-probe.json.",
+  "reading_hold_s": [
+    32.065792,
+    34.065792
+  ],
+  "complete_overview_cue_s": 31.55,
+  "objective_source_verification": "PASS:current-verification.json",
+  "environment_verification": "PASS:current-environment-check.json"
+}

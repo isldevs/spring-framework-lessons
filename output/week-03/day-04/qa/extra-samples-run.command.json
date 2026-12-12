@@ -1,0 +1,10 @@
+{
+  "command": [
+    "python",
+    "source/qa/extra-samples.py"
+  ],
+  "cwd": "/workspace/spring-framework-lessons/output/week-03/day-04",
+  "exit_code": 0,
+  "stderr_bytes": 0,
+  "master_sha256": "6ab235deb18f93cf61767eec7a38f99cb5ad9b345d79d8e23d7c3710bebce24f"
+}

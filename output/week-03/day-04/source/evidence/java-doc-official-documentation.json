@@ -1,0 +1,98 @@
+[
+  {
+    "name": "beans-overview",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-11T02:07:18.081828+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Mon, 30 Nov 2026 12:56:02 GMT"
+    },
+    "html_file": "java-doc-beans-overview.html",
+    "text_file": "java-doc-beans-overview.txt",
+    "html_sha256": "b38100ff6401e4664d693ab37e84f6e3fe893602305e15d70e6c630098e953c8",
+    "text_sha256": "e1d22ed967e9de85bdb99be0fbafcc0d729368a92b3aacceae0ac0798dccb3ad",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "lifecycle-reference",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-11T02:07:18.056211+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Mon, 30 Nov 2026 12:56:02 GMT"
+    },
+    "html_file": "java-doc-lifecycle-reference.html",
+    "text_file": "java-doc-lifecycle-reference.txt",
+    "html_sha256": "e008924a9dd2efe037323b9805ba8b1ddda0a1974d8f154fea08ee3292cb8818",
+    "text_sha256": "f2efa30f60a100d9a83cd56caba802d9c2bc18ca55ddc90de49c24c77f835079",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "lazy-reference",
+    "requested_url": "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-lazy-init.html",
+    "final_url": "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-lazy-init.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-11T02:07:18.072506+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Mon, 30 Nov 2026 12:56:02 GMT"
+    },
+    "html_file": "java-doc-lazy-reference.html",
+    "text_file": "java-doc-lazy-reference.txt",
+    "html_sha256": "ab3ff844a89eb32fb32ad6540ab61df06ba794df1d4ac27f9649a4f276e61505",
+    "text_sha256": "ebb17e2ba7511b8b93e4c6e92be2de3a2f6b0d30f7f42e9f0157ec61be3fba75",
+    "version_scope": "official current reference; unversioned"
+  },
+  {
+    "name": "context-refresh-api",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/ConfigurableApplicationContext.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/context/ConfigurableApplicationContext.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-11T02:07:18.082526+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Thu, 11 Sep 2025 07:03:08 GMT"
+    },
+    "html_file": "java-doc-context-refresh-api.html",
+    "text_file": "java-doc-context-refresh-api.txt",
+    "html_sha256": "6f49ef18c3a28f3a101d8a926f1983d195c9c7655e03b0ee299cf539e477ba18",
+    "text_sha256": "214cf33c42e7aa59675436684bc87f1a4b0fe1b13c73bc786a26578d1cdf5869",
+    "version_scope": "version-pinned 6.2.11 API"
+  },
+  {
+    "name": "initializing-bean-api",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/InitializingBean.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/InitializingBean.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-11T02:07:18.223094+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Thu, 11 Sep 2025 07:03:24 GMT"
+    },
+    "html_file": "java-doc-initializing-bean-api.html",
+    "text_file": "java-doc-initializing-bean-api.txt",
+    "html_sha256": "aa13fc5c9007d98f4fd59dff1dd4a41467c6c1f6f3556de9c71b7e6d4d2273d9",
+    "text_sha256": "2a8fedb93e58ae00edfbf1b5816a2bd0b162789a80901feed7630406bbbdf59c",
+    "version_scope": "version-pinned 6.2.11 API"
+  },
+  {
+    "name": "bean-creation-exception-api",
+    "requested_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/BeanCreationException.html",
+    "final_url": "https://docs.spring.io/spring-framework/docs/6.2.11/javadoc-api/org/springframework/beans/factory/BeanCreationException.html",
+    "http_status": 200,
+    "checked_utc": "2026-12-11T02:07:18.251006+00:00",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Last-Modified": "Thu, 11 Sep 2025 07:03:00 GMT"
+    },
+    "html_file": "java-doc-bean-creation-exception-api.html",
+    "text_file": "java-doc-bean-creation-exception-api.txt",
+    "html_sha256": "29bb7ed94b2102d7f730021cea1daad8e30a8e54455d568e17926cca51ed4d19",
+    "text_sha256": "ec263423cc7b5a3e7b8d6df98af19ed327d78f356aa9ea805700c094fb09bc72",
+    "version_scope": "version-pinned 6.2.11 API"
+  }
+]

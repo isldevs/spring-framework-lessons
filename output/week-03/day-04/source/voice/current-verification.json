@@ -1,0 +1,383 @@
+{
+  "scope": "Current read-only source/WAV/ASR audit; no speech/timestamp mutation or subjective listening approval.",
+  "narration_sha256": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+  "waveform": {
+    "frames": 1699514,
+    "duration_s": 35.40654166666667,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_24"
+  },
+  "script": {
+    "whitespace_words": 77,
+    "normalized_words": 77,
+    "exact_literal_phrases_match_timing": true
+  },
+  "asr": {
+    "raw_transcript_matches_summary": true,
+    "reference_words": 77,
+    "hypothesis_words": 78,
+    "edit_distance": 2,
+    "normalized_wer": 0.025974025974025976,
+    "no_display_mappings": false,
+    "display_mappings": [
+      {
+        "tag": "replace",
+        "expected": [
+          "invalid"
+        ],
+        "observed": [
+          "in",
+          "valid"
+        ],
+        "reference_token_start": 20,
+        "reference_token_end_exclusive": 21,
+        "observed_token_start": 20,
+        "observed_token_end_exclusive": 22
+      }
+    ],
+    "raw_score_unchanged": true,
+    "indexed_spacing_maps_reconstruct_script": true,
+    "only_identical_letter_boundary_maps": true,
+    "observed_anchor_windows": {
+      "create": {
+        "refresh": {
+          "word": " refresh,",
+          "start": 3.56,
+          "end": 4.0,
+          "probability": 0.970377504825592,
+          "token": "refresh",
+          "raw_token_index": 9
+        },
+        "creates": {
+          "word": " creates",
+          "start": 4.44,
+          "end": 4.94,
+          "probability": 0.9947354197502136,
+          "token": "creates",
+          "raw_token_index": 11
+        },
+        "eager": {
+          "word": " eager",
+          "start": 5.14,
+          "end": 5.42,
+          "probability": 0.9849745035171509,
+          "token": "eager",
+          "raw_token_index": 13
+        },
+        "check": {
+          "word": " check.",
+          "start": 7.48,
+          "end": 8.02,
+          "probability": 0.996545135974884,
+          "token": "check",
+          "raw_token_index": 19
+        }
+      },
+      "failure": {
+        "invalid": {
+          "token": "invalid",
+          "word": "invalid",
+          "start": 8.56,
+          "end": 8.9,
+          "raw_token_indexes": [
+            20,
+            21
+          ]
+        },
+        "throw": {
+          "word": " throw",
+          "start": 9.56,
+          "end": 9.76,
+          "probability": 0.929264485836029,
+          "token": "throw",
+          "raw_token_index": 23
+        },
+        "wrap": {
+          "word": " wraps",
+          "start": 11.12,
+          "end": 11.46,
+          "probability": 0.992234468460083,
+          "token": "wraps",
+          "raw_token_index": 27
+        },
+        "rootcause": {
+          "word": " root",
+          "start": 11.7,
+          "end": 11.88,
+          "probability": 0.9718055725097656,
+          "token": "root",
+          "raw_token_index": 29
+        },
+        "context": {
+          "word": " context",
+          "start": 12.7,
+          "end": 13.14,
+          "probability": 0.9916844367980957,
+          "token": "context",
+          "raw_token_index": 33
+        },
+        "cannot": {
+          "word": " cannot",
+          "start": 13.14,
+          "end": 13.58,
+          "probability": 0.9683788418769836,
+          "token": "cannot",
+          "raw_token_index": 34
+        },
+        "finish": {
+          "word": " finish",
+          "start": 13.58,
+          "end": 13.92,
+          "probability": 0.9973152279853821,
+          "token": "finish",
+          "raw_token_index": 35
+        },
+        "starting": {
+          "word": " starting.",
+          "start": 13.92,
+          "end": 14.44,
+          "probability": 0.9898570775985718,
+          "token": "starting",
+          "raw_token_index": 36
+        }
+      },
+      "lazy": {
+        "later": {
+          "word": " later",
+          "start": 16.68,
+          "end": 17.08,
+          "probability": 0.9983782768249512,
+          "token": "later",
+          "raw_token_index": 41
+        },
+        "running": {
+          "word": " running",
+          "start": 17.64,
+          "end": 17.96,
+          "probability": 0.9923455119132996,
+          "token": "running",
+          "raw_token_index": 44
+        },
+        "active": {
+          "word": " active.",
+          "start": 19.04,
+          "end": 19.58,
+          "probability": 0.9990047812461853,
+          "token": "active",
+          "raw_token_index": 47
+        }
+      },
+      "corrected": {
+        "endpoint": {
+          "word": " endpoint",
+          "start": 20.58,
+          "end": 20.96,
+          "probability": 0.9355310797691345,
+          "token": "endpoint",
+          "raw_token_index": 50
+        },
+        "new": {
+          "word": " new",
+          "start": 21.9,
+          "end": 22.08,
+          "probability": 0.9994096755981445,
+          "token": "new",
+          "raw_token_index": 54
+        },
+        "initializes": {
+          "word": " initializes.",
+          "start": 24.04,
+          "end": 24.8,
+          "probability": 0.9919781684875488,
+          "token": "initializes",
+          "raw_token_index": 59
+        }
+      },
+      "proof": {
+        "tests": {
+          "word": " tests",
+          "start": 25.72,
+          "end": 26.06,
+          "probability": 0.9657421112060547,
+          "token": "tests",
+          "raw_token_index": 61
+        },
+        "three": {
+          "word": " three",
+          "start": 26.94,
+          "end": 27.22,
+          "probability": 0.9631739258766174,
+          "token": "three",
+          "raw_token_index": 64
+        },
+        "rootcause": {
+          "word": " root",
+          "start": 28.46,
+          "end": 28.62,
+          "probability": 0.9630304574966431,
+          "token": "root",
+          "raw_token_index": 68
+        },
+        "fix": {
+          "word": " fix",
+          "start": 29.34,
+          "end": 29.4,
+          "probability": 0.9619957804679871,
+          "token": "fix",
+          "raw_token_index": 70
+        },
+        "retry": {
+          "word": " retry",
+          "start": 30.6,
+          "end": 31.08,
+          "probability": 0.9818392693996429,
+          "token": "retry",
+          "raw_token_index": 73
+        }
+      }
+    },
+    "zero_duration_words": [
+      {
+        "word": " During",
+        "start": 3.56,
+        "end": 3.56
+      },
+      {
+        "word": " Spring",
+        "start": 4.44,
+        "end": 4.44
+      }
+    ],
+    "raw_thanks": [
+      {
+        "word": " Thanks",
+        "start": 33.72,
+        "end": 34.22,
+        "probability": 0.9814432859420776
+      }
+    ],
+    "source_thanks_start": 34.065792
+  },
+  "alignment": {
+    "caption_count": 16,
+    "caption_whitespace_word_range": [
+      3,
+      7
+    ],
+    "minimum_caption_duration_s": 1.0907499999999999,
+    "caption_normalized_text_matches_script": true,
+    "captions_monotonic_and_source_edges_match_segment_frames": true,
+    "srt_matches_timing_after_millisecond_rounding": true,
+    "complete_reveal": 31.55,
+    "reading_hold": [
+      32.065792,
+      34.065792
+    ]
+  },
+  "segments": {
+    "actual_sha256": {
+      "01.wav": "ea005c54b02c256f181532faafd82d985bae54987201d2ae531717779605a995",
+      "02.wav": "cb128c8e1a50a98646328ca4558d84f2505b3a32983b542948dfe5b1ba7c7268",
+      "03.wav": "0854bb216ae7f9f3c999511d99ca0fcc7f0d132ff5348fcf2420742b56247853",
+      "04.wav": "9594dbd8760d0fb9745c906e94ff77a5ca76a5f74099e8adb5fcab4b7c2ffc81",
+      "05.wav": "19eb1e5c01e9719afaac5adef805fd0466c4c98908fe92dbd3191435285cc492",
+      "06.wav": "be05f081e75047181df92d8307d2d2f7b95d4c59f1c2aa2a69a24aa1bbcd4473",
+      "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014"
+    },
+    "fresh_whole_utterances": 7,
+    "older_lesson_audio_copied": false,
+    "regeneration_needed": true,
+    "regenerated_whole_scenes": [
+      3
+    ]
+  },
+  "recomputed_waveform_metrics": {
+    "duration_s": 35.40654166666667,
+    "sample_rate": 48000,
+    "channels": 1,
+    "peak_dbfs": -1.514415166281326,
+    "rms_dbfs": -20.354806743533153,
+    "clipped_samples": 0,
+    "speech_above_minus60db_onset_s": 0.0150625,
+    "speech_above_minus60db_end_s": 35.1411875,
+    "endpoint_first_sample": 0.0,
+    "endpoint_last_sample": 0.0
+  },
+  "silence_detection": {
+    "narration_sha256": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+    "threshold": "-45dB",
+    "minimum_interval_s": 0.15,
+    "intervals": [
+      {
+        "start": 3.046333,
+        "end": 3.328583,
+        "duration": 0.28225
+      },
+      {
+        "start": 8.11475,
+        "end": 8.542708,
+        "duration": 0.427958
+      },
+      {
+        "start": 10.608771,
+        "end": 10.780188,
+        "duration": 0.171417
+      },
+      {
+        "start": 14.530833,
+        "end": 15.016604,
+        "duration": 0.485771
+      },
+      {
+        "start": 19.705208,
+        "end": 20.096708,
+        "duration": 0.3915
+      },
+      {
+        "start": 22.820271,
+        "end": 23.099229,
+        "duration": 0.278958
+      },
+      {
+        "start": 25.036687,
+        "end": 25.425333,
+        "duration": 0.388646
+      },
+      {
+        "start": 27.908687,
+        "end": 28.132521,
+        "duration": 0.223833
+      },
+      {
+        "start": 31.687687,
+        "end": 34.087875,
+        "duration": 2.400187
+      },
+      {
+        "start": 35.023292,
+        "end": 35.406542,
+        "duration": 0.38325
+      }
+    ],
+    "longest_prehold_quiet_interval_s": 0.485771,
+    "interpretation": "Threshold quiet intervals include natural phrase/consonant spaces. The completed-diagram2sreadinghold is intentional; threshold onset is not digital-silence duration or listening acceptance."
+  },
+  "evidence_sha256": {
+    "source/script-input.json": "ea0369666c705ce19f93231a4934e90b51d5825437ec7c05e07c7221f1301c4c",
+    "source/timing.json": "d788d2f79a93bdde339b1858c634a86436e44eaf5dad17383d3ee6f206c1e537",
+    "subtitles.srt": "35afd171fb1c28994f106407410d428d12dbfe1ab1722f2a15eab1e82e6917ba",
+    "source/voice/asr.json": "389907619173338071ca47f43c95297869f8bbaee8fac8bf5782101047dd9fff",
+    "source/voice/asr-summary.json": "933dd60d9c7521db12a7603c72e8aa0db2ffcb2cebc1008dbed553237b09f652",
+    "source/voice/qa-metrics.json": "58a940a5703637173e993fff89a1833c2d1e2b004dc62a757c2923cb42c35388",
+    "source/voice/alignment-provenance.json": "65e51c5134a28c17477d57676b0d16c967a9ad25121a960579be644f574f1d68",
+    "source/voice/alignment-mappings.json": "07d739b27d03961aedc958e35db225d4c72921531f6cd40bb777c5f124074257",
+    "source/voice/generation.command.json": "22ab52d1e3c98eabb30dcc851bb804f1617cb3ac2c4f3e60355c9a624321350f",
+    "source/voice/generation.log": "0992686daf390c02f639332abfa15c1d05206d60a617a8c1fda7f85d23d2e737",
+    "source/voice/qa.command.json": "ddd3c8056102c43ba2ca033ab9d4ce94ee6946e39526e1df928c6ba8b76af9f6",
+    "source/voice/silence-scan.txt": "b49a7e4f9a34094e42b995d24cfbfb9356a883ec9dd1a82608578f5cb24b8142",
+    "source/voice/silence-scan.command.json": "1775afa69d1fbbbe38368655b75e7aa3cb336c7576e4ad134a3536e506b0ed69",
+    "source/voice/silence-summary.json": "9b0052b549cfa85fc394e7af63e324bda6b13caa4e9965a4677fb053ca8dd1b1"
+  },
+  "manual_listening": "Manual listening approval pending. Actual naturalness, terminology pronunciation, rhythm and perceived younger-to-middle-adult age are unverified; no auditory approval is claimed. Actual root audio-input model view: [omitted 1 audio items ...]. No unsupported-error cause or auditory acceptance is inferred; see audio-input-probe.json."
+}

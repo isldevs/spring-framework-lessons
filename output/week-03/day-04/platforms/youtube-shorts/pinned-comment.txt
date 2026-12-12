@@ -1,0 +1,3 @@
+The useful clue is the original cause: our initialization callback rejects invalid configuration, and eager context refresh fails.
+
+The corrected example starts a separate new context. The lazy example fails on later lookup while its context and healthy bean remain usable. These are different creation timings. Do not assume every runtime bean failure shuts down the application.

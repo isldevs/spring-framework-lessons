@@ -1,0 +1,19 @@
+{
+  "status": "PASS objective encoded-media and source checks; auditory approval pending manual listening",
+  "duration": 35.416667,
+  "frames": 2125,
+  "cover_first_frame_ssim": 0.994835,
+  "loudness": {
+    "input_i": "-14.29",
+    "input_tp": "-1.82",
+    "input_lra": "3.40",
+    "input_thresh": "-25.08",
+    "output_i": "-14.02",
+    "output_tp": "-1.00",
+    "output_lra": "3.20",
+    "output_thresh": "-24.62",
+    "normalization_type": "dynamic",
+    "target_offset": "0.02"
+  },
+  "faststart": true
+}

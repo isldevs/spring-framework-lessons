@@ -1,0 +1,695 @@
+{
+  "version": "6.2.11",
+  "license": "Apache-2.0; unmodified source headers and matching binary license/notices retained",
+  "snippets": [
+    {
+      "id": "refresh-eager-then-finish",
+      "source_file": "java-framework-source-AbstractApplicationContext.java",
+      "jar_entry": "org/springframework/context/support/AbstractApplicationContext.java",
+      "source_sha256": "79db2aff205f86d73e8ec10fd101303b0093c0ca66cd2c78ceca3105963645b5",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 625,
+      "line_end": 630,
+      "claim": "Normal refresh initializes remaining non-lazy singletons before finishRefresh.",
+      "lines": [
+        {
+          "number": 625,
+          "text": ""
+        },
+        {
+          "number": 626,
+          "text": "\t\t\t\t// Instantiate all remaining (non-lazy-init) singletons."
+        },
+        {
+          "number": 627,
+          "text": "\t\t\t\tfinishBeanFactoryInitialization(beanFactory);"
+        },
+        {
+          "number": 628,
+          "text": ""
+        },
+        {
+          "number": 629,
+          "text": "\t\t\t\t// Last step: publish corresponding event."
+        },
+        {
+          "number": 630,
+          "text": "\t\t\t\tfinishRefresh();"
+        }
+      ]
+    },
+    {
+      "id": "refresh-failure-cleanup-and-propagation",
+      "source_file": "java-framework-source-AbstractApplicationContext.java",
+      "jar_entry": "org/springframework/context/support/AbstractApplicationContext.java",
+      "source_sha256": "79db2aff205f86d73e8ec10fd101303b0093c0ca66cd2c78ceca3105963645b5",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 633,
+      "line_end": 646,
+      "claim": "The refresh catch logs a warning when enabled, destroys created singletons, cancels refresh and rethrows the exception.",
+      "lines": [
+        {
+          "number": 633,
+          "text": "\t\t\tcatch (RuntimeException | Error ex ) {"
+        },
+        {
+          "number": 634,
+          "text": "\t\t\t\tif (logger.isWarnEnabled()) {"
+        },
+        {
+          "number": 635,
+          "text": "\t\t\t\t\tlogger.warn(\"Exception encountered during context initialization - \" +"
+        },
+        {
+          "number": 636,
+          "text": "\t\t\t\t\t\t\t\"cancelling refresh attempt: \" + ex);"
+        },
+        {
+          "number": 637,
+          "text": "\t\t\t\t}"
+        },
+        {
+          "number": 638,
+          "text": ""
+        },
+        {
+          "number": 639,
+          "text": "\t\t\t\t// Destroy already created singletons to avoid dangling resources."
+        },
+        {
+          "number": 640,
+          "text": "\t\t\t\tdestroyBeans();"
+        },
+        {
+          "number": 641,
+          "text": ""
+        },
+        {
+          "number": 642,
+          "text": "\t\t\t\t// Reset 'active' flag."
+        },
+        {
+          "number": 643,
+          "text": "\t\t\t\tcancelRefresh(ex);"
+        },
+        {
+          "number": 644,
+          "text": ""
+        },
+        {
+          "number": 645,
+          "text": "\t\t\t\t// Propagate exception to caller."
+        },
+        {
+          "number": 646,
+          "text": "\t\t\t\tthrow ex;"
+        }
+      ]
+    },
+    {
+      "id": "finish-factory-preinstantiates",
+      "source_file": "java-framework-source-AbstractApplicationContext.java",
+      "jar_entry": "org/springframework/context/support/AbstractApplicationContext.java",
+      "source_sha256": "79db2aff205f86d73e8ec10fd101303b0093c0ca66cd2c78ceca3105963645b5",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 981,
+      "line_end": 988,
+      "claim": "finishBeanFactoryInitialization freezes bean definitions and calls preInstantiateSingletons.",
+      "lines": [
+        {
+          "number": 981,
+          "text": "\t\tbeanFactory.setTempClassLoader(null);"
+        },
+        {
+          "number": 982,
+          "text": ""
+        },
+        {
+          "number": 983,
+          "text": "\t\t// Allow for caching all bean definition metadata, not expecting further changes."
+        },
+        {
+          "number": 984,
+          "text": "\t\tbeanFactory.freezeConfiguration();"
+        },
+        {
+          "number": 985,
+          "text": ""
+        },
+        {
+          "number": 986,
+          "text": "\t\t// Instantiate all remaining (non-lazy-init) singletons."
+        },
+        {
+          "number": 987,
+          "text": "\t\tbeanFactory.preInstantiateSingletons();"
+        },
+        {
+          "number": 988,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "cancel-refresh-deactivates",
+      "source_file": "java-framework-source-AbstractApplicationContext.java",
+      "jar_entry": "org/springframework/context/support/AbstractApplicationContext.java",
+      "source_sha256": "79db2aff205f86d73e8ec10fd101303b0093c0ca66cd2c78ceca3105963645b5",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 1012,
+      "line_end": 1022,
+      "claim": "cancelRefresh resets this context active flag to false after a refresh exception.",
+      "lines": [
+        {
+          "number": 1012,
+          "text": "\t/**"
+        },
+        {
+          "number": 1013,
+          "text": "\t * Cancel this context's refresh attempt, resetting the {@code active} flag"
+        },
+        {
+          "number": 1014,
+          "text": "\t * after an exception got thrown."
+        },
+        {
+          "number": 1015,
+          "text": "\t * @param ex the exception that led to the cancellation"
+        },
+        {
+          "number": 1016,
+          "text": "\t */"
+        },
+        {
+          "number": 1017,
+          "text": "\tprotected void cancelRefresh(Throwable ex) {"
+        },
+        {
+          "number": 1018,
+          "text": "\t\tthis.active.set(false);"
+        },
+        {
+          "number": 1019,
+          "text": ""
+        },
+        {
+          "number": 1020,
+          "text": "\t\t// Reset common introspection caches in Spring's core infrastructure."
+        },
+        {
+          "number": 1021,
+          "text": "\t\tresetCommonCaches();"
+        },
+        {
+          "number": 1022,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "destroy-created-singletons",
+      "source_file": "java-framework-source-AbstractApplicationContext.java",
+      "jar_entry": "org/springframework/context/support/AbstractApplicationContext.java",
+      "source_sha256": "79db2aff205f86d73e8ec10fd101303b0093c0ca66cd2c78ceca3105963645b5",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 1214,
+      "line_end": 1220,
+      "claim": "destroyBeans delegates to the BeanFactory destroySingletons cleanup.",
+      "lines": [
+        {
+          "number": 1214,
+          "text": "\t * while the context's BeanFactory is still active."
+        },
+        {
+          "number": 1215,
+          "text": "\t * @see #getBeanFactory()"
+        },
+        {
+          "number": 1216,
+          "text": "\t * @see org.springframework.beans.factory.config.ConfigurableBeanFactory#destroySingletons()"
+        },
+        {
+          "number": 1217,
+          "text": "\t */"
+        },
+        {
+          "number": 1218,
+          "text": "\tprotected void destroyBeans() {"
+        },
+        {
+          "number": 1219,
+          "text": "\t\tgetBeanFactory().destroySingletons();"
+        },
+        {
+          "number": 1220,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "select-singleton-preinstantiation",
+      "source_file": "java-framework-source-DefaultListableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/DefaultListableBeanFactory.java",
+      "source_sha256": "478406aa60324c84a7dbd5099e5d518ad2f38f66d029485bf6d858fc56576722",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 1111,
+      "line_end": 1127,
+      "claim": "The pre-instantiation pass iterates bean definitions and schedules non-abstract singleton definitions.",
+      "lines": [
+        {
+          "number": 1111,
+          "text": "\t\t// Iterate over a copy to allow for init methods which in turn register new bean definitions."
+        },
+        {
+          "number": 1112,
+          "text": "\t\t// While this may not be part of the regular factory bootstrap, it does otherwise work fine."
+        },
+        {
+          "number": 1113,
+          "text": "\t\tList<String> beanNames = new ArrayList<>(this.beanDefinitionNames);"
+        },
+        {
+          "number": 1114,
+          "text": ""
+        },
+        {
+          "number": 1115,
+          "text": "\t\t// Trigger initialization of all non-lazy singleton beans..."
+        },
+        {
+          "number": 1116,
+          "text": "\t\tthis.preInstantiationThread.set(PreInstantiation.MAIN);"
+        },
+        {
+          "number": 1117,
+          "text": "\t\tthis.mainThreadPrefix = getThreadNamePrefix();"
+        },
+        {
+          "number": 1118,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 1119,
+          "text": "\t\t\tList<CompletableFuture<?>> futures = new ArrayList<>();"
+        },
+        {
+          "number": 1120,
+          "text": "\t\t\tfor (String beanName : beanNames) {"
+        },
+        {
+          "number": 1121,
+          "text": "\t\t\t\tRootBeanDefinition mbd = getMergedLocalBeanDefinition(beanName);"
+        },
+        {
+          "number": 1122,
+          "text": "\t\t\t\tif (!mbd.isAbstract() && mbd.isSingleton()) {"
+        },
+        {
+          "number": 1123,
+          "text": "\t\t\t\t\tCompletableFuture<?> future = preInstantiateSingleton(beanName, mbd);"
+        },
+        {
+          "number": 1124,
+          "text": "\t\t\t\t\tif (future != null) {"
+        },
+        {
+          "number": 1125,
+          "text": "\t\t\t\t\t\tfutures.add(future);"
+        },
+        {
+          "number": 1126,
+          "text": "\t\t\t\t\t}"
+        },
+        {
+          "number": 1127,
+          "text": "\t\t\t\t}"
+        }
+      ]
+    },
+    {
+      "id": "skip-lazy-mainline",
+      "source_file": "java-framework-source-DefaultListableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/DefaultListableBeanFactory.java",
+      "source_sha256": "478406aa60324c84a7dbd5099e5d518ad2f38f66d029485bf6d858fc56576722",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 1185,
+      "line_end": 1196,
+      "claim": "In the selected normal non-background path only non-lazy definitions are immediately instantiated.",
+      "lines": [
+        {
+          "number": 1185,
+          "text": "\t\tif (!mbd.isLazyInit()) {"
+        },
+        {
+          "number": 1186,
+          "text": "\t\t\ttry {"
+        },
+        {
+          "number": 1187,
+          "text": "\t\t\t\tinstantiateSingleton(beanName);"
+        },
+        {
+          "number": 1188,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 1189,
+          "text": "\t\t\tcatch (BeanCurrentlyInCreationException ex) {"
+        },
+        {
+          "number": 1190,
+          "text": "\t\t\t\tlogger.info(\"Bean '\" + beanName + \"' marked for pre-instantiation (not lazy-init) \" +"
+        },
+        {
+          "number": 1191,
+          "text": "\t\t\t\t\t\t\"but currently initialized by other thread - skipping it in mainline thread\");"
+        },
+        {
+          "number": 1192,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 1193,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1194,
+          "text": "\t\treturn null;"
+        },
+        {
+          "number": 1195,
+          "text": "\t}"
+        },
+        {
+          "number": 1196,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "populate-before-initialize",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 603,
+      "line_end": 608,
+      "claim": "Normal bean creation populates properties before initialization.",
+      "lines": [
+        {
+          "number": 603,
+          "text": "\t\t// Initialize the bean instance."
+        },
+        {
+          "number": 604,
+          "text": "\t\tObject exposedObject = bean;"
+        },
+        {
+          "number": 605,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 606,
+          "text": "\t\t\tpopulateBean(beanName, mbd, instanceWrapper);"
+        },
+        {
+          "number": 607,
+          "text": "\t\t\texposedObject = initializeBean(beanName, exposedObject, mbd);"
+        },
+        {
+          "number": 608,
+          "text": "\t\t}"
+        }
+      ]
+    },
+    {
+      "id": "initialization-cause-wrapped",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 1813,
+      "line_end": 1833,
+      "claim": "The normal initializeBean path invokes initialization methods and wraps an exception in BeanCreationException while retaining its cause.",
+      "lines": [
+        {
+          "number": 1813,
+          "text": "\tprotected Object initializeBean(String beanName, Object bean, @Nullable RootBeanDefinition mbd) {"
+        },
+        {
+          "number": 1814,
+          "text": "\t\tinvokeAwareMethods(beanName, bean);"
+        },
+        {
+          "number": 1815,
+          "text": ""
+        },
+        {
+          "number": 1816,
+          "text": "\t\tObject wrappedBean = bean;"
+        },
+        {
+          "number": 1817,
+          "text": "\t\tif (mbd == null || !mbd.isSynthetic()) {"
+        },
+        {
+          "number": 1818,
+          "text": "\t\t\twrappedBean = applyBeanPostProcessorsBeforeInitialization(wrappedBean, beanName);"
+        },
+        {
+          "number": 1819,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1820,
+          "text": ""
+        },
+        {
+          "number": 1821,
+          "text": "\t\ttry {"
+        },
+        {
+          "number": 1822,
+          "text": "\t\t\tinvokeInitMethods(beanName, wrappedBean, mbd);"
+        },
+        {
+          "number": 1823,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1824,
+          "text": "\t\tcatch (Throwable ex) {"
+        },
+        {
+          "number": 1825,
+          "text": "\t\t\tthrow new BeanCreationException("
+        },
+        {
+          "number": 1826,
+          "text": "\t\t\t\t\t(mbd != null ? mbd.getResourceDescription() : null), beanName, ex.getMessage(), ex);"
+        },
+        {
+          "number": 1827,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1828,
+          "text": "\t\tif (mbd == null || !mbd.isSynthetic()) {"
+        },
+        {
+          "number": 1829,
+          "text": "\t\t\twrappedBean = applyBeanPostProcessorsAfterInitialization(wrappedBean, beanName);"
+        },
+        {
+          "number": 1830,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1831,
+          "text": ""
+        },
+        {
+          "number": 1832,
+          "text": "\t\treturn wrappedBean;"
+        },
+        {
+          "number": 1833,
+          "text": "\t}"
+        }
+      ]
+    },
+    {
+      "id": "initializingbean-callback-dispatch",
+      "source_file": "java-framework-source-AbstractAutowireCapableBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractAutowireCapableBeanFactory.java",
+      "source_sha256": "24b3765807fc3a0c34213a8ae60c50cd052ca1d7bbc69c7c2bff96b302fcdb2f",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 1865,
+      "line_end": 1876,
+      "claim": "invokeInitMethods dispatches InitializingBean.afterPropertiesSet on the selected target.",
+      "lines": [
+        {
+          "number": 1865,
+          "text": "\tprotected void invokeInitMethods(String beanName, Object bean, @Nullable RootBeanDefinition mbd)"
+        },
+        {
+          "number": 1866,
+          "text": "\t\t\tthrows Throwable {"
+        },
+        {
+          "number": 1867,
+          "text": ""
+        },
+        {
+          "number": 1868,
+          "text": "\t\tboolean isInitializingBean = (bean instanceof InitializingBean);"
+        },
+        {
+          "number": 1869,
+          "text": "\t\tif (isInitializingBean && (mbd == null || !mbd.hasAnyExternallyManagedInitMethod(\"afterPropertiesSet\"))) {"
+        },
+        {
+          "number": 1870,
+          "text": "\t\t\tif (logger.isTraceEnabled()) {"
+        },
+        {
+          "number": 1871,
+          "text": "\t\t\t\tlogger.trace(\"Invoking afterPropertiesSet() on bean with name '\" + beanName + \"'\");"
+        },
+        {
+          "number": 1872,
+          "text": "\t\t\t}"
+        },
+        {
+          "number": 1873,
+          "text": "\t\t\t((InitializingBean) bean).afterPropertiesSet();"
+        },
+        {
+          "number": 1874,
+          "text": "\t\t}"
+        },
+        {
+          "number": 1875,
+          "text": ""
+        },
+        {
+          "number": 1876,
+          "text": "\t\tif (mbd != null && bean.getClass() != NullBean.class) {"
+        }
+      ]
+    },
+    {
+      "id": "failed-singleton-removal",
+      "source_file": "java-framework-source-AbstractBeanFactory.java",
+      "jar_entry": "org/springframework/beans/factory/support/AbstractBeanFactory.java",
+      "source_sha256": "3abfe00adc90fe08447fc8e762c88a946ccdc0bc2a44d301de7092c957fe9571",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.11/spring-beans-6.2.11-sources.jar",
+      "line_start": 335,
+      "line_end": 348,
+      "claim": "The selected singleton lookup/creation path removes the failed singleton and rethrows its BeansException; this is local bean cleanup.",
+      "lines": [
+        {
+          "number": 335,
+          "text": "\t\t\t\t// Create bean instance."
+        },
+        {
+          "number": 336,
+          "text": "\t\t\t\tif (mbd.isSingleton()) {"
+        },
+        {
+          "number": 337,
+          "text": "\t\t\t\t\tsharedInstance = getSingleton(beanName, () -> {"
+        },
+        {
+          "number": 338,
+          "text": "\t\t\t\t\t\ttry {"
+        },
+        {
+          "number": 339,
+          "text": "\t\t\t\t\t\t\treturn createBean(beanName, mbd, args);"
+        },
+        {
+          "number": 340,
+          "text": "\t\t\t\t\t\t}"
+        },
+        {
+          "number": 341,
+          "text": "\t\t\t\t\t\tcatch (BeansException ex) {"
+        },
+        {
+          "number": 342,
+          "text": "\t\t\t\t\t\t\t// Explicitly remove instance from singleton cache: It might have been put there"
+        },
+        {
+          "number": 343,
+          "text": "\t\t\t\t\t\t\t// eagerly by the creation process, to allow for circular reference resolution."
+        },
+        {
+          "number": 344,
+          "text": "\t\t\t\t\t\t\t// Also remove any beans that received a temporary reference to the bean."
+        },
+        {
+          "number": 345,
+          "text": "\t\t\t\t\t\t\tdestroySingleton(beanName);"
+        },
+        {
+          "number": 346,
+          "text": "\t\t\t\t\t\t\tthrow ex;"
+        },
+        {
+          "number": 347,
+          "text": "\t\t\t\t\t\t}"
+        },
+        {
+          "number": 348,
+          "text": "\t\t\t\t\t});"
+        }
+      ]
+    },
+    {
+      "id": "lookup-delegates-without-refresh",
+      "source_file": "java-framework-source-AbstractApplicationContext.java",
+      "jar_entry": "org/springframework/context/support/AbstractApplicationContext.java",
+      "source_sha256": "79db2aff205f86d73e8ec10fd101303b0093c0ca66cd2c78ceca3105963645b5",
+      "version": "6.2.11",
+      "source_artifact_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.11/spring-context-6.2.11-sources.jar",
+      "line_start": 1287,
+      "line_end": 1291,
+      "claim": "The class-based context lookup checks activity and delegates to the BeanFactory. It does not execute refresh or its cancellation catch; actual tests establish this lazy lookup case remains active.",
+      "lines": [
+        {
+          "number": 1287,
+          "text": "\t@Override"
+        },
+        {
+          "number": 1288,
+          "text": "\tpublic <T> T getBean(Class<T> requiredType) throws BeansException {"
+        },
+        {
+          "number": 1289,
+          "text": "\t\tassertBeanFactoryActive();"
+        },
+        {
+          "number": 1290,
+          "text": "\t\treturn getBeanFactory().getBean(requiredType);"
+        },
+        {
+          "number": 1291,
+          "text": "\t}"
+        }
+      ]
+    }
+  ],
+  "scope": "Relevant6.2.11 normal mainline eager-singleton and lazy-lookup paths only. Runtime tests separately establish bad eager refresh failure, corrected fresh context success and later lazy lookup failure with a still-active context. No claim that every bean-creation failure terminates an already-running application, no uptime guarantee, no shutdown hook/transaction/proxy or complete lifecycle trace. No timing/performance result."
+}

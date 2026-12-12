@@ -1,0 +1,44 @@
+[
+  {
+    "time_seconds": 7.48,
+    "purpose": "Eager singleton checks required configuration",
+    "frequency_hz": 293.665,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 11.12,
+    "purpose": "Spring wraps the initialization root cause",
+    "frequency_hz": 369.994,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 13.14,
+    "purpose": "Context cannot complete refresh",
+    "frequency_hz": 246.942,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 19.04,
+    "purpose": "Existing lazy-example context remains active",
+    "frequency_hz": 493.883,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 24.04,
+    "purpose": "Corrected fresh context initializes successfully",
+    "frequency_hz": 587.33,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 25.72,
+    "purpose": "Actual JUnit results revealed",
+    "frequency_hz": 659.255,
+    "duration_seconds": 0.22
+  },
+  {
+    "time_seconds": 31.55,
+    "purpose": "Completed failure and corrected-startup overview",
+    "frequency_hz": 739.989,
+    "duration_seconds": 0.22
+  }
+]

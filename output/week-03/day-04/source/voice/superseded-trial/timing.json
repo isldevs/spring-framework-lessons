@@ -1,0 +1,157 @@
+{
+  "sample_rate": 48000,
+  "voice": "am_puck80_fenrir20",
+  "voice_blend": {
+    "am_puck": 0.8,
+    "am_fenrir": 0.2
+  },
+  "delivery_target": "Younger to middle adult male; smooth, connected explanation. No pitch shifting. Perceived age and naturalness require listening acceptance.",
+  "speed": 1.02,
+  "hook_speed": 1.02,
+  "inference_speed_per_scene": {
+    "1": 1.02,
+    "2": 1.02,
+    "3": 1.02,
+    "4": 1.02,
+    "5": 1.02,
+    "6": 1.02,
+    "7": 1.02
+  },
+  "one_inference_batch_per_scene": true,
+  "regenerated_scene_only": null,
+  "regenerated_scenes": [],
+  "latest_regenerated_scenes": [],
+  "reused_scene_segments": [],
+  "recap_hold_seconds": 2.0,
+  "recap_hold_start": 31.959708,
+  "recap_hold_end": 33.959708,
+  "thanks_start": 33.959708,
+  "thanks_end": 35.300458,
+  "duration": 35.30045833333333,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 3.309167
+    },
+    {
+      "scene": 2,
+      "start": 3.309167,
+      "end": 8.523625
+    },
+    {
+      "scene": 3,
+      "start": 8.523625,
+      "end": 14.889292
+    },
+    {
+      "scene": 4,
+      "start": 14.889292,
+      "end": 19.971042
+    },
+    {
+      "scene": 5,
+      "start": 19.971042,
+      "end": 25.296958
+    },
+    {
+      "scene": 6,
+      "start": 25.296958,
+      "end": 33.959708
+    },
+    {
+      "scene": 7,
+      "start": 33.959708,
+      "end": 35.300458
+    }
+  ],
+  "phrases": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 3.229167,
+      "text": "One initialization exception can stop your entire app."
+    },
+    {
+      "scene": 2,
+      "start": 3.309167,
+      "end": 8.443625,
+      "text": "During refresh, Spring creates our eager singleton and runs its configuration check."
+    },
+    {
+      "scene": 3,
+      "start": 8.523625,
+      "end": 14.809292,
+      "text": "Invalid settings throw an exception. Spring wraps it in a bean creation exception, and refresh fails."
+    },
+    {
+      "scene": 4,
+      "start": 14.889292,
+      "end": 19.891042,
+      "text": "Lazy initialization can fail later, while this running context remains active."
+    },
+    {
+      "scene": 5,
+      "start": 19.971042,
+      "end": 25.216958,
+      "text": "Correct the endpoint and refresh a new context. The singleton now initializes."
+    },
+    {
+      "scene": 6,
+      "start": 25.296958,
+      "end": 31.959708,
+      "text": "Real tests verify all three cases. Read the root cause, fix configuration, then retry startup."
+    },
+    {
+      "scene": 7,
+      "start": 33.959708,
+      "end": 35.050458,
+      "text": "Thanks for watching."
+    }
+  ],
+  "captions": [
+    {
+      "scene": 1,
+      "start": 0.0,
+      "end": 3.229167,
+      "text": "One initialization exception can stop your entire app."
+    },
+    {
+      "scene": 2,
+      "start": 3.309167,
+      "end": 8.443625,
+      "text": "During refresh, Spring creates our eager singleton and runs its configuration check."
+    },
+    {
+      "scene": 3,
+      "start": 8.523625,
+      "end": 14.809292,
+      "text": "Invalid settings throw an exception. Spring wraps it in a bean creation exception, and refresh fails."
+    },
+    {
+      "scene": 4,
+      "start": 14.889292,
+      "end": 19.891042,
+      "text": "Lazy initialization can fail later, while this running context remains active."
+    },
+    {
+      "scene": 5,
+      "start": 19.971042,
+      "end": 25.216958,
+      "text": "Correct the endpoint and refresh a new context. The singleton now initializes."
+    },
+    {
+      "scene": 6,
+      "start": 25.296958,
+      "end": 31.959708,
+      "text": "Real tests verify all three cases. Read the root cause, fix configuration, then retry startup."
+    },
+    {
+      "scene": 7,
+      "start": 33.959708,
+      "end": 35.050458,
+      "text": "Thanks for watching."
+    }
+  ],
+  "caption_method": "Scene utterance boundaries are exact synthesis edit points. Shorter display captions will use independent ASR word timing."
+}

@@ -1,0 +1,120 @@
+{
+  "status": "PASS bounded visual inspection; manual listening approval pending",
+  "reviewed_at_utc": "2026-12-12T08:40:03.311063+00:00",
+  "reviewer": "root agent using view_image on actual local PNGs",
+  "master_sha256": "6ab235deb18f93cf61767eec7a38f99cb5ad9b345d79d8e23d7c3710bebce24f",
+  "reviewed_images": [
+    {
+      "path": "cover.png",
+      "sha256": "35a8fc3af12b6dba4995c52645e848e47e7a31275ee8c9ed3a645e976e8380e8",
+      "observations": "Full three-line Inter headline and only Spring Startup blue; separate first hook phrase; navy/cyan/purple/red mechanism fits the safe area."
+    },
+    {
+      "path": "qa/final-cover-side-by-side.png",
+      "sha256": "48ca2b02980adc35bfb27fe67e817cebbd588759c71d8653ede60a7e438bb336",
+      "observations": "Cover and decoded frame zero preserve the same headline, diagram and caption composition; ordinary lossy differences remain."
+    },
+    {
+      "path": "qa/final-scene-contact.png",
+      "sha256": "0358d8e64abd21a7c471230a9b03c44c59318a72346b912d66efb7e92ba4d3a3",
+      "observations": "All seven scene samples preserve the eager failure, lazy-active boundary, fresh valid context, actual tests, recap and final thanks."
+    },
+    {
+      "path": "qa/final-transition-contact.png",
+      "sha256": "4973795b328d9b34262ba93231cdf1f36fab57e5ad8057814cdded2dbccbee44",
+      "observations": "Six before/after cut pairs connect coherent technical states, with no visible black frame or caption collision in these samples."
+    },
+    {
+      "path": "qa/final-opening-transition-contact.png",
+      "sha256": "c2016124fd729396a304737babb0e603269a15f4f10942d1493c7897145a4b44",
+      "observations": "1.25/1.5/1.75 seconds show the callback card becoming the constructed validator. The midpoint intentionally reduces text while the card moves; captions stay visible."
+    },
+    {
+      "path": "qa/opening-0.5.png",
+      "sha256": "45347f2582cebf423abdf161b2989f8229372b2379f5356f4061487f5b9ea26f",
+      "observations": "Complete stable headline with meaningful moving exception-flow marker and separate exact hook caption."
+    },
+    {
+      "path": "qa/opening-1.0.png",
+      "sha256": "68b3066b6a2647ffb3e942413d938335554bf61b603681fdb5c5d53c9d598fbc",
+      "observations": "Recognizable full thumbnail composition persists at one second; marker moves and caption remains separate."
+    },
+    {
+      "path": "qa/opening-2.0.png",
+      "sha256": "60035fe0c50e1d6e4179067dfe9565008d482815c8b75c1c3c654ad87f2c0a1e",
+      "observations": "Constructor-supplied Settings and constructed/not-initialized state appear above the caption region."
+    },
+    {
+      "path": "qa/native-eager-callback.png",
+      "sha256": "855c6ef40b50894c5bf167a29849507901799cafc42ea28874856e3590e50e74",
+      "observations": "Refresh creates the non-lazy target, then afterPropertiesSet checks the HTTPS endpoint; large labels and arrows establish cause and effect."
+    },
+    {
+      "path": "qa/native-root-cause.png",
+      "sha256": "f6f1d23476c8f8bd4ab8735640c8731a516d0fcde88161b4e8843613ce35839c",
+      "observations": "Invalid HTTP endpoint flows into IllegalStateException; HTTPS and host are explicitly required."
+    },
+    {
+      "path": "qa/native-wrapper.png",
+      "sha256": "ab2bb9e7cf031bd7bbd39665ff06287bd392b2a3482603465e3c7ecdd1e4d51a",
+      "observations": "BeanCreationException is shown retaining the original cause rather than replacing it conceptually."
+    },
+    {
+      "path": "qa/native-failed-refresh.png",
+      "sha256": "874b1b4bdffbddf0242a6ef5891ea717dd7d24107fe7911a06702ce38aea0064",
+      "observations": "Failed eager refresh explicitly leaves this context inactive; avoids an unsupported universal JVM shutdown claim."
+    },
+    {
+      "path": "qa/native-lazy-active.png",
+      "sha256": "a071b191173f5bb578a1b02b3842a8ddec2326a48032b42828203a70b7420700",
+      "observations": "Separate lazy context refreshes first, later lookup fails, context remains active and HealthyBean returns healthy."
+    },
+    {
+      "path": "qa/native-corrected-context.png",
+      "sha256": "b5c04fd18b73158e315892d39a1ccd4f274cffd15c26069a93d4ac54f176c29f",
+      "observations": "Correct HTTPS endpoint is supplied to a NEW context, which refreshes and initializes successfully."
+    },
+    {
+      "path": "qa/native-junit-proof.png",
+      "sha256": "c98f6689a2299fe56e28f627e6dd440a2cb76a15a7acd46d9be43248072bc938",
+      "observations": "Three actual test outcomes are displayed with concise distinct eager/fresh-valid/lazy controls; no benchmark claim."
+    },
+    {
+      "path": "qa/native-recap.png",
+      "sha256": "430d6abb2271a18d5e6b3df16d486203490b64713359ddb91bf47de26209d65b",
+      "observations": "Completed concrete flow connects app/config, refresh, callback, root cause, failed refresh, corrected NEW context and ready lookup/use."
+    },
+    {
+      "path": "qa/cover-feed.png",
+      "sha256": "6c0c3a5e1f7ad80abf12276cd8244ab86128e40a8647e241ae77e66461921982",
+      "observations": "Headline remains readable at 200 pixels wide; technical detail is subordinate to the main message."
+    },
+    {
+      "path": "qa/cover-profile-portrait.png",
+      "sha256": "765dc244defffc967c5fb88a3b013c319fabad85927dc34dea1c523cef15369d",
+      "observations": "Sample portrait feed crop keeps the full headline and mechanism visible."
+    },
+    {
+      "path": "qa/cover-profile-square.png",
+      "sha256": "a58cab1943e154f22f54c80d59fec6c7d200e04aaccb431577f2ba3b4d127ccb",
+      "observations": "Sample square crop retains the complete headline and failure mechanism; not a guarantee of every platform crop."
+    },
+    {
+      "path": "qa/browser-mobile-player.png",
+      "sha256": "537f0d5b88abb11fad419d6abbceed75a3ca0c2139dccc87b0a8efb6ba227e31",
+      "observations": "390-pixel viewport screenshot shows native playback controls, visible captions and download button; this page remains locally prepared only."
+    },
+    {
+      "path": "qa/final-last-frame.png",
+      "sha256": "a37fa99a7b6586fc18383fc3d6605280f9e4f6ad83b53d8b18da922c8a475684",
+      "observations": "Actual ending is a clear Thanks for watching card after the completed recap hold."
+    },
+    {
+      "path": "qa/source-opening-contact.png",
+      "sha256": "181bd75d06c346b88438f096c2e96505a6f33ad25de403711fe92840db6b0d87",
+      "observations": "Source samples show stable opening composition then the moving callback card transitioning to construction, with a dedicated caption region."
+    }
+  ],
+  "scope": "22 actually viewed source/decoded/crop/browser images, including contacts covering seven scenes and six cut pairs. Not an every-frame manual watch, physical-phone test, auditory review or guarantee of all platform crops.",
+  "voice_approval": "PENDING: active model cannot perceive the supplied audio; no naturalness, rhythm, pronunciation or perceived-age approval claimed."
+}

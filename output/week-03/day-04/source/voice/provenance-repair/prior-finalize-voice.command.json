@@ -1,0 +1,8 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "output/week-03/day-04/source/voice/finalize-voice.py"
+  ],
+  "exit_code": 0,
+  "completed_utc": "2026-12-11T02:18:26.052982+00:00"
+}

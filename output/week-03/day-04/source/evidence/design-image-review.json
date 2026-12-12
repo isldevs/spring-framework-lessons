@@ -1,0 +1,75 @@
+{
+  "reviewed_utc": "2026-12-12T08:35:17.396214+00:00",
+  "reviewer": "Codex visual worker using view_image",
+  "scope": "Source-rendered still images and contact sheets only; no encoded-frame review, full playback review or listening review claimed here.",
+  "images": [
+    {
+      "path": "cover.png",
+      "sha256": "35a8fc3af12b6dba4995c52645e848e47e7a31275ee8c9ed3a645e976e8380e8"
+    },
+    {
+      "path": "qa/mobile-preview.png",
+      "sha256": "27ff7616b86ce94539680cde2660b1db1b9f91188011eb68c95be3af488c61ff"
+    },
+    {
+      "path": "qa/source-opening-contact.png",
+      "sha256": "181bd75d06c346b88438f096c2e96505a6f33ad25de403711fe92840db6b0d87"
+    },
+    {
+      "path": "qa/scene-0.png",
+      "sha256": "5a1e3c9656a348853b314ad1046be8d39a6dc46472b49d23be82b2a54f858462"
+    },
+    {
+      "path": "qa/scene-1.png",
+      "sha256": "13cc42da5fc0ce744b00a0e522619422a19bc461020bb2b004823ab48b02f58c"
+    },
+    {
+      "path": "qa/scene-2.png",
+      "sha256": "6eb15884f84a557d6041ddd968b9f77534d04344d4bfd6d3198d41b5b739c0ca"
+    },
+    {
+      "path": "qa/scene-3.png",
+      "sha256": "849ca198917ea7a40b2407ff2295d80c42c63bc7c306765b8be5cbfe87c5419b"
+    },
+    {
+      "path": "qa/scene-4.png",
+      "sha256": "d0c00076b5ec2ea358124254bd77131892d4228f24366474241aa5f9ddfae33a"
+    },
+    {
+      "path": "qa/scene-5.png",
+      "sha256": "3e7954406bf339085c213918b174a6493f8d1fdce6950a98c370e08730948706"
+    },
+    {
+      "path": "qa/scene-6.png",
+      "sha256": "a2eb55cab0fcd0f666fbef95d90e8b7d1c2097df5b3bcb7de81093650f64f125"
+    },
+    {
+      "path": "qa/cover-feed.png",
+      "sha256": "6c0c3a5e1f7ad80abf12276cd8244ab86128e40a8647e241ae77e66461921982"
+    },
+    {
+      "path": "qa/cover-profile-square.png",
+      "sha256": "a58cab1943e154f22f54c80d59fec6c7d200e04aaccb431577f2ba3b4d127ccb"
+    },
+    {
+      "path": "qa/cover-profile-portrait.png",
+      "sha256": "765dc244defffc967c5fb88a3b013c319fabad85927dc34dea1c523cef15369d"
+    }
+  ],
+  "findings": [
+    "Complete three-line headline visible, with only Spring Startup on blue rounded highlight; separate first caption reads One initialization exception.",
+    "At 200-pixel-wide source feed preview, headline remains readable. Source square and portrait crops retain all headline words and meaningful eager-singleton mechanism.",
+    "Source opening contact shows recognizable thumbnail through first second and sequential transition into creation scene, without visibly doubled headline.",
+    "Eager flow shows afterPropertiesSet invalid endpoint, IllegalStateException root cause, BeanCreationException and refresh failure with active false.",
+    "Separate lazy example explicitly shows prior refresh passed, later getBean failure, context active true and HealthyBean healthy.",
+    "Correction explicitly starts a NEW context with https://api.example.test and initialized true.",
+    "Concrete six-step recap identifies app config, callback, root cause, wrapper, corrected NEW context and getBean/use, followed by Thanks for watching.",
+    "Text and diagrams appear clear in reviewed source images, with separate rounded caption region; programmatic source bounds preflight independently passes."
+  ],
+  "genuine_visual_issue_requiring_source_edit": false,
+  "source_edits_this_finish_worker": false,
+  "manual_items_remaining": [
+    "Human listening approval of naturalness and terminology is outside this source-still review.",
+    "Parent worker must inspect final encoded frame samples and complete muxed-video QA."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-12-12T08:33:34.566512+00:00",
+  "skill": "video-tool:video-understanding",
+  "bootstrap": {
+    "ready": true,
+    "video_processing": "ready"
+  },
+  "mock_transport_observations": {
+    "frames_seen": "two ordered synthetic square frames: white1 on red, white2 on blue",
+    "audio_model_view_response": "<audio content omitted because you do not support audio input>"
+  },
+  "scope": "Capability test only, not actual-voice listening or media approval. Actual final video can be sampled with frames only; no audio request justified for this active model. Manual voice-quality approval pending."
+}

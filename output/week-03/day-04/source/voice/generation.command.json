@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "output/week-03/day-04/source/voice/generate.py",
+    "--speed",
+    "1.02",
+    "--hook-speed",
+    "1.02",
+    "--voice",
+    "am_puck80_fenrir20",
+    "--regenerate-scene",
+    "3"
+  ],
+  "exit_code": 0,
+  "completed_utc": "2026-12-11T02:15:23.261926+00:00",
+  "literal_script_sha256": "ea0369666c705ce19f93231a4934e90b51d5825437ec7c05e07c7221f1301c4c",
+  "fresh_whole_utterances": 7,
+  "whole_utterances_regenerated": [
+    3
+  ],
+  "unchanged_initial_same_lesson_segments": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "older_lesson_audio_reused": false,
+  "actual_changed_segment_files": [
+    "03.wav"
+  ]
+}

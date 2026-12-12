@@ -1,0 +1,16 @@
+[
+  {
+    "tag": "replace",
+    "expected": [
+      "invalid"
+    ],
+    "observed": [
+      "in",
+      "valid"
+    ],
+    "reference_token_start": 20,
+    "reference_token_end_exclusive": 21,
+    "observed_token_start": 20,
+    "observed_token_end_exclusive": 22
+  }
+]

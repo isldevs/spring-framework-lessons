@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-12-11T02:08:33.272018+00:00",
+  "official_pages": 6,
+  "claims": 8,
+  "maximum_excerpt_words": 13,
+  "all_excerpts_match": true,
+  "all_html_and_text_hashes_match": true,
+  "all_retrieval_http_status_200": true,
+  "claim_file_sha256": "a909ae40c4f5c6cefaa09d911931bd154ca6d1675f96e38772fcd8215c018fc7"
+}

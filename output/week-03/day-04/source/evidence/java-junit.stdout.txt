@@ -1,0 +1,40 @@
+lazy refresh passed: true
+lazy callback calls after refresh: 0
+lazy lookup failed: true
+lazy context active after failure: true
+healthy bean result after failure: healthy
+lazy trace: constructed > initializing > rejected
+eager refresh failed: true
+eager exception: BeanCreationException
+eager root cause: IllegalStateException
+eager root message: endpoint must use https and include a host
+eager context active: false
+eager trace: constructed > initializing > rejected
+corrected refresh passed: true
+corrected context active: true
+corrected result: ready:api.example.test
+corrected callback calls: 1
+corrected trace: constructed > initializing > initialized > used
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  └─ InitializationFailureTest ✔
+│     ├─ lazyLookupFailureDoesNotDeactivateAlreadyRunningContext() ✔
+│     ├─ eagerInitializationFailureAbortsContextRefresh() ✔
+│     └─ correctedConfigurationInitializesInAFreshContext() ✔
+└─ JUnit Vintage ✔
+
+Test run finished after 669 ms
+[         4 containers found      ]
+[         0 containers skipped    ]
+[         4 containers started    ]
+[         0 containers aborted    ]
+[         4 containers successful ]
+[         0 containers failed     ]
+[         3 tests found           ]
+[         0 tests skipped         ]
+[         3 tests started         ]
+[         0 tests aborted         ]
+[         3 tests successful      ]
+[         0 tests failed          ]
+

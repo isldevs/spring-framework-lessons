@@ -1,0 +1,977 @@
+{
+  "checked_utc": "2026-12-11T02:05:41.336837+00:00",
+  "operation": "Hardlink identical immutable version-named committed Java JAR dependencies; preserve all paths/bytes",
+  "excluded": "unrelated dirty output/week-01/day-04 and uncommitted files",
+  "files_relinked": 138,
+  "free_before": 73986048,
+  "free_after": 229748736,
+  "observed_free_bytes_increase": 155762688,
+  "files": [
+    {
+      "path": "output/week-01/day-02/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-03/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-05/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-06/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-07/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/ecj-3.40.0.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/ecj-3.40.0.jar",
+      "bytes": 3312549,
+      "sha256": "05cc22a24e7982970f63a405fc6c820bc80b806f27f3c5a6236fc475f8f7152b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-02/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-03/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-05/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-06/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-07/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/spring-aop-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-aop-6.2.11.jar",
+      "bytes": 420148,
+      "sha256": "91e6cd420cd601a34dc41fc33364cfe77d40b6281ee472a0b72d43791f06a1dd",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-02/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-03/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-05/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-06/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-07/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/spring-beans-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-beans-6.2.11.jar",
+      "bytes": 890054,
+      "sha256": "f9ba5dedee94947b11d930209ff1a12bbe9e28b1b4f73c5baeba2fb3fe32d08e",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-02/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-03/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-05/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-06/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-07/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/spring-context-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-context-6.2.11.jar",
+      "bytes": 1358054,
+      "sha256": "a2c732fce8b24ead7caf4a21a157167bce991048638805cf1277a5ed6a568057",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-02/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-03/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-05/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-06/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-07/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/spring-core-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-core-6.2.11.jar",
+      "bytes": 1968177,
+      "sha256": "a1de6ff2d88c05442468360b89f881b77ff7a393b8cd5b1d5758756b2e247f8a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-02/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-03/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-05/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-06/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-07/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/spring-expression-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-expression-6.2.11.jar",
+      "bytes": 317833,
+      "sha256": "0fd8753b1ad861019ab1e1cedbba82c1354bab0313f0c8509799edd3fc98bbb3",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-02/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-03/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-05/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-06/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-07/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/spring-jcl-6.2.11.jar",
+      "canonical": "output/week-01/day-01/source/java/lib/spring-jcl-6.2.11.jar",
+      "bytes": 24540,
+      "sha256": "a5d92923b658637c62c481dc44eab029afc1b816b10d8d0fda5ed63715f3cf85",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-03/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-05/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-06/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-07/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/junit-platform-console-standalone-1.12.2.jar",
+      "bytes": 2950047,
+      "sha256": "329bd10288875a74d04c9ca6b7c9889c265ddf87b21a9ea42a7f7392f391472a",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-03/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-05/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-06/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-07/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/micrometer-commons-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-commons-1.15.4.jar",
+      "bytes": 49221,
+      "sha256": "d9971273957d7cd695887cbc680772b75844bfcf3fa7017189171683798b9181",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-03/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-05/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-06/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-01/day-07/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/micrometer-observation-1.15.4.jar",
+      "canonical": "output/week-01/day-02/source/java/lib/micrometer-observation-1.15.4.jar",
+      "bytes": 75072,
+      "sha256": "49693a239af0219384fd41f6cf5e48639e097c5da0f628433e1f9b7bf3120d1b",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-01/source/java/lib/spring-test-6.2.11.jar",
+      "canonical": "output/week-01/day-07/source/java/lib/spring-test-6.2.11.jar",
+      "bytes": 1024646,
+      "sha256": "a756fddb16c58475711e56245bdf3b31295b2cadec579f2deceff657377907f8",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-02/source/java/lib/spring-test-6.2.11.jar",
+      "canonical": "output/week-01/day-07/source/java/lib/spring-test-6.2.11.jar",
+      "bytes": 1024646,
+      "sha256": "a756fddb16c58475711e56245bdf3b31295b2cadec579f2deceff657377907f8",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-03/source/java/lib/spring-test-6.2.11.jar",
+      "canonical": "output/week-01/day-07/source/java/lib/spring-test-6.2.11.jar",
+      "bytes": 1024646,
+      "sha256": "a756fddb16c58475711e56245bdf3b31295b2cadec579f2deceff657377907f8",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-04/source/java/lib/spring-test-6.2.11.jar",
+      "canonical": "output/week-01/day-07/source/java/lib/spring-test-6.2.11.jar",
+      "bytes": 1024646,
+      "sha256": "a756fddb16c58475711e56245bdf3b31295b2cadec579f2deceff657377907f8",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-05/source/java/lib/spring-test-6.2.11.jar",
+      "canonical": "output/week-01/day-07/source/java/lib/spring-test-6.2.11.jar",
+      "bytes": 1024646,
+      "sha256": "a756fddb16c58475711e56245bdf3b31295b2cadec579f2deceff657377907f8",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-06/source/java/lib/spring-test-6.2.11.jar",
+      "canonical": "output/week-01/day-07/source/java/lib/spring-test-6.2.11.jar",
+      "bytes": 1024646,
+      "sha256": "a756fddb16c58475711e56245bdf3b31295b2cadec579f2deceff657377907f8",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-02/day-07/source/java/lib/spring-test-6.2.11.jar",
+      "canonical": "output/week-01/day-07/source/java/lib/spring-test-6.2.11.jar",
+      "bytes": 1024646,
+      "sha256": "a756fddb16c58475711e56245bdf3b31295b2cadec579f2deceff657377907f8",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/java/lib/spring-test-6.2.11.jar",
+      "canonical": "output/week-01/day-07/source/java/lib/spring-test-6.2.11.jar",
+      "bytes": 1024646,
+      "sha256": "a756fddb16c58475711e56245bdf3b31295b2cadec579f2deceff657377907f8",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-01/source/java/framework-source/spring-beans-6.2.11-sources.jar",
+      "canonical": "output/week-02/day-02/source/java/framework/spring-beans-6.2.11-sources.jar",
+      "bytes": 741000,
+      "sha256": "f5fcf8046c9f5e0ef7cd183d2ac6b0e5d23cd7f27c174234243c71a5e6399c75",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/evidence/java-framework-source-spring-beans-6.2.11-sources.jar",
+      "canonical": "output/week-03/day-02/source/evidence/java-framework-source-spring-beans-6.2.11-sources.jar",
+      "bytes": 741000,
+      "sha256": "f5fcf8046c9f5e0ef7cd183d2ac6b0e5d23cd7f27c174234243c71a5e6399c75",
+      "content_unchanged": true
+    },
+    {
+      "path": "output/week-03/day-03/source/evidence/java-framework-source-spring-context-6.2.11-sources.jar",
+      "canonical": "output/week-03/day-02/source/evidence/java-framework-source-spring-context-6.2.11-sources.jar",
+      "bytes": 1107624,
+      "sha256": "1ec25d5a55ddbff9d31c8f2e4f3f3425b1314ef15a23b64ae5b7c5a3f58d4bd3",
+      "content_unchanged": true
+    }
+  ]
+}

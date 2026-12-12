@@ -1,0 +1,28 @@
+{
+  "status": "SUPERSEDED / NOT ACCEPTED: raw ASR recognized beam instead of intended bean; semantic substitution was not mapped. Only whole utterance3 may be regenerated.",
+  "duration_s": 35.30045833333333,
+  "wav_sha256": "134e92ac80243aef44f47db7825bc978410f70d59e595a6c5ba79ea10310aa05",
+  "segment_sha256": {
+    "01.wav": "ea005c54b02c256f181532faafd82d985bae54987201d2ae531717779605a995",
+    "02.wav": "cb128c8e1a50a98646328ca4558d84f2505b3a32983b542948dfe5b1ba7c7268",
+    "03.wav": "a2b38f4ff3232350333c0dc45a35dac2bf4709bc972a989dddc2f0eb5a36cfef",
+    "04.wav": "9594dbd8760d0fb9745c906e94ff77a5ca76a5f74099e8adb5fcab4b7c2ffc81",
+    "05.wav": "19eb1e5c01e9719afaac5adef805fd0466c4c98908fe92dbd3191435285cc492",
+    "06.wav": "be05f081e75047181df92d8307d2d2f7b95d4c59f1c2aa2a69a24aa1bbcd4473",
+    "07.wav": "e9d1130f0d478d51aaf68d279deb4904e8856445bdda69ae7e62f0f05b929014"
+  },
+  "script_input_at_synthesis_sha256": "d5052deb560a562d316440614547053ed45cd23afefe3300fd69510913e9e287",
+  "raw_asr_summary": {
+    "model": "faster-whisper small.en int8",
+    "narration_sha256": "134e92ac80243aef44f47db7825bc978410f70d59e595a6c5ba79ea10310aa05",
+    "reference_words": 77,
+    "asr_words": 78,
+    "edit_distance": 3,
+    "normalized_word_error_rate": 0.03896103896103896,
+    "transcript": "One initialization exception can stop your entire app. During refresh, Spring creates our eager Singleton and runs its configuration check. In valid settings, throw an exception. Spring wraps it in a beam creation exception and refresh fails. Lazy initialization can fail later while this running context remains active. Correct the endpoint and refresh a new context. The Singleton now initializes. Real tests verify all three cases. Read the root cause, fix configuration, then retry startup. Thanks for watching.",
+    "normalization": "lowercase, strip apostrophes, punctuation to word boundaries; no ASR prompt"
+  },
+  "older_lesson_audio_reused": false,
+  "superseded_wav_retained": false,
+  "scope": "Actual first same-lesson candidate logs/inputs/ASR/hash record; no auditory acceptance or automatic semantic transcript repair."
+}

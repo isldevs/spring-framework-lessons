@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/workspace/output/week-01/day-01/source/voice/.venv/bin/python",
+    "output/week-03/day-04/source/voice/qa.py",
+    "--asr-model",
+    "small.en"
+  ],
+  "exit_code": 0,
+  "started_for_current_sha256": "134e92ac80243aef44f47db7825bc978410f70d59e595a6c5ba79ea10310aa05",
+  "completed_utc": "2026-12-11T02:13:10.293476+00:00",
+  "scope": "Actual unprompted pinned small.en recognition and waveform/pitch metrics; no listening approval."
+}

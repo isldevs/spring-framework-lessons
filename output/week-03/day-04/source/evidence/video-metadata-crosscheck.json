@@ -1,0 +1,38 @@
+{
+  "master_sha256": "6ab235deb18f93cf61767eec7a38f99cb5ad9b345d79d8e23d7c3710bebce24f",
+  "metadata": {
+    "duration_seconds": 35.416666666666664,
+    "width": 1080,
+    "height": 1920,
+    "source_fps": 60,
+    "has_audio": true,
+    "source_ref": "sediment://file_00000000b0748211a59d4961a7f23346"
+  },
+  "sparse_frame_request": {
+    "source_ref": "sediment://file_00000000b0748211a59d4961a7f23346",
+    "start": 0,
+    "end": 35.416666666666664,
+    "fps": 0.25,
+    "modalities": [
+      "frames"
+    ],
+    "resolution": 540
+  },
+  "sparse_frame_page_metadata": {
+    "duration_seconds": 35.416666666666664,
+    "video_duration_seconds": 35.416666666666664,
+    "width": 1080,
+    "height": 1920,
+    "source_fps": 60,
+    "has_audio": true,
+    "window_seconds": [
+      0,
+      35.416666666666664
+    ],
+    "frame_count": 7,
+    "audio_status": "not_requested",
+    "timestamp_basis": "research_fps_grid",
+    "next_cursor": "17695355768d8517666c5682.7.0"
+  },
+  "scope": "Actual final MP4 metadata independently retrieved. Sparse frame transport returned seven frames but the initial model output was truncated; no supplementary visual acceptance or auditory review is claimed. Root review instead uses 22 hash-bound local source/decoded/crop/browser PNGs. Audio was deliberately not requested because capability test established unsupported audio perception. This is private analysis transport, not social publication or live-player deployment."
+}

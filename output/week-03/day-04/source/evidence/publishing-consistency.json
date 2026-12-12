@@ -1,0 +1,42 @@
+{
+  "five_fields_nonempty": true,
+  "field_lengths": {
+    "title": 39,
+    "description": 1328,
+    "tags": 233,
+    "pinned-comment": 380,
+    "facebook-caption": 730
+  },
+  "phone_txt_matches": true,
+  "phone_checks": {
+    "title": true,
+    "description": true,
+    "tags": true,
+    "pinned-comment": true,
+    "facebook-caption": true
+  },
+  "metadata_contains_exact_fields": true,
+  "metadata_checks": {
+    "title": true,
+    "description": true,
+    "tags": true,
+    "pinned-comment": true,
+    "facebook-caption": true
+  },
+  "approved_topic": "Initialization failure",
+  "publication_date": "2026-12-03",
+  "proposed_publish_time": "19:00 Asia/Phnom_Penh",
+  "public_internal_numbering": false,
+  "actual_technical_verification": "3JUnit context tests plus standalone InitializationFailureDemo; actualfreshsource/evidence/java-*",
+  "listening_acceptance": "Not claimed; manual approval when actual listening unavailable",
+  "file_sha256": {
+    "youtube-metadata.md": "153e33acd364c763b802a1e4ccb42a0fd2c23e7dbbd12c127a83c0d24ff6621b",
+    "facebook-metadata.md": "286cda4f5c1a3d394ec419727e0f10f450c470fb0a98106a775d2f5e9b56b4c8",
+    "source/publishing-fields.json": "feb584384e73764dcccd4fe72085ec3f9d6bc8c08b7e56ec72b1a2a6591778bd",
+    "source/publishing/youtube-title.txt": "f807e001c935804502c497cfe2b60fa1c2fb30f94544531c13f1c3690fd47cf8",
+    "source/publishing/youtube-description.txt": "aa0111fc5a07d49acb56291e7c4a7ac018fd742fcb7b3676742d17604a986c37",
+    "source/publishing/youtube-tags.txt": "37fa5547e852fc925982acf3135b931feea32e550133704af0fd428c4548d44e",
+    "source/publishing/youtube-pinned-comment.txt": "7942f8099e257d5a1b84c25fc04d2d97db5803f3d6193a3a728c9f8e438aaa13",
+    "source/publishing/facebook-caption.txt": "2dae4b7db94bcf2577fe2cd0ec095061f8f4261a0107232287eaafd44cf7fc61"
+  }
+}

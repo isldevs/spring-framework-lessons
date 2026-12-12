@@ -1,0 +1,75 @@
+{
+  "narration_sha256": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+  "events": [
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "create",
+        "check"
+      ],
+      "time_seconds": 7.48,
+      "purpose": "Eager singleton checks required configuration",
+      "frequency_hz": 293.665
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "failure",
+        "wrap"
+      ],
+      "time_seconds": 11.12,
+      "purpose": "Spring wraps the initialization root cause",
+      "frequency_hz": 369.994
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "failure",
+        "cannot"
+      ],
+      "time_seconds": 13.14,
+      "purpose": "Context cannot complete refresh",
+      "frequency_hz": 246.942
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "lazy",
+        "active"
+      ],
+      "time_seconds": 19.04,
+      "purpose": "Existing lazy-example context remains active",
+      "frequency_hz": 493.883
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "corrected",
+        "initializes"
+      ],
+      "time_seconds": 24.04,
+      "purpose": "Corrected fresh context initializes successfully",
+      "frequency_hz": 587.33
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "proof",
+        "tests"
+      ],
+      "time_seconds": 25.72,
+      "purpose": "Actual JUnit results revealed",
+      "frequency_hz": 659.255
+    },
+    {
+      "timing_path": [
+        "scene_cues_absolute",
+        "proof",
+        "complete"
+      ],
+      "time_seconds": 31.55,
+      "purpose": "Completed failure and corrected-startup overview",
+      "frequency_hz": 739.989
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source/animation/render.py": "bf5d107dd7da1bd53747de8bd4291942a900b6067f1657afdd1134b17e2a2cc0",
+  "source/animation/assets/Inter-Variable.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+  "source/timing.json": "d788d2f79a93bdde339b1858c634a86436e44eaf5dad17383d3ee6f206c1e537",
+  "source/script-input.json": "ea0369666c705ce19f93231a4934e90b51d5825437ec7c05e07c7221f1301c4c",
+  "narration.wav": "8ad803f3f3264af7b622613c1c7828d787c8aa7ec32c58b40c50210cd6b83308",
+  "subtitles.srt": "35afd171fb1c28994f106407410d428d12dbfe1ab1722f2a15eab1e82e6917ba",
+  "cover.png": "35a8fc3af12b6dba4995c52645e848e47e7a31275ee8c9ed3a645e976e8380e8",
+  "thumbnail-style.json": "588f7762c6f65d20041ea5439c4ccc73827b8b8a651c887ffeeb685ae37589c3",
+  "subtitle-style.json": "7b0ad9f69a73f0f218a6ba9e2bbe5c63ea4d5f4177cd3042fbcc04724a5d6f4c",
+  "source/evidence/java-verification-result.json": "4b7d93ec824f49dcb1df83e2a403e395061179fad34c191b5e4a0f8bdbc28654",
+  "source/evidence/java-source-hashes.sha256": "eac36ceea237f6916e1650060dc96d883f24cc67cdb73e0afe086185774f2a59",
+  "source/java/src/main/java/lesson/initfailure/ConfigValidator.java": "614c47cd1260f13531a7a50e9a143095df132c856da713e2c3d8e8cccab75ddb",
+  "source/java/src/main/java/lesson/initfailure/Contexts.java": "ae8f86f18e9761df0eef887d556e040b1fed5f5db64f2a0f9a00af6896edc988",
+  "source/java/src/main/java/lesson/initfailure/DemoConfigs.java": "c3da3dea50dab5f70b314ea65e649f767ec011ba656219c2814e2180073ff283",
+  "source/java/src/main/java/lesson/initfailure/HealthyBean.java": "2349b0871f7a02859e492658921a18bd70c5ce2600db268722cb60a73a0de1e1",
+  "source/java/src/main/java/lesson/initfailure/InitializationFailureDemo.java": "39728e51b57548b4126809a59895d48210680f6e7be0abbbf32579875300c6b5",
+  "source/java/src/main/java/lesson/initfailure/Settings.java": "8773822cffe6a0a8aba4de20b162e47081357d2b79e7062323ca4aa373b2c2c9",
+  "source/java/src/main/java/lesson/initfailure/Trace.java": "98d377cb01aeda9fcd92210d1cbea09fd0022347ec8afa79a4a93203571d3ea4",
+  "source/java/src/test/java/lesson/initfailure/InitializationFailureTest.java": "fcd0092584f6743c178cbf4356186d95088405f64acbec5f589e1c50555b764e"
+}
